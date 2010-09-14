@@ -3,7 +3,7 @@ h1. UGent Features Institutional Repository
 # OrmsOO
 ## Perl Libraries to retrieve and store objects as simple objects
 ## Command line tools to export and import database records in a sequential format
-## Command line tools to export and import full-text document
+## Command line tools to export and import full-text documents
 ## Command line tools to update internal author database based on UGent LDAP
 ## Command line tools to purge objects
 # Related tools
@@ -11,7 +11,7 @@ h1. UGent Features Institutional Repository
 ## Daily exports + web publish of all new objects in RSS format (one RSS for each faculty)
 ## Exports of all public objects on Google sitemaps format
 ## Export of all new objects to Twitter timeline
-## Reports and statistics : count of objects, number of record ownders, review production, ...
+## Reports and statistics : count of objects, number of record owners, review production, ...
 # Handle
 ## Addition of Handle server on the database. Asynchronous creation of new Handles for new objects
 ## Handle export and import tools
