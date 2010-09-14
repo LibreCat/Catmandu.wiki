@@ -1,0 +1,9 @@
+# Student papers 
+Special interface for managing workflow in Lund University related to student papers.
+## Extra roles: student, teacher
+## Assignment of teacher roles by reviewers of the respective departments.
+## Uses information about current course registrations from "LADOK":http://ladok.se.
+## Import: Automatic harvesting of records from external systems (XML) and conversion to LUP.
+## Export: Special OAI service (used for harvesting by "Uppsök":http://uppsok.libris.kb.se/sru/uppsok).
+# Document types and fields
+# Other
