@@ -1,0 +1,44 @@
+h1. UGent Features Institutional Repository
+
+# OrmsOO
+## Perl Libraries to retrieve and store objects as simple objects
+## Command line tools to export and import database records in a sequential format
+## Command line tools to export and import full-text document
+## Command line tools to update internal author database based on UGent LDAP
+## Command line tools to purge objects
+# Related tools
+## Daily exports + web publish of the complete database in CSV format
+## Daily exports + web publish of all new objects in RSS format (one RSS for each faculty)
+## Exports of all public objects on Google sitemaps format
+## Export of all new objects to Twitter timeline
+## Reports and statistics : count of objects, number of record ownders, review production, ...
+# Handle
+## Addition of Handle server on the database. Asynchronous creation of new Handles for new objects
+## Handle export and import tools
+# LogAnalysis + CouchDB
+## Statistics on number of downloads, requests, additions, ..
+## Historical logs
+## Graphical Web interface on log analysis reports
+# Web Interface
+## UGent Public web interface
+## No more popup windows
+## Cool URI's
+### http://biblio.ugent.be/record/734425  - view record 734425
+### http://biblio.ugent.be/ore/734425 - RDF version of this record
+### http://biblio.ugent.be/person/802000129469 - All publication for author id 802000129469
+### http://biblio.ugent.be/organization/GE07 - All publications for department GE07
+### http://biblio.ugent.be/group/801000779188/802000129469 - All publications for a group of authors
+## Export records in: MODS, METS, MPEG21/DIDL, JSON, OAI-ORE, Excel
+## Html metadata with microformats
+## OpenSearch support (Firefox, IE, Opera)
+## Inline Dublin Core in HTML META-tags to help Google Scholar
+## Indication of full-text availablity in search results
+## Changing HTML and layout to make pages more friendly for search robots
+## Display of permanent access url (Handle) in full record view
+## Adding UGent classification scheme of publications
+## Adding UGent author identifiers
+## Import from ISI, Refman, Endnote
+## Interface looks same for superAdmin, reviewers, users
+## Addition of extra fields for ISI identifiers, Article Numbers, UGent Classification, Special Issue Title, ...
+## Live Ajax Checksum validation for ISSN's, ISBN's
+## Additions to RIS, BibTex, RefMan export adding more data
