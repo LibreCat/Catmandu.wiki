@@ -45,7 +45,6 @@ h1. UGent Features Institutional Repository
 ## Live Ajax Checksum validation for ISSN's, ISBN's
 ## Additions to RIS, BibTex, RefMan export adding more data
 ## Headless HTML pages for inclusion as inline frames in external web pages
-## Inclusion of Dublin Core META headers and links to allow for better Google Scholar harvesting
 
 h1. UGent Book Request application
 
