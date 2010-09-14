@@ -39,7 +39,7 @@ h1. UGent Features Institutional Repository
 ## Adding UGent author identifiers
 ## Import from ISI, Refman, Endnote
 ## Interface looks same for superAdmin, reviewers, users
-## Personal Author pages (Author name in <h1> title + all her/his publications)
+## Personal Author pages (Author name in h1 title + all her/his publications)
 ## Addition of extra fields for ISI identifiers, Article Numbers, UGent Classification, Special Issue Title, ...
 ## Live Ajax Checksum validation for ISSN's, ISBN's
 ## Additions to RIS, BibTex, RefMan export adding more data
