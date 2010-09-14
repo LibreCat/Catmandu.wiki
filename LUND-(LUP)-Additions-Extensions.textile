@@ -7,8 +7,8 @@ Special interface for managing workflow in Lund University related to student pa
 ** Export: Special OAI service (used for harvesting by "Uppsök":http://uppsok.libris.kb.se/sru/uppsok).
 # Document types and fields
 To be launched in September 2010:
-New document types: Miscellaneous, Patent, Preface, Encyclopedia Entry, Journal Editor.
-New fields: patentNumber, prefacedWorkAuthor, startYear, endYear,...
+**New document types: Miscellaneous, Patent, Preface, Encyclopedia Entry, Journal Editor.
+**New fields: patentNumber, prefacedWorkAuthor, startYear, endYear,...
 # Other (web interface)
 ** Users with multiple roles can now choose a default role in the preferences that is selected when they log in, if no role is specified.
 ** File conversion (this was removed from the master branch). Currently conversion from pubmed format to tab separated format that can be used by the import tool.
