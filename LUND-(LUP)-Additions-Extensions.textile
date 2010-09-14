@@ -1,4 +1,4 @@
-h1.Lup additions/extensions not found in the master  branch
+h1. LUP additions/extensions not found in the master  branch
 
 # Student papers 
 Special interface for managing workflow in Lund University related to student papers.
