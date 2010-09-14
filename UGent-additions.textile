@@ -45,3 +45,20 @@ h1. UGent Features Institutional Repository
 ## Live Ajax Checksum validation for ISSN's, ISBN's
 ## Additions to RIS, BibTex, RefMan export adding more data
 ## Headless HTML pages for inclusion as inline frames in external web pages
+
+h1. UGent Book Request application
+
+# Request Library books web interface
+# Request Library books via mobileinterface
+# Sending SMS messages + emails for requested books
+# SOLR searching of stored records
+# Excel statistics
+
+h1. UGent Long Term Archive
+
+# SBCat Fedora Commons Integration
+# Upload of OAIS SIP packages as BagIts
+# Export of OAIS DIP packages as BagIt
+# Batch validation/ingestion for imported packages
+# SOLR indexation of all metadata
+# Web front-end for overview packages in Fedora Commons repo
