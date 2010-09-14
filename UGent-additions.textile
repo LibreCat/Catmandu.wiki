@@ -3,7 +3,7 @@ h1. UGent Features Institutional Repository
 # OrmsOO
 ## Perl Libraries to retrieve and store objects as simple objects
 ## Command line tools to export and import database records in a sequential format
-## Command line tools to export and import full-text documents
+## Command line tools to export and import full-text document
 ## Command line tools to update internal author database based on UGent LDAP
 ## Command line tools to purge objects
 # Related tools
@@ -11,7 +11,7 @@ h1. UGent Features Institutional Repository
 ## Daily exports + web publish of all new objects in RSS format (one RSS for each faculty)
 ## Exports of all public objects on Google sitemaps format
 ## Export of all new objects to Twitter timeline
-## Reports and statistics : count of objects, number of record owners, review production, ...
+## Reports and statistics : count of objects, number of record ownders, review production, ...
 # Handle
 ## Addition of Handle server on the database. Asynchronous creation of new Handles for new objects
 ## Handle export and import tools
@@ -29,7 +29,6 @@ h1. UGent Features Institutional Repository
 ### http://biblio.ugent.be/organization/GE07 - All publications for department GE07
 ### http://biblio.ugent.be/group/801000779188/802000129469 - All publications for a group of authors
 ## Export records in: MODS, METS, MPEG21/DIDL, JSON, OAI-ORE, Excel
-## Export of Linked Data via Content Negotiation
 ## Html metadata with microformats
 ## OpenSearch support (Firefox, IE, Opera)
 ## Inline Dublin Core in HTML META-tags to help Google Scholar
@@ -40,25 +39,6 @@ h1. UGent Features Institutional Repository
 ## Adding UGent author identifiers
 ## Import from ISI, Refman, Endnote
 ## Interface looks same for superAdmin, reviewers, users
-## Personal Author pages (Author name in h1 title + all her/his publications)
 ## Addition of extra fields for ISI identifiers, Article Numbers, UGent Classification, Special Issue Title, ...
 ## Live Ajax Checksum validation for ISSN's, ISBN's
 ## Additions to RIS, BibTex, RefMan export adding more data
-## Headless HTML pages for inclusion as inline frames in external web pages
-
-h1. UGent Book Request application
-
-# Request Library books web interface
-# Request Library books via mobileinterface
-# Sending SMS messages + emails for requested books
-# SOLR searching of stored records
-# Excel statistics
-
-h1. UGent Long Term Archive
-
-# SBCat Fedora Commons Integration
-# Upload of OAIS SIP packages as BagIts
-# Export of OAIS DIP packages as BagIt
-# Batch validation/ingestion for imported packages
-# SOLR indexation of all metadata
-# Web front-end for overview packages in Fedora Commons repo
