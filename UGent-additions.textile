@@ -29,6 +29,7 @@ h1. UGent Features Institutional Repository
 ### http://biblio.ugent.be/organization/GE07 - All publications for department GE07
 ### http://biblio.ugent.be/group/801000779188/802000129469 - All publications for a group of authors
 ## Export records in: MODS, METS, MPEG21/DIDL, JSON, OAI-ORE, Excel
+## Export of Linked Data via Content Negotiation
 ## Html metadata with microformats
 ## OpenSearch support (Firefox, IE, Opera)
 ## Inline Dublin Core in HTML META-tags to help Google Scholar
