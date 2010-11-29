@@ -12,3 +12,4 @@
 **To Come**
 
 * Lucene/Solr fulltext index
+* Integration of Statistical data/ impact factor
