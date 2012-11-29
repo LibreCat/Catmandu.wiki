@@ -23,6 +23,7 @@ We have grateful to the contributions of:
    * Snorri Briem
    * Maria Hedberg
    * Dave Sheroman
+   * Jörgen Eriksson
  * Ghent University
    * Nicolas Steenlant
    * Nicolas Franck
