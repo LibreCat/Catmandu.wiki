@@ -34,7 +34,7 @@ We are grateful to the contributions of:
  * Lund University
    * Snorri Briem
    * Maria Hedberg
-   * Dave Sheroman
+   * Dave Sheroham
    * Jörgen Eriksson
  * Ghent University
    * Nicolas Steenlant
@@ -45,7 +45,7 @@ We are grateful to the contributions of:
    * Petra Kohorst
    * Friedrich Summann
    * Najko Jahn
- * Wouter Willeart (Inuits) https://github.com/wouterw
+ * Wouter Willaert (Inuits) https://github.com/wouterw
  * Johann Rolschewski (ZDB Opac) https://github.com/jorol
 
 Want to contribute? Feel free to add your name/institution/github account !
