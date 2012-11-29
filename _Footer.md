@@ -1,3 +1,3 @@
 *LibreCat*
 
-"Homepage":http://librecat.org
+[Homepage](http://librecat.org)
