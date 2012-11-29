@@ -17,7 +17,7 @@ LibreCat is an open collaboration. Starting with three universites (Lund, Gent a
 
 *Contributions*
 
-We have grateful to the contributions of:
+We are grateful to the contributions of:
 
  * Lund University
    * Snorri Briem
@@ -35,6 +35,8 @@ We have grateful to the contributions of:
    * Najko Jahn
  * Wouter Willeart (Inuits) https://github.com/wouterw
  * Johann Rolschewski (ZDB Opac) https://github.com/jorol
+
+Want to contribute? Feel free to add your name/institution/github account !
 
 *Contact*
 
