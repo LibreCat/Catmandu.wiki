@@ -7,7 +7,7 @@ Our aim is to:
  1. To create a high-level system of building blocks that can be reused when creating repository-like applications: Project Catmandu; 
  2. To create a next-generation repository services based on these building blocks: Project LibreCat.
 
-LibreCat is an open collaboration. Currently the three Universites of Lund, Gent and Bielefeld provide freely available tools for library and research services. We believe that LibreCat is a valuable set of applications and we would like to ensure its continued development for future innovations in the field of digital libraries and research services. 
+LibreCat is an open collaboration. Starting with three universites (Lund, Gent and Bielefeld) we provide freely available tools for library and research services. We believe that LibreCat is a valuable set of applications and we would like to ensure its continued development for future innovations in the field of digital libraries and research services. 
 
  The applications should be perceived as supplementary tools to serve your unique local need without loosing interoperability and standardisation already achieved. 
 
@@ -15,16 +15,23 @@ LibreCat is an open collaboration. Currently the three Universites of Lund, Gent
 
  LibreCat software published at https://github.com/LibreCat is free software without warranty, liabilities or support; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 or any later version. Every contributor is free to state her/his copyright.
 
-*Partners*
-
-Lund University
-Ghent University
-Bielfeld University
-
 *Contributions*
 
 We have grateful to the contributions of:
 
+ * Lund University
+   * Snorri Briem
+   * Maria Hedberg
+   * Dave Sheroman
+ * Ghent University
+   * Nicolas Steenlant
+   * Nicolas Franck
+   * Patrick Hochstenbach
+ * Bielfeld University
+   * Vitali Peil
+   * Petra Kohorst
+   * Friedrich Summann
+   * Najko Jahn
  * Wouter Willeart (Inuits) https://github.com/wouterw
  * Johann Rolschewski (ZDB Opac) https://github.com/jorol
 
