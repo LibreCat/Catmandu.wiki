@@ -23,9 +23,9 @@ Bielfeld University
 
 *Contact*
 
-#patrick.hochstenbach (at) ugent.be
-#najko.jahn (at) uni-bielefeld.de
-#jorgen.eriksson (at) lub.lu.se
+*patrick.hochstenbach (at) ugent.be
+*najko.jahn (at) uni-bielefeld.de
+*jorgen.eriksson (at) ub.lu.se
 
 *Technology*
 
