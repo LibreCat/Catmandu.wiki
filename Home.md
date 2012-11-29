@@ -1,4 +1,5 @@
 *Introduction*
+
 LibreCat is an open collaboration to provide freely available tools for library and research services.
 
 Our aim is to:
