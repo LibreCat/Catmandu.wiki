@@ -1,3 +1,15 @@
+Hello, World Catmandu-style:
+
+```perl
+use Catmandu::Importer::MARC;
+
+my $importer = Catmandu::Importer::MARC->new(file => "/foo/bar.marc", type=> "USMARC");
+my $store = Catmandu::Store::MongoDB->new(database_name => 'test');
+
+$store->bag->add_many($importer);
+```
+https://gist.github.com/4169957
+
 *Introduction*
 
 LibreCat is an open collaboration to provide freely available tools for library and research services.
