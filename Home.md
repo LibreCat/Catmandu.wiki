@@ -21,6 +21,13 @@ Lund University
 Ghent University
 Bielfeld University
 
+*Contributions*
+
+We have grateful to the contributions of:
+
+ * Wouter Willeart (Inuits) https://github.com/wouterw
+ * Johann Rolschewski (ZDB Opac) https://github.com/jorol
+
 *Contact*
 
 * patrick.hochstenbach (at) ugent.be
