@@ -2,8 +2,9 @@
 LibreCat is an open collaboration to provide freely available tools for library and research services.
 
 Our aim is to:
- # To create a high-level system of building blocks that can be reused when creating repository-like applications: Project Catmandu; 
- # To create a next-generation repository services based on these building blocks: Project LibreCat.
+
+ 1. To create a high-level system of building blocks that can be reused when creating repository-like applications: Project Catmandu; 
+ 2. To create a next-generation repository services based on these building blocks: Project LibreCat.
 
 LibreCat is an open collaboration. Currently the three Universites of Lund, Gent and Bielefeld provide freely available tools for library and research services. We believe that LibreCat is a valuable set of applications and we would like to ensure its continued development for future innovations in the field of digital libraries and research services. 
 
