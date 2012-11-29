@@ -26,5 +26,3 @@ Bielfeld University
  * ElasticSearch
  * MongoDB
  * Plack/Dancer
-
-*Publications*
