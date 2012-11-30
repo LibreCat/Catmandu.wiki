@@ -11,7 +11,9 @@
 * Need for preprocessing of data (UTF-8 fixes, cleaning of bad formatted XML)
 * Need for an annotated ElasticSearch configuration and mapping
    * Howto: sorting, highlighting,didyoumean,autocomplete
+   * Tool to generate EL configs
 * Interest in a combined search on several bags
 * Interest in a common metadata format: BibJSON,JSONLD
 * Interest in providing map/reduce of a Catmandu::Store supports it
 * Johann Rolschewski (ZDB) presented Catmandu-MAB https://github.com/jorol/Catmandu-MAB
+* Creation of the Catmandu::Registry starts supporting component, registry of services
