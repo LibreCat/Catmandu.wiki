@@ -40,7 +40,7 @@ We are grateful to the contributions of:
    * Nicolas Steenlant
    * Nicolas Franck
    * Patrick Hochstenbach
- * Bielfeld University
+ * Bielefeld University
    * Vitali Peil
    * Petra Kohorst
    * Friedrich Summann
