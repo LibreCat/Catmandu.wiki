@@ -9,7 +9,7 @@
    * Mendeley
    * OPDS
 * Need for preprocessing of data (UTF-8 fixes, cleaning of bad formatted XML)
-* Need for an annotated Elastic Search configuration and mapping
+* Need for an annotated ElasticSearch configuration and mapping
    * Howto: sorting, highlighting,didyoumean,autocomplete
 * Interest in a combined search on several bags
 * Interest in a common metadata format: BibJSON,JSONLD
