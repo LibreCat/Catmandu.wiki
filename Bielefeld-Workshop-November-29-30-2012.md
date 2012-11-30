@@ -1,4 +1,4 @@
-# Work to be done
+*Work to be done*
 
 * More examples how to use the 'catmandu' command line tool
 * More examples how to create custom 'Fix' routines
