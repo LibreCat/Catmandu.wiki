@@ -17,3 +17,4 @@
 * Interest in providing map/reduce of a Catmandu::Store supports it
 * Johann Rolschewski (ZDB) presented Catmandu-MAB https://github.com/jorol/Catmandu-MAB
 * Creation of the Catmandu::Registry starts supporting component, registry of services
+* Creation of LibreCore repository, which will provide core services to LibreCat applications, starting with multi-level configuration loading.
