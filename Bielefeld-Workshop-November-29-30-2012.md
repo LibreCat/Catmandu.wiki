@@ -1,3 +1,5 @@
+[State of the Union](http://librecat.github.com/Catmandu/docs/20121129_bielefeld_workshop_nicolas.pdf]) by Nicolas Steenlant
+
 *Work to be done*
 
 * More examples how to use the 'catmandu' command line tool
