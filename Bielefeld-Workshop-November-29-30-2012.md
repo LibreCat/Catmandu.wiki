@@ -1,4 +1,4 @@
-[State of the Union](http://librecat.github.com/Catmandu/docs/20121129_bielefeld_workshop_nicolas.pdf]) by Nicolas Steenlant
+[State of the Union](http://librecat.github.com/Catmandu/docs/20121129_bielefeld_workshop_nicolas.pdf) by Nicolas Steenlant
 
 *Work to be done*
 
