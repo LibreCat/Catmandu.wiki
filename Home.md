@@ -15,5 +15,5 @@ With Catmandu we want to make it easier to extract, transform and load library r
 
 * Install the software! [Here](https://github.com/LibreCat/Catmandu/wiki/Install) are some hints
 * Or try or online [demo](http://demo.librecat.org/)
-* Use the [Cheat Sheet](https://github.com/LibreCat/Catmandu/wiki/Cheat-Sheet) to try out some recipes
+* Use the [cheat sheet](https://github.com/LibreCat/Catmandu/wiki/Cheat-Sheet) to try out some recipes
 * And if you are a programmer, read the [dirty details](http://librecat.org/tutorial/) 
