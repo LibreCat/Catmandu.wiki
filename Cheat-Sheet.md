@@ -24,3 +24,18 @@
 [%- END %]
  $ catmandu convert MARC to Template --template `pwd`/test.tt < records.mrc 
 ```
+
+**Import/Export**
+
+```bash
+ # Use Catmandu Store to store/retrieve data from a database
+ $ catmandu import JSON to MongoDB --database_name mydb --bag data < records.json
+ $ catmandu import MARC to MongoDB --database_name mydb --bag data < records.mrc
+ $ catmandu import MARC to ElasticSearch --index_name mydb --bag data < records.mrc
+ $ catmandu import MARC to ElasticSearch --index_name mydb --bag data --fix 'marc_map("245a","title")' < records.mrc
+
+ $ catmandu export MongoDB --database_name mydb --bag data to JSON
+ $ catmandu export MongoDB --database_name mydb --bag data to JSON --fix 'retain_field("_id")'
+ $ catmandu export Solr --url http://localhost:8983/solr to JSON
+ $ catmandu export ElasticSearch --index_name mydb to JSON
+```
