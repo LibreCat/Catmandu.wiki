@@ -39,3 +39,36 @@
  $ catmandu export Solr --url http://localhost:8983/solr to JSON
  $ catmandu export ElasticSearch --index_name mydb to JSON
 ```
+
+**Lazy**
+
+```bash
+ $ cat catmandu.yml
+---
+store:
+  test1:
+   package: MongoDB
+   options:
+    database_name: mydb
+  test2:
+   package: ElasticSearch
+   options:
+    index_name: mydb
+  test3:
+   package: Solr
+   options:
+    url: http://localhost:8983/solr
+
+  $ catmandu import JSON to test1 < records.json # Mongo
+  $ catmandu import MARC to test2 < records.mrc  # ElasticSearch
+  $ catmandu import YAML to test3 < records.yaml # Solr
+  $ catmandu export test1 to JSON                # Mongo
+  $ catmandu export test2 to JSON                # ElasticSearch
+  $ catmandy export test3                        # Solr very lazy JSON is the default exporter and importer
+  $ cat fixes.txt
+marc_map("245a","title");
+marc_map("100","author.$append");
+join_field("author",";");
+marc_map("008_/10-13","language");
+  $ catmandu import MARC to test2 --fix fixes.txt
+```
