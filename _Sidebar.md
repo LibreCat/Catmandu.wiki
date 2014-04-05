@@ -2,5 +2,5 @@
 
 _Importing, transforming, storing and indexing data should be easy_
 
-* [Project Homepag](http://librecat.org)
+* [Project Homepage](http://librecat.org)
 * [Install](https://github.com/LibreCat/Catmandu/wiki/Install)
