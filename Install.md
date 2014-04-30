@@ -27,3 +27,11 @@ apt-get install perl-doc
 yes | cpan YAML
 yes | cpan App::cpanminus
 /usr/local/bin/cpanm Task::Catmandu
+```
+
+### Debian Wheezy
+```bash
+sudo apt-get install build-essential libexpat1-dev libssl-dev libxml2-dev
+curl -L http://cpanmin.us | perl - App::cpanminus  ## unless you already have cpanm
+cpanm Task::Catmandu
+```
