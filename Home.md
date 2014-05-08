@@ -1,4 +1,12 @@
-Hello, World Catmandu-style:
+Welcome to the **[Catmandu documentation wiki](https://github.com/LibreCat/Catmandu/wiki)**!
+
+![the LibreCat logo](http://librecat.org/assets/img/librecat.png "LibreCat Logo")
+
+## Table of contents
+
+* [[Introduction]]
+
+## Hello World, Catmandu style
 
 ```bash
 echo '{"hello":"world"}' | catmandu convert to YAML
@@ -6,9 +14,7 @@ echo '{"hello":"world"}' | catmandu convert to YAML
 cat records.mrc | catmandu convert MARC --fix 'marc_map("245","title")'
 ```
 
-* [[Introduction]]
-
-##Where to go from here?
+## Where to go from here?
 
 * Install the software! [Here](https://github.com/LibreCat/Catmandu/wiki/Install) are some hints
 * Or try or online [demo](http://demo.librecat.org/)
