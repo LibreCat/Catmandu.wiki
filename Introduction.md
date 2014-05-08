@@ -15,11 +15,11 @@ In the [LibreCat](http://librecat.org) project it is our goal to provide in open
 
 We have more than 60 Catmandu projects available at [GitHub LibreCat](https://github.com/organizations/LibreCat).
 
-###Why do we use it?
+### Why do we use it?
 
-<img src="files/catmandu.png">
+![](files/catmandu.png)
 
-####Extract, Transform and Load
+#### Extract, Transform and Load
 
 Create a search engine, one of your first tasks will to import data from various sources, map the fields to a common data model and post it to a full-text search engine. Perl modules such as [WebService::Solr](http://search.cpan.org/~bricas/WebService-Solr-0.17/lib/WebService/Solr.pm) or [ElasticSearch](http://search.cpan.org/~drtech/ElasticSearch-0.52/lib/ElasticSearch.pm) provide easy access to your favorite document stores, but you keep writing a lot of boilerplate code to create the connections, massaging the incoming data into the correct format, validating and uploading and indexing the data in the database. Next morning you are asked to provide a fast dump of records into an Excel worksheet. After some fixes are applied you are asked to upload it into your database. Again you hit Emacs or Vi and provide an ad-hoc script. In our LibreCat group we saw this workflow over and over. We tried to abstract this problem to a set of Perl tools which can work with library data such as MARC, Dublin Core, EndNote protocols such as OAI-PMH, SRU and repositories such as DSpace and Fedora. In data warehouses these processes are called ETL, _Extract_, _Transform_, _Load_. Many tools currenty exist for ETL processing but none adress typical library data models and services.
 
@@ -103,34 +103,9 @@ Using <tt>any</tt>, <tt>many</tt>, <tt>all</tt> you can test for the existence o
 
 The Iterable package provides many more functions such as: to_array, count, each, first, slice, take, group, tap, detect, select, reject, any, many, all, map, reduce and invoke.
 
-###Exporter
+### Exporters
 
-Exporters are Catmandu packages to export data from an application. As input they can get native Perl hashes or arrays but also Iterators to stream huge data sets.
-
-Here is an example using our Mock importer to stream 1 million Perl hashes through an Exporter:
-
-    use Catmandu::Exporter::YAML;
-    my $exporter = Catmandu::Exporter::YAML->new();
-    $exporter->add_many(Catmandu::Importer::Mock->new(size => 1000000));
-
-Catmandu provides exporters for BibTeX, CSV, JSON, RIS, XLS and YAML. If you need a special exporter for your own format you could use the Template exporter which uses [Template Toolkit](http://template-toolkit.org/).
-
-As an example lets create an exporter for an Perl array of hashes <tt>$data</tt> using a template:
-
-   use Catmandu::Exporter::Template;
-   my $data     = [
-       { name => { first => 'James' , last => 'Bond' } , occupation => 'Secret Agent' } ,
-       { name => { first => 'Ernst' , last => 'Blofeld' } , occupation => 'Supervillain' } ,
-   ];
-   my $exporter = Catmandu::Exporter::Template->new(template => '/home/phochste/example.tt');
-   $exporter->add_many($data);
-
-The template [example.tt](files/example.tt) will be rendered for every hash in the array <tt>$data</tt> (or for every item in an Iterable <tt>$data</tt>).
-
-    <character>
-      <name>[% name.last %], [% name.first %]</name>
-      <occupation>[% occupation %]</occupation>
-    </character>
+See [[Exporters]] for details and examples.
 
 ###Fix
 
@@ -387,4 +362,4 @@ For Catmandu stores that support a query language, exporting data can be very po
 
 ***
 
-If you are interested in writing web applications, then please proceed to part 2 of this tutorial: [Dancer & Catmandu](Dancer).
+If you are interested in writing web applications, then please proceed to the chapter about [[Dancer & Catmandu]].
