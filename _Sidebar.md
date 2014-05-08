@@ -2,5 +2,5 @@
 
 * [Project Homepage](http://librecat.org) ![external](http://upload.wikimedia.org/wikipedia/commons/6/64/Icon_External_Link.png)
 * [Introduction](Introduction)
-* [Install](https://github.com/LibreCat/Catmandu/wiki/Install)
+* [Installation](https://github.com/LibreCat/Catmandu/wiki/Installation)
 * [Cheat Sheet](https://github.com/LibreCat/Catmandu/wiki/Cheat-Sheet)
