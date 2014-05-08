@@ -68,7 +68,7 @@ As an example, lets create a Perl script to read a YAML file containing an array
 
     print "Read: $count YAML items\n";
 
-Running this script using this [test.yaml](test.yaml) file you should see as output
+Running this script using this [test.yaml](files/test.yaml) file you should see as output
 
     Read: 3 YAML items
 
