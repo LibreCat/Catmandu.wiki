@@ -1,0 +1,1 @@
+*...how to write new fix functions or methods...*
