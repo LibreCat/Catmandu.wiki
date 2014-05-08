@@ -1,10 +1,14 @@
 Welcome to the **[Catmandu documentation wiki](https://github.com/LibreCat/Catmandu/wiki)**!
 
-![the LibreCat logo](http://librecat.org/assets/img/librecat.png "LibreCat Logo")
-
 ## Table of contents
 
 * [[Introduction]]
+* [[Command line client]]
+* [[Command line client Cheat Sheet]]
+* [[Configuration]]
+* [[Fixes]]
+* [[Fixes Cheat Sheet]]
+* ...
 
 ## Hello World, Catmandu style
 
@@ -20,3 +24,5 @@ cat records.mrc | catmandu convert MARC --fix 'marc_map("245","title")'
 * Or try or online [demo](http://demo.librecat.org/)
 * Use the [cheat sheet](https://github.com/LibreCat/Catmandu/wiki/Cheat-Sheet) to try out some recipes
 * And if you are a programmer, read the [dirty details](http://librecat.org/tutorial/) 
+
+![the LibreCat logo](http://librecat.org/assets/img/librecat.png "LibreCat Logo")
