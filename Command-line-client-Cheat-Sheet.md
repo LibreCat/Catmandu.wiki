@@ -1,11 +1,12 @@
-**Help**
+This cheat sheet summarizes the [[command line client]] capabilities.
 
 ```bash
  $ catmandu help
  $ catmandu help convert
 ```
 
-**Convert**
+### Convert
+
 ```bash
  # Use Catmandu Importers to read data into your environment
  $ catmandu convert MARC to JSON < records.mrc
@@ -25,7 +26,7 @@
  $ catmandu convert MARC to Template --template `pwd`/test.tt < records.mrc 
 ```
 
-**Import/Export**
+### Import/Export
 
 ```bash
  # Use Catmandu Store to store/retrieve data from a database
@@ -40,7 +41,9 @@
  $ catmandu export ElasticSearch --index_name mydb to JSON
 ```
 
-**Lazy**
+### Configuration
+
+See [[Configuration]] for details.
 
 ```bash
  $ cat catmandu.yml
