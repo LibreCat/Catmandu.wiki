@@ -48,6 +48,10 @@ See [[Installation]].
 
 Importers are Catmandu packages to read data into an application. We provide importers for MARC, JSON, YAML, CSV, Excel, and other input formats. One can also import from remote sources for instance via Atom and OAI-PMH endpoints. See [[Importers]] for details and examples.
 
+### Exporters
+
+See [[Exporters]] for details and examples.
+
 ### Iterable
 
 The Iterable package provides many list methods to process large streams of records. Most of the methods are lazy if the underlying datastream supports it. While all of the data in Catmandu are native Perl hashes and arrays it can be impratical to load a result set of thousands of records into memory. Most Catmandu packages such as Importer, Exporter, Store provide therefor an Iterable implementation.
@@ -58,7 +62,7 @@ Using a 'Mock' importer we can generate some Perl hashes on-the-fly and show the
     use Catmandu::Importer::Mock;
     my $it = Catmandu::Importer::Mock->new(size => 10);
 
-With <tt>each</tt> you can loop over all the items in an iterator:
+With `each` you can loop over all the items in an iterator:
 
     $it->each(sub {
          printf "My n is %d\n" , shift->{n};
@@ -94,11 +98,7 @@ Using <tt>any</tt>, <tt>many</tt>, <tt>all</tt> you can test for the existence o
 
 The Iterable package provides many more functions such as: to_array, count, each, first, slice, take, group, tap, detect, select, reject, any, many, all, map, reduce and invoke.
 
-### Exporters
-
-See [[Exporters]] for details and examples.
-
-###Fix
+### Fix
 
 Fixed can be used for easy data manipulation by non programmers. Using a small Perl DSL language librarians can use Fix routines to manipulate data objects. A plain text file of fixes can be created to specify all the data manipulations that need to be executed to 'massage' the data in the desired format.
 
@@ -153,121 +153,15 @@ The fixes in this file are specialized in MARC processing. In line 1 we map the 
 
 A Catmandu Fix provides also many functions to manipulate Perl hashes. The <tt>remove_field</tt>, as shown above in the fix file, will remove a key from a Perl hash. Other fix function are: add_field, capitalize, clone, collapse, copy_field, downcase, expand, join_field, move_fild, remove_field, replace_all, retain_field, set_field, split_field, substring, trim and upcase.
 
-###Store
+### Stores
 
-As explained in the introduction, one of the rationales for creating Catmandu is to ease the serialization of records in our database of choice. The introduction of schemaless databases made the storage of complex records quite easy. Before we delve into this type of database we need to show you what syntax Catmandu is using to store data.
+See [[Stores]] for details and examples.
 
-As example lets create the most simple storage mechanism possible, an in memory hash. We use this mock 'database' to show some of the features that any Catmandu::Store has. First we will create a YAML importer as shown above to import records into an in memory hash store:
-
-    use Catmandu::Importer::YAML;
-    use Catmandu::Store::Hash;
-    use Data::Dumper;
-
-    my $importer = Catmandu::Importer::YAML->new(file => "./test.yaml");
-    my $store    = Catmandu::Store::Hash->new();
-
-    # Store an iterable
-    $store->bag->add_many($importer);
-
-    # Store an array of hashes
-    $store->bag->add_many([ { name => 'John' } , { name => 'Peter' }]);
-
-    # Store one hash
-    $store->bag->add( { name => 'Patrick' });
-
-    # Commit all changes
-    $store->bag->commit;
-
-Each Catmandu::Store have one or more compartments (e.g. tables) to store data called 'bag'. We use the function 'add_many' to store each item in the importer Iterable into the Store. We can also store an array of Perl hashes with the same command. Or store a single hash with the 'add' method.
-
-Each bag is an Iterator so you can apply any of the 'each','any','all',... methods shown above to read data from a bag.
-
-    $store->bag->take(3)->each(sub {
-     my $obj = shift;
-     #.. your code
-    });
-
-When you store a perl Hash into a Catmandu::Store then an identifier field '_id' gets added to your perl Hash that can be used to retrieve the item at a later stage. Lets take a look at the identifier and how it can be used.
-
-    # First store a perl hash and return the stored item which includes the stored identifier
-    my $item = $store->bag->add( { name => 'Patrick' });
-
-    # This will show you an UUID like '414003DC-9AD0-11E1-A3AD-D6BEE5345D14'...
-    print $item->{_id} , "\n";
-
-    # Now you can use this identifier to retrieve the object from the store
-    my $item2 = $store->bag->get('414003DC-9AD0-11E1-A3AD-D6BEE5345D14');
-
-And that is how it works. Catmandu::Store has some more functionality to delete items and query the store (if the backend supports it), but this is how you can store very complex Perl structures in memory or on disk with just a few lines of code. As a complete example we can show how easy it is to store data in a fulltext search engine like ElasticSearch.
-
-In this example we will download ElasticSearch version 0.19.3 from [this](http://www.elasticsearch.org/download/) website and install it on our system:
-
-    $ wget https://github.com/downloads/elasticsearch/elasticsearch/elasticsearch-0.19.3.tar.gz
-    $ tar zxvf elasticsearch-0.19.3.tar.gz
-    $ cd elasticsearch-0.19.3
-    $ bin/elasticsearch
-
-After running the last command <tt>bin/elasticsearch</tt> we have started the search daemon. Now we can index some data with  Catmandu:
-
-    use Catmandu::Importer::YAML;
-    use Catmandu::Store::ElasticSearch;
-
-    my $importer = Catmandu::Importer::YAML->new(file => './test.yaml');
-    my $store    = Catmandu::Store::ElasticSearch->new(index_name => 'demo');
-   
-    $store->bag->add_many($importer);
-
-    $store->bag->commit;
-
-All records in the file 'test.yaml' should be available now index. We can test this by executing a new script to read all records stored in the store:
-
-    use Catmandu::Store::ElasticSearch;
-    use Data::Dumper;
-
-    my $store = Catmandu::Store::ElasticSearch->new(index_name => 'demo');
-
-    $store->bag->each(sub {
-       my $obj = shift;
-       print Dumper($obj);
-    });
-
-If everything work correct you should something like this:
-
-    $VAR1 = {
-            'first' => 'Charly',
-            '_id' => '96CA6692-9AD2-11E1-8800-92A3DA44A36C',
-            'last' => 'Parker',
-            'job' => 'Artist'
-          };
-    $VAR1 = {
-            'first' => 'Joseph',
-            '_id' => '96CA87F8-9AD2-11E1-B760-84F8F47D3A65',
-            'last' => 'Ratzinger',
-            'job' => 'Pope'
-          };
-    $VAR1 = {
-            'first' => 'Albert',
-            '_id' => '96CA83AC-9AD2-11E1-B1CD-CC6B8E6A771E',
-            'last' => 'Einstein',
-            'job' => 'Physicist'
-          };
-
-The ElasticSearch store even provides an implementation of the Lucene and CQL query language:
-
-    my $hits = $store->bag->searcher(query => 'first:Albert');
-
-    $hits->each(sub {
-       my $obj = shift;
-       printf "%s %s\n" , $obj->{first} , $obj->{last};
-    });
-
-This last example will print 'Albert Einstein' as result. Clinton Gormley did some great work in providing a Perl client for ElasticSearch. Searching complex objects can be done by using a dot syntax e.g. 'record.titles.0.subtitle:"My Funny Valentine"'. The beauty of ElasticSearch is that it is completely painless to setup and requires no schema: indexing data is simply done by using JSON over HTTP. All your fields are indexed automatically.
-
-###Lazy
+### Lazy
 
 Most of the Catmandu processing doesn't require you to write any Perl code. With command line tools you can store data files into databases, index your data, export data in various formats and provide basis data cleanup operations.
 
-Say, you have a YAML file 'test.yml' like:
+Say, you have a YAML file `test.yml` like:
 
     ---
     first: Charly
@@ -297,7 +191,7 @@ Need some fancy export? Then use the Template exporter which uses a template fil
      <job>[% job %]</job>
     </foo>
 
-To run the 'catmandu' command you need to provide 'Template' as the exporter to write into and a full path to the template file (without the .tt extension). Note that optional arguments for Importers and Exporters can be provided with the '--from-[NAME]' , '--into-[NAME]' syntax:
+To run the `catmandu` command you need to provide 'Template' as the exporter to write into and a full path to the template file (without the `.tt` extension). Note that optional arguments for Importers and Exporters can be provided with the `--from-[NAME]` , `--into-[NAME]` syntax:
 
     $ catmandu data --from-importer YAML --into-exporter Template --into-template `pwd`/test.xml < test.yml
 
@@ -319,7 +213,7 @@ Which produces the output:
      <job>Pope</job>
     </foo>
 
-Using this command line tools indexing data becomes also very easy. Boot up the ElasticSearch and run the command below to index the test.yml file:
+Using this command line tools indexing data becomes also very easy. Boot up the ElasticSearch and run the command below to index the `test.yml` file:
 
     $ catmandu data -v --into-store ElasticSearch --into-index_name demo --into-bag data --from-importer YAML < test.yml
 
