@@ -3,6 +3,7 @@ Welcome to the **[Catmandu documentation wiki](https://github.com/LibreCat/Catma
 ## Table of contents
 
 * [[Introduction]]
+** [[Dancer]]
 * [[Command line client]]
 * [[Command line client Cheat Sheet]]
 * [[Configuration]]
