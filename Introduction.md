@@ -28,3 +28,61 @@ As programmers, we would like to reuse our code and algorithms as easy as possib
 ####Schemaless databases
 
  Working with native Perl hashes and arrays we would like to use an easy mechanism to store and index this data in a database of choice. In the past it was a nuisance to create database schemas and indexes to store and search your data. Certainly in institutional repositories this can be a ongoing job for a programmer because the metadata schemas are not fixed in time. Any new report will require you to add new data fields and new relations for which you need to change your database schema. With the introduction of schemaless databases the storage of complex records is really easy. Create a Perl hash excute the function 'add' and your record is stored into the database. Execute 'get' to load a Perl hash from the database in memory. With our _ElasticSearch_ plugin we even can provide you a CQL style query language for retrieval.
+
+
+    my $obj = { name => { last => 'Bond' , full => 'James Bond' } , occupation => 'Secret Agent' };
+    $store->bag->add($obj);
+    
+    $store->bag->search(cql_query => 'name.last = Bond')->each(sub {
+        my $obj = shift;
+        printf "%s\n" , $obj->{name}->{full};
+    });
+
+###Before you start
+
+To get Catmandu running on your system you need to download and install the CPAN [Catmandu](http://search.cpan.org/search?query=Catmandu&mode=all) module.
+
+As Catmandu has numerous dependencies, we recommend installing them fully automatically, which can be done as follows.
+
+    $ sudo cpan
+    o conf prerequisites_policy follow
+    o conf build_requires_install_policy yes
+    o conf commit
+    install Task::Catmandu
+    q
+
+###Importer
+
+Importers are Catmandu packages to read data into an application. We provide importers for MARC, JSON, YAML, CSV, Excel but also Atom and OAI-PMH endpoints.
+
+As an example, lets create a Perl script to read a YAML file containing an array of values. We use the <tt>each</tt> function to loop through all the items
+
+    #!/usr/bin/env perl
+    use Catmandu::Importer::YAML;
+    my $importer = Catmandu::Importer::YAML->new(file => "./test.yaml");
+
+    my $count = $importer->each(sub {
+        my $obj = shift;
+        # .. your code ..
+    });
+
+    print "Read: $count YAML items\n";
+
+Running this script using this [test.yaml](test.yaml) file you should see as output
+
+    Read: 3 YAML items
+
+Here is an example script to read 10 records from an OAI-PMH endpoint into an application:
+
+    #!/usr/bin/env perl
+    use Catmandu::Importer::OAI;
+
+    my $importer = Catmandu::Importer::OAI->new(url => 'http://biblio.ugent.be/oai');
+
+    my $count = $importer->take(10)->each(sub {
+       my $obj = shift;
+       # .. your code ..
+    });
+
+    print "Read sample of $count OAI items\n";
+
