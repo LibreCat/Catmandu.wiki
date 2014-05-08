@@ -1,6 +1,6 @@
-Importers are Catmandu packages to read data into an application. We provide importers for MARC, JSON, YAML, CSV, Excel, and other input formats. One can also import from remote sources for instance via Atom and OAI-PMH endpoints.
+Importers are Catmandu packages to read data into an application. We provide importers for MARC, JSON, YAML, CSV, Excel, and other input formats. One can also import from remote sources for instance via Atom and OAI-PMH endpoints. For writing data see [[Exporters]].
 
-As an example, lets create a Perl script to read a YAML file containing an array of values. We use the <tt>each</tt> function to loop through all the items
+As an example, lets create a Perl script to read a YAML file containing an array of values. We use the `each` function to loop through all the items
 
     #!/usr/bin/env perl
     use Catmandu::Importer::YAML;
