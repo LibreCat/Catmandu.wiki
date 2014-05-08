@@ -1,13 +1,8 @@
-To get Catmandu running on your system you need to download and install the CPAN [Catmandu](http://search.cpan.org/search?query=Catmandu&mode=all) module.
+To get Catmandu running on your system you need to download and install the CPAN [Catmandu](http://search.cpan.org/search?query=Catmandu&mode=all) module. See also the overview Catmandu-related modules on [MetaCPAN](https://metacpan.org/release/Catmandu).
 
 As Catmandu has numerous dependencies, we recommend installing them fully automatically, which can be done as follows.
 
-    $ sudo cpan
-    o conf prerequisites_policy follow
-    o conf build_requires_install_policy yes
-    o conf commit
-    install Task::Catmandu
-    q
+    $ cpanm Task::Catmandu
 
 Here are some Catmandu installation hints for various platforms.
 
