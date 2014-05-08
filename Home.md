@@ -6,7 +6,7 @@ Contributions are very welcome!
 
 * [[Introduction]]
     * [[Installation]]
-    * [Contribution]]
+    * [[Contribution]]
 * [[Command line client]]
     * [[Configuration]]
     * [[Command line client Cheat Sheet]]
