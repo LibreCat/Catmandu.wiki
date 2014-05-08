@@ -1,4 +1,4 @@
-[![](files/librecat.png)](../wiki)
+[![](https://github.com/LibreCat/Catmandu/wiki)](Home)
 
 * [Project Homepage](http://librecat.org)
 * [[Introduction]]
