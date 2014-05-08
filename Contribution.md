@@ -177,60 +177,54 @@ Here is the workflow for submitting a patch:
    will track the official `dev` branch. That way, if you have more or
    less commits than the upstream repo, you'll be immediately notified by git.
 
-=item *
+4. You want to isolate all your commits in a `topic` branch, this will make the
+   reviewing much easier for the core team and will allow you to continue working
+   on your clone without worrying about different commits mixing together.
 
-You want to isolate all your commits in a `topic` branch, this will make the
-reviewing much easier for the core team and will allow you to continue working
-on your clone without worrying about different commits mixing together.
+   To do that, first create a local branch to build your pull request:
 
-To do that, first create a local branch to build your pull request:
+        # you should be in dev branch here
+        git checkout -b pr/$name
 
-    # you should be in dev branch here
-    git checkout -b pr/$name
+   Now you have created a local branch named `pr/$name` where I<$name> is the
+   name you want (it should describe the purpose of the pull request you're
+   preparing).
 
-Now you have created a local branch named `pr/$name` where I<$name> is the
-name you want (it should describe the purpose of the pull request you're
-preparing).
+5. In that branch, do all the commits you need (the more the better) and when
+   done, push the branch to your fork:
 
-In that branch, do all the commits you need (the more the better) and when
-done, push the branch to your fork:
+       # ... commits ...
+       git push origin pr/$name
 
-    # ... commits ...
-    git push origin pr/$name
+   You are now ready to send a pull request.
 
-You are now ready to send a pull request.
+6. Send a `pull request` via the GitHub interface. Make sure your pull request is
+   based on the `pr/$name` branch you've just pushed, so that it incorporates the
+   appropriate commits only.
 
-=item *
+   It's also a good idea to summarize your work in a report sent to the users
+   mailing list (see below), in order to make sure the team is aware of it.
 
-Send a `pull request` via the GitHub interface. Make sure your pull request is
-based on the `pr/$name` branch you've just pushed, so that it incorporates the
-appropriate commits only.
+   When the core team reviews your pull request, it will either accept (and
+   then merge into `dev`) or refuse your request.
 
-It's also a good idea to summarize your work in a report sent to the users
-mailing list (see below), in order to make sure the team is aware of it.
+   If it's refused, try to understand the reasons explained by the team for
+   the denial. Most of the time, communicating with the core team is enough to
+   understand what the mistake was. Above all, please don't be offended.
 
-=item *
+7. If your pull-request is merged into `dev`, then all you have to do is to
+   remove your local and remote `pr/$name` branch:
 
-When the core team reviews your pull request, it will either accept (and
-then merge into `dev`) or refuse your request.
+        git checkout dev
+        git branch -D pr/$name
+        git push origin :pr/$name
 
-If it's refused, try to understand the reasons explained by the team for
-the denial. Most of the time, communicating with the core team is enough to
-understand what the mistake was. Above all, please don't be offended.
+8. And then, of course, you need to sync your local dev branch with the upstream:
 
-If your pull-request is merged into `dev`, then all you have to do is to
-remove your local and remote `pr/$name` branch:
+        git pull upstream dev
+       git push origin dev
 
-    git checkout dev
-    git branch -D pr/$name
-    git push origin :pr/$name
-
-And then, of course, you need to sync your local dev branch with the upstream:
-
-    git pull upstream dev
-    git push origin dev
-
-You're now ready to start working on a new pull request!
+   You're now ready to start working on a new pull request!
 
 ## RESOURCES FOR DEVELOPERS
 
