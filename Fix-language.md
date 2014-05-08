@@ -1,4 +1,6 @@
-*This page should introduce to fixes...*
+*This page should introduce to the fixes language*
+
+See also [[Fix packages]] for how to implement new fixes.
 
 ## Path
 
