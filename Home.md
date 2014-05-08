@@ -1,15 +1,23 @@
 Welcome to the **[Catmandu documentation wiki](https://github.com/LibreCat/Catmandu/wiki)**!
 
+Contributions are very welcome!
+
 ## Table of contents
 
 * [[Introduction]]
- * [[Dancer-&-Catmandu]]
+    * [[Installation]]
 * [[Command line client]]
-* [[Command line client Cheat Sheet]]
-* [[Configuration]]
+    * [[Configuration]]
+    * [[Command line client Cheat Sheet]]
+* [[Importers]]
+* [[Exporters]]
+* [[Stores]]
 * [[Fixes]]
-* [[Fixes Cheat Sheet]]
-* ...
+    * [[Fixes Cheat Sheet]]
+* [[Dancer & Catmandu]]
+* [[Cheat sheets]]
+  * [[Command line client Cheat Sheet]]
+  * [[Fixes Cheat Sheet]]
 
 ## Hello World, Catmandu style
 
