@@ -217,3 +217,69 @@ We need two files as input: (marc.txt)[files/marc.txt] is a file containing MARC
 The fixes in this file are specialized in MARC processing. In line 1 we map the contents of the MARC-100 field into a deeply neested Perl hash with key 'authors'. In line 3 we map the contents of the MARC-600 x-subfield into the 'subjects' field. In Line 4 we read characters 35 to 37 from the MARC-008 control field into the 'language' key.
 
 A Catmandu Fix provides also many functions to manipulate Perl hashes. The <tt>remove_field</tt>, as shown above in the fix file, will remove a key from a Perl hash. Other fix function are: add_field, capitalize, clone, collapse, copy_field, downcase, expand, join_field, move_fild, remove_field, replace_all, retain_field, set_field, split_field, substring, trim and upcase.
+
+###Store
+
+As explained in the introduction, one of the rationales for creating Catmandu is to ease the serialization of records in our database of choice. The introduction of schemaless databases made the storage of complex records quite easy. Before we delve into this type of database we need to show you what syntax Catmandu is using to store data.
+
+As example lets create the most simple storage mechanism possible, an in memory hash. We use this mock 'database' to show some of the features that any Catmandu::Store has. First we will create a YAML importer as shown above to import records into an in memory hash store:
+
+    use Catmandu::Importer::YAML;
+    use Catmandu::Store::Hash;
+    use Data::Dumper;
+
+    my $importer = Catmandu::Importer::YAML->new(file => "./test.yaml");
+    my $store    = Catmandu::Store::Hash->new();
+
+    # Store an iterable
+    $store->bag->add_many($importer);
+
+    # Store an array of hashes
+    $store->bag->add_many([ { name => 'John' } , { name => 'Peter' }]);
+
+    # Store one hash
+    $store->bag->add( { name => 'Patrick' });
+
+    # Commit all changes
+    $store->bag->commit;
+
+Each Catmandu::Store have one or more compartments (e.g. tables) to store data called 'bag'. We use the function 'add_many' to store each item in the importer Iterable into the Store. We can also store an array of Perl hashes with the same command. Or store a single hash with the 'add' method.
+
+Each bag is an Iterator so you can apply any of the 'each','any','all',... methods shown above to read data from a bag.
+
+    $store->bag->take(3)->each(sub {
+     my $obj = shift;
+     #.. your code
+    });
+
+When you store a perl Hash into a Catmandu::Store then an identifier field '_id' gets added to your perl Hash that can be used to retrieve the item at a later stage. Lets take a look at the identifier and how it can be used.
+
+    # First store a perl hash and return the stored item which includes the stored identifier
+    my $item = $store->bag->add( { name => 'Patrick' });
+
+    # This will show you an UUID like '414003DC-9AD0-11E1-A3AD-D6BEE5345D14'...
+    print $item->{_id} , "\n";
+
+    # Now you can use this identifier to retrieve the object from the store
+    my $item2 = $store->bag->get('414003DC-9AD0-11E1-A3AD-D6BEE5345D14');
+
+And that is how it works. Catmandu::Store has some more functionality to delete items and query the store (if the backend supports it), but this is how you can store very complex Perl structures in memory or on disk with just a few lines of code. As a complete example we can show how easy it is to store data in a fulltext search engine like ElasticSearch.
+
+In this example we will download ElasticSearch version 0.19.3 from [this](http://www.elasticsearch.org/download/) website and install it on our system:
+
+    $ wget https://github.com/downloads/elasticsearch/elasticsearch/elasticsearch-0.19.3.tar.gz
+    $ tar zxvf elasticsearch-0.19.3.tar.gz
+    $ cd elasticsearch-0.19.3
+    $ bin/elasticsearch
+
+After running the last command <tt>bin/elasticsearch</tt> we have started the search daemon. Now we can index some data with  Catmandu:
+
+    use Catmandu::Importer::YAML;
+    use Catmandu::Store::ElasticSearch;
+
+    my $importer = Catmandu::Importer::YAML->new(file => './test.yaml');
+    my $store    = Catmandu::Store::ElasticSearch->new(index_name => 'demo');
+   
+    $store->bag->add_many($importer);
+
+    $store->bag->commit;
