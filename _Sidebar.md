@@ -4,4 +4,5 @@
 * [[Introduction]]
 * [[Installation]]
 * [[Command line client]]
+* [[Contribution]]
 * [[Cheat Sheets]]

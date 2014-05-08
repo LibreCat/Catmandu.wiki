@@ -6,6 +6,7 @@ Contributions are very welcome!
 
 * [[Introduction]]
     * [[Installation]]
+    * [Contribution]]
 * [[Command line client]]
     * [[Configuration]]
     * [[Command line client Cheat Sheet]]
@@ -13,6 +14,8 @@ Contributions are very welcome!
 * [[Exporters]]
 * [[Stores]]
 * [[Fixes]]
+    * [[Fix language]]
+    * [[Fix packages]]
     * [[Fixes Cheat Sheet]]
 * [[Plugins]]
 * [[Dancer & Catmandu]]
