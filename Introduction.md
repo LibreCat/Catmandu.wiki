@@ -17,7 +17,7 @@ We have more than 60 Catmandu projects available at [GitHub LibreCat](https://gi
 
 ###Why do we use it?
 
-<img src="http://librecat.org/assets/img/catmandu.png">
+<img src="files/catmandu.png">
 
 ####Extract, Transform and Load
 
