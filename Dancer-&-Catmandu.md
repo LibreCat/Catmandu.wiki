@@ -1,0 +1,1 @@
+Catmandu integrates very well with Perl frameworks such as [Dancer](http://www.perldancer.org/) for <i>easy and fun webapp development</i>. In the text below we will use our Catmandu tools to create small demo application: a web search engine that can be fed with CSV files.
