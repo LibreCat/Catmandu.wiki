@@ -1,7 +1,5 @@
 Exporters are Catmandu packages to export data from an application. As input they can get native Perl hashes or arrays but also Iterators to stream huge data sets.
 
-Exporters are Catmandu packages to export data from an application. As input they can get native Perl hashes or arrays but also Iterators to stream huge data sets.
-
 Here is an example using our Mock importer to stream 1 million Perl hashes through an Exporter:
 
     use Catmandu::Exporter::YAML;
