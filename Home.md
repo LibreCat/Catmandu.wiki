@@ -14,6 +14,7 @@ Contributions are very welcome!
 * [[Stores]]
 * [[Fixes]]
     * [[Fixes Cheat Sheet]]
+* [[Plugins]]
 * [[Dancer & Catmandu]]
 * [[Cheat sheets]]
   * [[Command line client Cheat Sheet]]
