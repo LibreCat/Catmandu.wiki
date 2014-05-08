@@ -283,3 +283,47 @@ After running the last command <tt>bin/elasticsearch</tt> we have started the se
     $store->bag->add_many($importer);
 
     $store->bag->commit;
+
+All records in the file 'test.yaml' should be available now index. We can test this by executing a new script to read all records stored in the store:
+
+    use Catmandu::Store::ElasticSearch;
+    use Data::Dumper;
+
+    my $store = Catmandu::Store::ElasticSearch->new(index_name => 'demo');
+
+    $store->bag->each(sub {
+       my $obj = shift;
+       print Dumper($obj);
+    });
+
+If everything work correct you should something like this:
+
+    $VAR1 = {
+            'first' => 'Charly',
+            '_id' => '96CA6692-9AD2-11E1-8800-92A3DA44A36C',
+            'last' => 'Parker',
+            'job' => 'Artist'
+          };
+    $VAR1 = {
+            'first' => 'Joseph',
+            '_id' => '96CA87F8-9AD2-11E1-B760-84F8F47D3A65',
+            'last' => 'Ratzinger',
+            'job' => 'Pope'
+          };
+    $VAR1 = {
+            'first' => 'Albert',
+            '_id' => '96CA83AC-9AD2-11E1-B1CD-CC6B8E6A771E',
+            'last' => 'Einstein',
+            'job' => 'Physicist'
+          };
+
+The ElasticSearch store even provides an implementation of the Lucene and CQL query language:
+
+    my $hits = $store->bag->searcher(query => 'first:Albert');
+
+    $hits->each(sub {
+       my $obj = shift;
+       printf "%s %s\n" , $obj->{first} , $obj->{last};
+    });
+
+This last example will print 'Albert Einstein' as result. Clinton Gormley did some great work in providing a Perl client for ElasticSearch. Searching complex objects can be done by using a dot syntax e.g. 'record.titles.0.subtitle:"My Funny Valentine"'. The beauty of ElasticSearch is that it is completely painless to setup and requires no schema: indexing data is simply done by using JSON over HTTP. All your fields are indexed automatically.
