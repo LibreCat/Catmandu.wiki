@@ -11,7 +11,7 @@ Catmandu provides a suite of Perl modules to ease the import, storage, retrieval
 
 With Catmandu we want to make it easier to extract, transform and load library related data such as: MARC, MAB, OAI-PMH, Z39.50, SRU, RDF and much more. Using small transformation language called **Fix**, we want to ease the communication between domain specialists and programmers how data should be transformed.
 
-##Where to go form here?
+##Where to go from here?
 
 * Install the software! [Here](https://github.com/LibreCat/Catmandu/wiki/Install) are some hints
 * Or try or online [demo](http://demo.librecat.org/)
