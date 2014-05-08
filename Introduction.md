@@ -327,3 +327,95 @@ The ElasticSearch store even provides an implementation of the Lucene and CQL qu
     });
 
 This last example will print 'Albert Einstein' as result. Clinton Gormley did some great work in providing a Perl client for ElasticSearch. Searching complex objects can be done by using a dot syntax e.g. 'record.titles.0.subtitle:"My Funny Valentine"'. The beauty of ElasticSearch is that it is completely painless to setup and requires no schema: indexing data is simply done by using JSON over HTTP. All your fields are indexed automatically.
+
+###Lazy
+
+Most of the Catmandu processing doesn't require you to write any Perl code. With command line tools you can store data files into databases, index your data, export data in various formats and provide basis data cleanup operations.
+
+Say, you have a YAML file 'test.yml' like:
+
+    ---
+    first: Charly
+    last: Parker
+    job: Artist
+    ---
+    first: Albert
+    last: Einstein
+    job: Physicist
+    ---
+    first: Joseph
+    last: Ratzinger
+    job: Pope
+    ...
+
+and you are required to transform it into JSON. Using the '<tt>catmandu</tt>' command you can do this with these options:
+
+    $ catmandu data --from-importer YAML --into-exporter JSON < test.yml
+
+Basically you connect a YAML importer to a JSON exporter.
+
+Need some fancy export? Then use the Template exporter which uses a template file like 'test.xml.tt' below to render the output.
+
+    <foo>
+     <first>[% first %]</first>
+     <last>[% last %]</last>
+     <job>[% job %]</job>
+    </foo>
+
+To run the 'catmandu' command you need to provide 'Template' as the exporter to write into and a full path to the template file (without the .tt extension). Note that optional arguments for Importers and Exporters can be provided with the '--from-[NAME]' , '--into-[NAME]' syntax:
+
+    $ catmandu data --from-importer YAML --into-exporter Template --into-template `pwd`/test.xml < test.yml
+
+Which produces the output:
+
+    <foo>
+     <first>Charly</first>
+     <last>Parker</last>
+     <job>Artist</job>
+    </foo>
+    <foo>
+     <first>Albert</first>
+     <last>Einstein</last>
+     <job>Physicist</job>
+    </foo>
+    <foo>
+     <first>Joseph</first>
+     <last>Ratzinger</last>
+     <job>Pope</job>
+    </foo>
+
+Using this command line tools indexing data becomes also very easy. Boot up the ElasticSearch and run the command below to index the test.yml file:
+
+    $ catmandu data -v --into-store ElasticSearch --into-index_name demo --into-bag data --from-importer YAML < test.yml
+
+To show the results from your hard word we can export all the records from the ElasticSearch store:
+
+    $ catmandu data --from-store ElasticSearch --from-bag data --from-index_name demo
+    {"first":"Albert","_id":"3A07B0F8-0973-11E2-98F8-F84380C42756","last":"Einstein","job":"Physicist"}
+    {"first":"Charly","_id":"3A0792D0-0973-11E2-8724-A22A2812F5B2","last":"Parker","job":"Artist"}
+    {"first":"Joseph","_id":"3A07B5EE-0973-11E2-97BF-E053E6A92BE5","last":"Ratzinger","job":"Pope"}
+
+We can even be more lazy by creating a catmandu.yml file containing the connection parameters to the ElasticSearch:
+
+    ---
+    store:
+     default:
+      package: ElasticSearch
+      options:
+        index_name: demo
+
+Using the configuration file above indexation of YAML data can be done like this:
+
+    $ catmandu data -v --into-bag data --from-importer YAML < ~/Desktop/test.yaml
+
+And exporting all data can be done like this:
+
+    $ catmandu data --from-bag data
+
+For Catmandu stores that support a query language, exporting data can be very powerfull using the '--query' option. E.g. we can export all records about 'Einstein' from our ElasticSearch store using:
+
+    $ catmandu data --from-bag data --query "Einstein"
+
+***
+
+If you are interested in writing web applications, then please proceed to part 2 of this tutorial: [Dancer & Catmandu](Dancer).
