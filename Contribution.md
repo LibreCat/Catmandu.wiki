@@ -68,9 +68,7 @@ A good way to help the project is to find a failing build log on the CPAN
 testers: <http://www.cpantesters.org/distro/D/Catmandu.html>
 
 If you find a failing test report or another kind of bug, feel free to report it as a GitHub issue:
-<http://github.com/LibreCat/Catmandu/issues>.
-
-Please make sure the bug you're reporting does not yet exist.
+<http://github.com/LibreCat/Catmandu/issues>. Please make sure the bug you're reporting does not yet exist.
 
 ## ENVIRONMENT AND PATCH SUBMISSION
 
@@ -128,10 +126,7 @@ Install cpanm on your brewed version of perl.
 
 ### Install dependencies (required)
 
-Install Module::Build
-
-    $ cpanm Module::Build
-
+*this section needs to be rewritten to reflect the change to [Dist::Milla](https://metacpan.org/pod/Dist::Milla)*
 
 ### Get Catmandu sources
 
@@ -169,20 +164,18 @@ Here is the workflow for submitting a patch:
 
 2. Clone your fork to have a local copy using the following command:
 
-       $ git clone git://github.com/$myname/Catmandu.git
+        $ git clone git://github.com/$myname/Catmandu.git
 
-=item *
+3. As a contributor, you should **always** work on the `dev` branch of
+   your clone (`master` is used only for building releases).
 
-As a contributor, you should **always** work on the `dev` branch of
-your clone (`master` is used only for building releases).
+        $ git remote add upstream https://github.com/LibreCat/Catmandu.git
+        $ git fetch upstream
+        $ git checkout -b dev upstream/dev
 
-    $ git remote add upstream https://github.com/LibreCat/Catmandu.git
-    $ git fetch upstream
-    $ git checkout -b dev upstream/dev
-
-This will create a local branch in your clone named `dev` and that
-will track the official `dev` branch. That way, if you have more or
-less commits than the upstream repo, you'll be immediately notified by git.
+   This will create a local branch in your clone named `dev` and that
+   will track the official `dev` branch. That way, if you have more or
+   less commits than the upstream repo, you'll be immediately notified by git.
 
 =item *
 
