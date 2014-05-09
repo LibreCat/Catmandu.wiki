@@ -25,6 +25,7 @@ echo '{"hello":"world"}' | catmandu convert to YAML
 * [[Cheat sheets]]
   * [[Command line client Cheat Sheet]]
   * [[Fixes Cheat Sheet]]
+  * [[Cookbook]]
 
 ## Where to go from here?
 
