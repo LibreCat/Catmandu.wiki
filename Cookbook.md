@@ -77,7 +77,7 @@ Here we send the output to the /dev/null to show the verbose messages.
     my $exporter = Catmandu->exporter(CSV);
 
     $exporter->add_many(
-         $fixer->fix($importer)->benchmark
+         $fixer->fix($importer->benchmark)
     );
 
     $exporter->commit;
