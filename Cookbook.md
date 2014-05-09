@@ -59,3 +59,11 @@ or if you like an CSV file
     );
 
     $exporter->commit;
+
+##### Show the speed of importing records from the command line
+
+Hint: use the <tt>-v</tt> option
+
+    $ catmandu convert -v OAI --url https://biblio.ugent.be/oai to CSV --fix 'retain_field("_id")' > /dev/null
+
+Here we send the output to the /dev/null to show the verbose messages.
