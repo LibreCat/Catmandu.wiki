@@ -30,6 +30,7 @@ echo '{"hello":"world"}' | catmandu convert to YAML
 
 * [Install](installation) the software!
 * Or try the [online demo](http://demo.librecat.org/)
+* Look a [presentation](files/presentation3.pdf)
 * Use the [[cheat sheets]]
 * And if you are a programmer, read the dirty details in this documentation
   for [[contributing]]
