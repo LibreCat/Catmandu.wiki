@@ -67,3 +67,17 @@ Hint: use the <tt>-v</tt> option
     $ catmandu convert -v OAI --url https://biblio.ugent.be/oai to CSV --fix 'retain_field("_id")' > /dev/null
 
 Here we send the output to the /dev/null to show the verbose messages.
+
+##### Show the speed of importing records from your Perl program
+
+    use Catmandu;
+
+    my $importer = Catmandu->importer(OAI,url => 'https://biblio.ugent.be/oai');
+    my $fixer    = Catmandu->fixer('retain_field("_id")');
+    my $exporter = Catmandu->exporter(CSV);
+
+    $exporter->add_many(
+         $fixer->fix($importer)->benchmark
+    );
+
+    $exporter->commit;
