@@ -1,4 +1,4 @@
-Welcome to the **[Catmandu documentation wiki](https://github.com/LibreCat/Catmandu/wiki)**!
+Welcome to the Catmandu documentation, located at <https://github.com/LibreCat/Catmandu/wiki>!
 
 ```bash
 echo '{"hello":"world"}' | catmandu convert to YAML
@@ -20,7 +20,10 @@ echo '{"hello":"world"}' | catmandu convert to YAML
     * [[Fix language]]
     * [[Fix packages]]
     * [[Fixes Cheat Sheet]]
-* [[Plugins]]
+* Extended features
+  * [[Plugins]]
+  * [[Validators]]
+  * [[Binds]]
 * [[Dancer & Catmandu]]
 * [[Cheat sheets]]
   * [[Command line client Cheat Sheet]]
@@ -34,4 +37,4 @@ echo '{"hello":"world"}' | catmandu convert to YAML
 * Look a [presentation](files/presentation3.pdf)
 * Use the [[cheat sheets]]
 * And if you are a programmer, read the dirty details in this documentation
-  for [[contributing]]
+  for [[contribution]]
