@@ -37,3 +37,11 @@ E.g.
 
     $exporter->add_many($importer);
     $exporter->commit;
+
+##### Extract all identifiers from an OAI repository from the command line
+  
+    $ catmandu convert OAI --url https://biblio.ugent.be/oai --fix 'retain_field("_id")'
+
+or if you like an CSV file
+
+    $ catmandu convert OAI --url https://biblio.ugent.be/oai to CSV --fix 'retain_field("_id")'
