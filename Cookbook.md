@@ -1,1 +1,29 @@
-Add recipes here
+##### Install Catmandu OAI processing on your computer
+
+Make sure you have <tt>cpanm</tt> (hint: <tt>$ cpan App::cpanminus</tt>) installed.
+ 
+   $ cpanm Catmandu::OAI
+
+##### Read Dublin Core records from an OAI repository from the command line
+
+1. Goto: http://www.opendoar.org/
+2. Find a repository of choice
+3. Read the base URL of the repository from the 'OAI-PMH'
+4. Execute in a terminal the <tt>catmandu import</tt> command with the URL found in the OAI-PPMH field
+
+E.g.
+
+    $ catmandu convert OAI --url https://biblio.ugent.be/oai
+
+##### Read Dublin Core records from an OAI repository in your Perl code
+
+    use Catmandu;
+
+    Catmandu->importer(OAI,url => 'https://biblio.ugent.be/oai')->each(sub {
+       my $record = shift;
+       print "$record\n";
+    });
+
+##### Convert Dublin Core records from an OAI repository into YAML from the command line
+
+    $ catmandu convert OAI --url https://biblio.ugent.be/oai to YAML
