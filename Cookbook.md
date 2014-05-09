@@ -45,3 +45,17 @@ E.g.
 or if you like an CSV file
 
     $ catmandu convert OAI --url https://biblio.ugent.be/oai to CSV --fix 'retain_field("_id")'
+
+##### Extract all identifiers from an OAI repository into CSV in your Perl code
+
+    use Catmandu;
+
+    my $importer = Catmandu->importer(OAI,url => 'https://biblio.ugent.be/oai');
+    my $fixer    = Catmandu->fixer('retain_field("_id")');
+    my $exporter = Catmandu->exporter(CSV);
+
+    $exporter->add_many(
+         $fixer->fix($importer)
+    );
+
+    $exporter->commit;
