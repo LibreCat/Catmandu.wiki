@@ -27,3 +27,13 @@ E.g.
 ##### Convert Dublin Core records from an OAI repository into YAML from the command line
 
     $ catmandu convert OAI --url https://biblio.ugent.be/oai to YAML
+
+##### Convert Dublin Core records from an OAI repository into YAML in your Perl code
+
+    use Catmandu;
+
+    my $importer = Catmandu->importer(OAI,url => 'https://biblio.ugent.be/oai');
+    my $exporter = Catmandu->exporter(YAML);
+
+    $exporter->add_many($importer);
+    $exporter->commit;
