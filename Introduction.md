@@ -1,21 +1,14 @@
-Catmandu provides [[command line client]] and a suite of Perl modules to ease the import, storage, retrieval, export and transformation of data.
+**Catmandu** is a data processing toolkit developed as part of the [LibreCat] project. Catmandu provides a [[command line client]] and a suite of Perl modules to ease the import, storage, retrieval, export and transformation of data.
+
+With Catmandu we want to make it easier to extract, transform data such as: JSON, YAML, CSV, MARC, MAB, OAI-PMH, Z39.50, SRU, RDF and much more. Using small transformation language called [[Fix language]], we want to ease the communication between domain specialists and programmers how data should be transformed.
 
 Combine Catmandu modules with web application frameworks such as [PSGI/Plack](http://plackperl.org/) document stores such as [MongoDB](http://www.mongodb.org/) and full text indexes as [Solr](http://lucene.apache.org/solr/) to create a rapid development environment for digital library services such as institutional repositories and search engines.
-
-With Catmandu we want to make it easier to extract, transform data such as: JSON, YAML, CSV, MARC, MAB, OAI-PMH, Z39.50, SRU, RDF and much more. Using small transformation language called **[[Fix language]]**, we want to ease the communication between domain specialists and programmers how data should be transformed.
 
 In other words, Catmandu facilitates processing of open data, big data, data science, data journalism, and other buzzwords!
 
 ### Where do we use it?
 
-In the [LibreCat](http://librecat.org) project it is our goal to provide in open source a set of programming components to build up digital libraries services suited to your local needs. Here is an example of the projects we are working on:
-
-* **LibreCat-Catalog** :  a next generation institutional repository (in development).
-* **LibreCat-Citation** : a [CSL](http://citationstyles.org/) based citation list (in development).
-* **LibreCat-Search** : an [ElasticSearch](ttp://www.elasticsearch.org/) based front-end for institutional repositories. [GitHub](https://github.com/Universiteitsbibliotheek/MeerCat)
-* **LibreCat-Grim** : a [Solr](http://lucene.apache.org/solr/)/(IIPImage)[http://iipimage.sourceforge.net/]  based image database.
-* **LibreCat-Archive** : a [Fedora Commons](http://fedora-commons.org/) based digital repository.
-* **LibreCat-Imaging** : a [MediaMosa](http://mediamosa.org/) based digitization workflow engine.
+Catmandu is used in the [[LibreCat]] project for several applications.
 
 We have more than 60 Catmandu projects available at [GitHub LibreCat](https://github.com/organizations/LibreCat).
 
@@ -33,12 +26,12 @@ As programmers, we would like to reuse our code and algorithms as easy as possib
 
 #### Schemaless databases
 
- Working with native Perl hashes and arrays we would like to use an easy mechanism to store and index this data in a database of choice. In the past it was a nuisance to create database schemas and indexes to store and search your data. Certainly in institutional repositories this can be a ongoing job for a programmer because the metadata schemas are not fixed in time. Any new report will require you to add new data fields and new relations for which you need to change your database schema. With the introduction of schemaless databases the storage of complex records is really easy. Create a Perl hash excute the function 'add' and your record is stored into the database. Execute 'get' to load a Perl hash from the database in memory. With our _ElasticSearch_ plugin we even can provide you a CQL style query language for retrieval.
+Working with native Perl hashes and arrays we would like to use an easy mechanism to store and index this data in a database of choice. In the past it was a nuisance to create database schemas and indexes to store and search your data. Certainly in institutional repositories this can be a ongoing job for a programmer because the metadata schemas are not fixed in time. Any new report will require you to add new data fields and new relations for which you need to change your database schema. With the introduction of schemaless databases the storage of complex records is really easy. Create a Perl hash excute the function 'add' and your record is stored into the database. Execute 'get' to load a Perl hash from the database in memory. With our _ElasticSearch_ plugin we even can provide you a CQL style query language for retrieval.
 
 
     my $obj = { name => { last => 'Bond' , full => 'James Bond' } , occupation => 'Secret Agent' };
     $store->bag->add($obj);
-    
+
     $store->bag->search(cql_query => 'name.last = Bond')->each(sub {
         my $obj = shift;
         printf "%s\n" , $obj->{name}->{full};
@@ -46,69 +39,7 @@ As programmers, we would like to reuse our code and algorithms as easy as possib
 
 ### Before you start
 
-See [[Installation]].
-
-### Importer
-
-Importers are Catmandu packages to read data into an application. We provide importers for MARC, JSON, YAML, CSV, Excel, and other input formats. One can also import from remote sources for instance via Atom and OAI-PMH endpoints. See [[Importers]] for details and examples.
-
-### Exporters
-
-See [[Exporters]] for details and examples.
-
-### Iterable
-
-The Iterable package provides many list methods to process large streams of records. Most of the methods are lazy if the underlying datastream supports it. While all of the data in Catmandu are native Perl hashes and arrays it can be impratical to load a result set of thousands of records into memory. Most Catmandu packages such as Importer, Exporter, Store provide therefor an Iterable implementation.
-
-Using a 'Mock' importer we can generate some Perl hashes on-the-fly and show the functionality provided by
- Iterable:
-
-    use Catmandu::Importer::Mock;
-    my $it = Catmandu::Importer::Mock->new(size => 10);
-
-With `each` you can loop over all the items in an iterator:
-
-    $it->each(sub {
-         printf "My n is %d\n" , shift->{n};
-    });
-
-Using <tt>any</tt>, <tt>many</tt>, <tt>all</tt> you can test for the existence of items in an Iterator:
-
-    my $answer = $it->any(sub { shift->{n} > 4});
-    printf "Iterator contains n > 4 = %s\n" , $answer ? 'TRUE' : 'FALSE';
-
-    my $answer = $it->many(sub { shift->{n} > 8});
-    printf "Iterator contains n > 8 = %s\n" , $answer ? 'TRUE' : 'FALSE';
-
-    my $answer = $it->all(sub { shift->{n} =~ /^\d+$/});
-    printf "Iterator contains only digits = %s\n" , $answer ? 'TRUE' : 'FALSE';
-
-<tt>map</tt> and <tt>reduce</tt> are functions that evaluate a function on all the items in an iterator to procude a new iterator or a summary of the results:
-
-    # $it contains: [ { n => 1 } , { n => 2 } , ... ];
-    my $ret = $it->map(sub {
-       my $hash = shift;
-       { n => $hash->{n} * 2 }
-    });
-
-    # $ret contains : [ { n => 2 } , { n => 4 } , ... ];
-
-    my $result = $it->reduce(0,sub {
-       my $prev = shift;
-       my $this = shift->{n} * 2;
-       $prev + $this;
-    });
-    printf "SUM [ Iterator * 2] = %d\n" , $result;
-
-The Iterable package provides many more functions such as: to_array, count, each, first, slice, take, group, tap, detect, select, reject, any, many, all, map, reduce and invoke.
-
-### Fixes
-
-See [[Fixes]] for details and examples.
-
-### Stores
-
-See [[Stores]] for details and examples.
+See [[Installation]] for installation and [[Concepts]] for basic terms.
 
 ### Lazy
 
@@ -130,7 +61,7 @@ Say, you have a YAML file `test.yml` like:
     job: Pope
     ...
 
-and you are required to transform it into JSON. Using the '<tt>catmandu</tt>' command you can do this with these options:
+and you are required to transform it into JSON. Using the '`catmandu`' command you can do this with these options:
 
     $ catmandu data --from-importer YAML --into-exporter JSON < test.yml
 
