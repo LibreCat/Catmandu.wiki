@@ -24,7 +24,9 @@ echo '{"hello":"world"}' | catmandu convert to YAML
   * [[Plugins]]
   * [[Validators]]
   * [[Binds]]
-* [[Dancer & Catmandu]]
+* Beyond Catmandu
+  * [[Dancer & Catmandu]]
+  * [[Missing modules]]
 * [[Cheat sheets]]
   * [[Command line client Cheat Sheet]]
   * [[Fixes Cheat Sheet]]
