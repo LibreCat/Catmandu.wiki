@@ -1,5 +1,6 @@
+[[Home]] |
 [[Introduction]] |
-[[Command line client]] |
+[client](Command line client) |
 [[Importers]] |
 [[Exporters]] |
 [[Stores]] |
