@@ -2,6 +2,12 @@ This page summarizes ideas and plans for additional Catmandu modules with [[Impo
 
 **Catmandu::Store::GoogleSpreadsheet**: use A Google Drive/Docs Spreadsheet as store for reading and writing tabular data. See [API documentation](https://developers.google.com/google-apps/spreadsheets/) and [Net::GoogleDrive](https://metacpan.org/pod/Net::GoogleDrive) for a very basic interface.
 
+**Catmandu::Exporter::Table**: export ASCII table such as implemented by [csvlook](http://csvkit.readthedocs.org/en/0.7.3/scripts/csvlook.html) (see [this example](http://csvkit.readthedocs.org/en/latest/tutorial/examining_the_data.html#reading-through-data-with-csvlook-and-less). The exporter may be configured for more table formats, such as [described here](http://johnmacfarlane.net/pandoc/demo/example9/pandocs-markdown.html#tables).
+
+**Catmandu::Fix::jq**: filter records as implemented by the [jq](https://stedolan.github.io/jq/) command line tool. An easy implementation could pass JSON to `jq` and parse the result.
+
 **Catmandu::Validator::JSONSchema**: validate based on a [JSON Schema](http://json-schema.org/)
+
+**Catmandu::Validator::Entails**: validate by entailed record, as implemented by [Test::JSON::Entails](https://metacpan.org/pod/Test::JSON::Entails)
 
 ...
