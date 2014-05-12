@@ -14,7 +14,7 @@ This page summarizes ideas and plans for additional Catmandu modules with [[Impo
 
 **Catmandu::Validator::Entails**: validate by entailed record, as implemented by [Test::JSON::Entails](https://metacpan.org/pod/Test::JSON::Entails)
 
-**Catmandu::Fix::Bind::valiate**: validate a record inside the Fix language. E.g.
+**Catmandu::Fix::Bind::validate**: validate a record inside the Fix language. E.g.
 
     # This will reject the record if it the resulting fixes create an invalid record
     do validate(JSONSchema)
