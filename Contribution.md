@@ -74,7 +74,7 @@ If you find a failing test report or another kind of bug, feel free to report it
 
 ### Set up a development environment
 
-If you want to submit a patch for Catmandu, you need git and very likely also milla.
+If you want to submit a patch for Catmandu, you need git and very likely also <tt>milla</tt> (<Dist::Milla>).
 We also recommend perlbrew (see below) to test and develop Catmandu on a recent version of perl. We also
 suggest <App::cpanminus>) to quickly and comfortably install perl modules under perlbrew.
 
