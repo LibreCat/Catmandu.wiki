@@ -21,4 +21,7 @@ This page summarizes ideas and plans for additional Catmandu modules with [[Impo
 
 **Catmandu::Importer::Europeana**: See also http://www.theeuropeanlibrary.org/tel4/access
 
+**Catmandu::Importer::Sleep**: See also http://dataprotocols.org/sleep/
+
+
 ...
