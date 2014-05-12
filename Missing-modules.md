@@ -4,6 +4,10 @@ This page summarizes ideas and plans for additional Catmandu modules with [[Impo
 
 **Catmandu::Exporter::Table**: export ASCII table such as implemented by [csvlook](http://csvkit.readthedocs.org/en/0.7.3/scripts/csvlook.html) (see [this example](http://csvkit.readthedocs.org/en/latest/tutorial/examining_the_data.html#reading-through-data-with-csvlook-and-less). The exporter may be configured for more table formats, such as [described here](http://johnmacfarlane.net/pandoc/demo/example9/pandocs-markdown.html#tables).
 
+**Catmandu::Exporter::SPARUL or Catmandu::Exporter::SPARQL**
+
+**Catmandu::Exporter::RDFPatch**
+
 **Catmandu::Fix::jq**: filter records as implemented by the [jq](https://stedolan.github.io/jq/) command line tool. An easy implementation could pass JSON to `jq` and parse the result.
 
 **Catmandu::Validator::JSONSchema**: validate based on a [JSON Schema](http://json-schema.org/)
@@ -32,5 +36,9 @@ This page summarizes ideas and plans for additional Catmandu modules with [[Impo
 **Catmandu::Importer::METS**
 
 And all the [rest](http://en.wikipedia.org/wiki/Metadata_standards)
+
+**Catmandu::Importer::RDF**
+
+**Catmandu::Importer::SPARQL**
 
 ...
