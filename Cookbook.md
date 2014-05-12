@@ -19,7 +19,7 @@ E.g.
 
     use Catmandu;
 
-    Catmandu->importer(OAI,url => 'https://biblio.ugent.be/oai')->each(sub {
+    Catmandu->importer('OAI',url => 'https://biblio.ugent.be/oai')->each(sub {
        my $record = shift;
        print "$record\n";
     });
@@ -32,8 +32,8 @@ E.g.
 
     use Catmandu;
 
-    my $importer = Catmandu->importer(OAI,url => 'https://biblio.ugent.be/oai');
-    my $exporter = Catmandu->exporter(YAML);
+    my $importer = Catmandu->importer('OAI',url => 'https://biblio.ugent.be/oai');
+    my $exporter = Catmandu->exporter('YAML');
 
     $exporter->add_many($importer);
     $exporter->commit;
@@ -50,9 +50,9 @@ or if you like an CSV file
 
     use Catmandu;
 
-    my $importer = Catmandu->importer(OAI,url => 'https://biblio.ugent.be/oai');
+    my $importer = Catmandu->importer('OAI',url => 'https://biblio.ugent.be/oai');
     my $fixer    = Catmandu->fixer('retain_field("_id")');
-    my $exporter = Catmandu->exporter(CSV);
+    my $exporter = Catmandu->exporter('CSV');
 
     $exporter->add_many(
          $fixer->fix($importer)
@@ -72,9 +72,9 @@ Here we send the output to the /dev/null to show the verbose messages.
 
     use Catmandu;
 
-    my $importer = Catmandu->importer(OAI,url => 'https://biblio.ugent.be/oai');
+    my $importer = Catmandu->importer('OAI',url => 'https://biblio.ugent.be/oai');
     my $fixer    = Catmandu->fixer('retain_field("_id")');
-    my $exporter = Catmandu->exporter(CSV);
+    my $exporter = Catmandu->exporter('CSV');
 
     $exporter->add_many(
          $fixer->fix($importer->benchmark)
