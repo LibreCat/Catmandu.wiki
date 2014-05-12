@@ -23,5 +23,10 @@ This page summarizes ideas and plans for additional Catmandu modules with [[Impo
 
 **Catmandu::Importer::Sleep**: See also http://dataprotocols.org/sleep/
 
+**Catmandu::Importer::ONIX**
+
+**Catmandu::Importer::EAD**
+
+**Catmandu::Importer::METS**
 
 ...
