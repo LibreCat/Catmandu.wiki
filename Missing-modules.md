@@ -29,4 +29,6 @@ This page summarizes ideas and plans for additional Catmandu modules with [[Impo
 
 **Catmandu::Importer::METS**
 
+And all the [rest](http://en.wikipedia.org/wiki/Metadata_standards)
+
 ...
