@@ -81,3 +81,48 @@ Here we send the output to the /dev/null to show the verbose messages.
     );
 
     $exporter->commit;
+
+#### See some debug messages
+
+Make sure you have `Log::Log4perl` installed (hint: `$ cpan Log::Log4perl`).
+
+In your main program do:
+
+    use Log::Any::Adapter;
+    use Log::Log4perl;
+    
+    Log::Any::Adapter->set('Log4perl');
+    Log::Log4perl::init('./log4perl.conf');
+
+    ...your code...
+
+with log4perl.conf like:
+
+    log4perl.rootLogger=DEBUG,STDOUT
+    log4perl.appender.STDOUT=Log::Log4perl::Appender::Screen
+    log4perl.appender.STDOUT.stderr=1
+    log4perl.appender.STDOUT.utf8=1
+
+    log4perl.appender.STDOUT.layout=PatternLayout
+    log4perl.appender.STDOUT.layout.ConversionPattern=%d [%P] - %p %l time=%r : %m%n
+
+You will see now Catmandu log messages (e.g. for Fixes). 
+
+If you want to add logging functionality in your own Perl modules you have two options;
+
+1) Your package is a Catmandu::Importer , Catmandu::Fix or Catmandu::Exporter. In this case 
+you are lucky because you have a logger as part of your instance:
+
+    $self->log->debug('blablabla');  # where $self is an Importer,Fix or Exporter instance
+
+2) You need to create the logger yourself. With Moo this can be very easy:
+
+    package Foo::Bar;
+
+    use Moo;
+    with 'MooX::Log::Any';
+
+    sub bar {
+        my $self = shift;
+        $self->log->debug('tadaah');
+    }
