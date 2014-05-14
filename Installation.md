@@ -11,7 +11,6 @@ Here are some Catmandu installation hints for various platforms.
 yum groupinstall "Development Tools"
 yum install perl-ExtUtils-MakeMaker
 yum install perl-CPAN -y
-yum install libyaz-devel -y
 yum install gcc -y
 yum install tcp_wrappers-devel -y
 yum install expat expat-devel -y
