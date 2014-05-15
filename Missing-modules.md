@@ -52,3 +52,5 @@ And all the [rest](http://en.wikipedia.org/wiki/Metadata_standards)
 **Catmandu::Validator::Entails**: validate by entailed record, as implemented by [Test::JSON::Entails](https://metacpan.org/pod/Test::JSON::Entails)
 
 **Catmandu::Validator::Moose**: validate with a given Moose class [as described here](http://blogs.perl.org/users/samuel_kaufman/2014/05/validating-nested-json-hashes-with-moose.html)
+
+**Catmandu::Validator::cmd**: validate with an external command. See https://github.com/LibreCat/Catmandu-Fix-cmd/issues/2
