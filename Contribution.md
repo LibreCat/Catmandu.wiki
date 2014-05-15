@@ -37,9 +37,24 @@ ideally by submitting a patch (pull request) with your fix or suggestion
 
 ### Code
 
-To contribute to Catmandu's core code, see the general [[Development Guidelines]] and [[Patch Submission]]. 
+To can contribute to Catmandu's core code or extend the functionality by new [[Importers]], [[Exporters]], [[Stores]], [[Fix packages]], [[Validators]], [[Binds]], or [[Plugins]]. Have a look at the list of [[missing modules]] for existing ideas and resources for new Catmandu modules. Feel also free to add new ideas and links there.
 
-You can also extend the functionality by new [[Importers]], [[Exporters]], [[Stores]], [[Fix packages]], [[Validators]], [[Binds]], or [[Plugins]]. Have a look at the list of [[missing modules]] for existing ideas and resources for new Catmandu modules. Feel also free to add new ideas and links there.
+For more detailed guidelines, see:
+
+* [[development setup]] for how to set up a development environment
+* [[patch submission]] for how to submit patches using the GitHub workflow
+* [[coding guidelines]] for how to write readable code and documentation
+
+## Quality Supervision and Reporting Bugs
+
+We can measure our quality using the CPAN testers platform:
+<http://www.cpantesters.org>.
+
+A good way to help the project is to find a failing build log on the CPAN
+testers: <http://www.cpantesters.org/distro/D/Catmandu.html>
+
+If you find a failing test report or another kind of bug, feel free to report it as a GitHub issue:
+<http://github.com/LibreCat/Catmandu/issues>. Please make sure the bug you're reporting does not yet exist.
 
 ## RESOURCES FOR DEVELOPERS
 
