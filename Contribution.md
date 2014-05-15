@@ -1,8 +1,4 @@
-This guide has been written to help anyone interested in contributing to the
-development of Catmandu.
-
-Please read this guide before contributing to Catmandu or related projects, to avoid wasted effort and
-maximizing the chances of your contributions being used.
+This guide has been written to help anyone interested in contributing to the development of Catmandu. Please read this guide before contributing to Catmandu or related projects, to avoid wasted effort and maximizing the chances of your contributions being used.
 
 ## WAYS TO CONTRIBUTE
 
@@ -41,8 +37,7 @@ ideally by submitting a patch (pull request) with your fix or suggestion
 
 ### Code
 
-You can write extensions (plugins) for Catmandu extending core functionality or
-contribute to Catmandu's core code, see "Patch Submission" below.
+To contribute to Catmandu's core code, see "Patch Submission" below. You can also extend the functionality by new [[Importers]], [[Exporters]], [[Stores]], [[Fix packages]], [[Validators]], [[Binds]], or [[Plugins]]. Have a look at the list of [[missing modules]] for existing ideas and resources for new Catmandu modules. Feel also free to add new ideas and links there. 
 
 ## GENERAL DEVELOPMENT GUIDELINES
 
