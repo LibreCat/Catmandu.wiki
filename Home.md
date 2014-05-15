@@ -10,7 +10,6 @@ echo '{"hello":"world"}' | catmandu convert to YAML
     * [[Installation]]
     * [[Concepts]]
     * [[Items]]
-    * [[Contribution]]
 * [[Command line client]]
     * [[Configuration]]
     * [[Command line client Cheat Sheet]]
@@ -29,11 +28,12 @@ echo '{"hello":"world"}' | catmandu convert to YAML
 * Beyond Catmandu
   * [[Dancer & Catmandu]]
   * [[Missing modules]]
+* [[Contribution]]
+  * [[Coding guidelines]]
 * [[Cheat sheets]]
   * [[Command line client Cheat Sheet]]
   * [[Fixes Cheat Sheet]]
   * [[Cookbook]]
-  * [[Coding guides]]
 
 *Where to go from here?*
 
