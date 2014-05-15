@@ -37,12 +37,12 @@ ideally by submitting a patch (pull request) with your fix or suggestion
 
 ### Code
 
-To contribute to Catmandu's core code, see "Patch Submission" below. You can also extend the functionality by new [[Importers]], [[Exporters]], [[Stores]], [[Fix packages]], [[Validators]], [[Binds]], or [[Plugins]]. Have a look at the list of [[missing modules]] for existing ideas and resources for new Catmandu modules. Feel also free to add new ideas and links there. 
+To contribute to Catmandu's core code, see "Patch Submission" below. You can also extend the functionality by new [[Importers]], [[Exporters]], [[Stores]], [[Fix packages]], [[Validators]], [[Binds]], or [[Plugins]]. Have a look at the list of [[missing modules]] for existing ideas and resources for new Catmandu modules. Feel also free to add new ideas and links there.
 
 ## GENERAL DEVELOPMENT GUIDELINES
 
 This section lists high-level recommendations for developing Catmandu, for more
-detailed guidelines, see "Coding Guidelines" below.
+detailed guidelines, see the [[Coding guidelines]].
 
 ### Quality Assurance
 
