@@ -23,9 +23,9 @@ echo '{"hello":"world"}' | catmandu convert to YAML
     * [[Fix packages]]
     * [[Fixes Cheat Sheet]]
 * Extended features
-  * [[Plugins]]
   * [[Validators]]
   * [[Binds]]
+  * [[Plugins]]
 * Beyond Catmandu
   * [[Dancer & Catmandu]]
   * [[Missing modules]]
@@ -33,6 +33,7 @@ echo '{"hello":"world"}' | catmandu convert to YAML
   * [[Command line client Cheat Sheet]]
   * [[Fixes Cheat Sheet]]
   * [[Cookbook]]
+  * [[Coding guides]]
 
 *Where to go from here?*
 
