@@ -12,13 +12,13 @@ Catmandu provides exporters for BibTeX, CSV, JSON, RIS, XLS and YAML. If you nee
 
 As an example lets create an exporter for an Perl array of hashes <tt>$data</tt> using a template:
 
-   use Catmandu::Exporter::Template;
-   my $data     = [
+    use Catmandu::Exporter::Template;
+    my $data     = [
        { name => { first => 'James' , last => 'Bond' } , occupation => 'Secret Agent' } ,
        { name => { first => 'Ernst' , last => 'Blofeld' } , occupation => 'Supervillain' } ,
-   ];
-   my $exporter = Catmandu::Exporter::Template->new(template => '/home/phochste/example.tt');
-   $exporter->add_many($data);
+    ];
+    my $exporter = Catmandu::Exporter::Template->new(template => '/home/phochste/example.tt');
+    $exporter->add_many($data);
 
 The template [example.tt](files/example.tt) will be rendered for every hash in the array `$data` (or for every item in an Iterable `$data`).
 
