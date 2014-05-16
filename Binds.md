@@ -95,3 +95,17 @@ has the same effect as:
 
     add_field(demo.0.foo , bar)
     add_field(demo.1.foo , bar)
+
+##### benchmark
+
+The Benchmark Bind can be used to calculate benchmark statistics for Fixes over all records in the input. E.g. if we have as input 1000 records this fix:
+
+    do benchmark(output => /dev/stderr)
+	foo()
+    end
+
+will produce on the STDERR:
+
+     elapsed 	command                                 	calls   	sec/comm
+     ----------------------------------------------------------------------------------------------------
+     0.000006	Catmandu::Fix::foo                      	1000 times	0.000006 secs/command
