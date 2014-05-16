@@ -1,4 +1,4 @@
-Bind function are a new addition to Catmandu version 0.91 [?]. They are used to provide processing hooks around [[Fix | Fixes]] functions. 
+Bind functions are a new addition to Catmandu version 0.91 [?]. They are used to provide processing hooks around [[Fix | Fixes]] functions. 
 
 As a reminder, Fix functions are used to manipulate data. Perl hashes get in and Perl hashes get out. The 'meow' fix below will add a field to an incoming Perl hash:
 
