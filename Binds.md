@@ -26,7 +26,7 @@ Binds can be used to manipulate Fix functions. A Perl hash, a code reference (re
 
     sub bind {
         my ($self,$data,$coderef,$fix_name) = @_;
-        if ($fix_name eq 'meow') {
+        if ($fix_name eq 'Catmandu::Fix::meow') {
             warn "woof! woof!";
         }
         # execute the fix
