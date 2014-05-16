@@ -49,7 +49,7 @@ We can execute this 'bark' Bind by using a new 'do' keyword in the Fix language:
 You can use Bind to manipulate the data, execute code before or after a Fix function, and are generally used to cope with side effects. Catmandu 0.91 will provide 4 Bind functions as examples.
 
 #####identity
-The identity binds doesn't do anything really to manipulate the incomming data or Fix functions. You can use identity binds to group Fix functions for other binds. E.g.:
+The identity Bind doesn't do anything really to manipulate the incomming data or Fix functions. You can use identity binds to group Fix functions for other binds. E.g.:
 
     do
       identity();
@@ -61,3 +61,18 @@ has the same effect as:
 
     foo();
     bar();
+
+##### maybe
+
+The maybe Bind can be used around Fix functions that can throw errors. The Bind will catch errors and start ignoring all Fix functions that succeed the Fix which threw the error. E.g.:
+
+    do 
+       maybe();
+       foo();
+       aargh_bad_fix(); # throws an error
+       bar();
+    end
+
+has the same effect as:
+
+    foo(); 
