@@ -56,9 +56,9 @@ Say, you have a YAML file `test.yml` like:
     last: Einstein
     job: Physicist
     ---
-    first: Joseph
-    last: Ratzinger
-    job: Pope
+    first: Bruce
+    last: Wayne
+    job: Superhero
     ...
 
 and you are required to transform it into JSON. Using the '`catmandu`' command you can do this with these options:
@@ -92,42 +92,42 @@ Which produces the output:
      <job>Physicist</job>
     </foo>
     <foo>
-     <first>Joseph</first>
-     <last>Ratzinger</last>
-     <job>Pope</job>
+     <first>Bruce</first>
+     <last>Wayne</last>
+     <job>Superhero</job>
     </foo>
 
 Using this command line tools indexing data becomes also very easy. Boot up the ElasticSearch and run the command below to index the `test.yml` file:
 
-    $ catmandu data -v --into-store ElasticSearch --into-index_name demo --into-bag data --from-importer YAML < test.yml
+    $ catmandu import YAML to ElasticSearch --index_name demo < test.yml
 
 To show the results from your hard word we can export all the records from the ElasticSearch store:
 
-    $ catmandu data --from-store ElasticSearch --from-bag data --from-index_name demo
+    $ catmandu export ElasticSearch --index_name demo to JSON
     {"first":"Albert","_id":"3A07B0F8-0973-11E2-98F8-F84380C42756","last":"Einstein","job":"Physicist"}
     {"first":"Charly","_id":"3A0792D0-0973-11E2-8724-A22A2812F5B2","last":"Parker","job":"Artist"}
-    {"first":"Joseph","_id":"3A07B5EE-0973-11E2-97BF-E053E6A92BE5","last":"Ratzinger","job":"Pope"}
+    {"first":"Bruce","_id":"3A07B5EE-0973-11E2-97BF-E053E6A92BE5","last":"Wayne","job":"Superhero"}
 
 We can even be more lazy by creating a catmandu.yml file containing the connection parameters to the ElasticSearch:
 
     ---
     store:
-     default:
+     Demo:
       package: ElasticSearch
       options:
         index_name: demo
 
 Using the configuration file above indexation of YAML data can be done like this:
 
-    $ catmandu data -v --into-bag data --from-importer YAML < ~/Desktop/test.yaml
+    $ catmandu import YAML to Demo < ~/Desktop/test.yaml
 
 And exporting all data can be done like this:
 
-    $ catmandu data --from-bag data
+    $ catmandu export Demo
 
 For Catmandu stores that support a query language, exporting data can be very powerfull using the '--query' option. E.g. we can export all records about 'Einstein' from our ElasticSearch store using:
 
-    $ catmandu data --from-bag data --query "Einstein"
+    $ catmandu export Demo --query "Einstein"
 
 ***
 
