@@ -46,7 +46,7 @@ We can execute this 'bark' Bind by using the new 'do' keyword in the Fix languag
     woof! woof!
     { "meow": "Prrr" }
 
-You can use Bind to manipulate the data, execute code before or after a Fix function, and are generally used to cope with side effects. Catmandu 0.91 will provide 4 Bind functions as examples.
+You can use Bind to manipulate the data, execute code before or after a Fix function, and are generally used to cope with side effects. Catmandu 0.91 will provide four Bind functions as examples.
 
 #####identity
 The identity Bind doesn't do anything really to manipulate the incomming data or Fix functions. You can use identity binds to group Fix functions for other binds. E.g.:
