@@ -45,6 +45,13 @@ We can execute this 'bark' Bind by using the new 'do' keyword in the Fix languag
     woof! woof!
     woof! woof!
     { "meow": "Prrr" }
+    $ echo "{}\n{}\n{}\n" | catmandu convert --fix 'do bark(); meow(); end'
+    woof! woof!
+    woof! woof!
+    woof! woof!
+    { "meow": "Prrr" }
+    { "meow": "Prrr" }
+    { "meow": "Prrr" }
 
 You can use Bind to manipulate the data, execute code before or after a Fix function, and are generally used to cope with side effects. Catmandu 0.91 will provide four Bind functions as examples.
 
