@@ -59,30 +59,30 @@ You can use Bind to manipulate the data, execute code before or after a Fix func
 The identity Bind doesn't do anything really to manipulate the incomming data or Fix functions. You can use identity binds to group Fix functions for other binds. E.g.:
 
     do
-      identity();
-      foo();
-      bar();
+      identity()
+      foo()
+      bar()
     end
 
 has the same effect as:
 
-    foo();
-    bar();
+    foo()
+    bar()
 
 ##### maybe
 
 The maybe Bind can be used around Fix functions that can throw errors. The Bind will catch errors and start ignoring all Fix functions that succeed the Fix which threw the error. E.g.:
 
     do 
-       maybe();
-       foo();
-       aargh_bad_fix(); # throws an error
-       bar();
+       maybe()
+       foo()
+       aargh_bad_fix() # throws an error
+       bar()
     end
 
 has the same effect as:
 
-    foo(); 
+    foo()
 
 ##### list
 
