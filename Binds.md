@@ -76,3 +76,22 @@ The maybe Bind can be used around Fix functions that can throw errors. The Bind 
 has the same effect as:
 
     foo(); 
+
+##### list
+
+The list Bind can be used to execute Fix functions (or nested Binds) multiple times on every element in a list. E.g.:
+
+    add_field(demo.$append.test,1)
+    add_field(demo.$append.test,2)
+
+    do list(path => demo)
+	add_field(foo,bar)
+    end
+
+has the same effect as:
+
+    add_field(demo.$append.test,1)
+    add_field(demo.$append.test,2)
+
+    add_field(demo.0.foo , bar)
+    add_field(demo.1.foo , bar)
