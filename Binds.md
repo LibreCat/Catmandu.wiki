@@ -108,4 +108,4 @@ will produce on the STDERR:
 
      elapsed 	command                                 	calls   	sec/comm
      ----------------------------------------------------------------------------------------------------
-     0.000006	Catmandu::Fix::foo                      	1000 times	0.000006 secs/command
+     0.006000	Catmandu::Fix::foo                      	1000 times	0.000006 secs/command
