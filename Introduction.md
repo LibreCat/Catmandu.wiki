@@ -77,7 +77,7 @@ Need some fancy export? Then use the Template exporter which uses a template fil
 
 To run the `catmandu` command you need to provide 'Template' as the exporter to write into and a full path to the template file (without the `.tt` extension). Note that optional arguments for Importers and Exporters can be provided with the `--from-[NAME]` , `--into-[NAME]` syntax:
 
-    $ catmandu data --from-importer YAML --into-exporter Template --into-template `pwd`/test.xml < test.yml
+    $ catmandu convert YAML to Template --template `pwd`/test.xml < test.yml
 
 Which produces the output:
 
