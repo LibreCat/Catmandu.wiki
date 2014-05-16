@@ -63,7 +63,7 @@ Say, you have a YAML file `test.yml` like:
 
 and you are required to transform it into JSON. Using the '`catmandu`' command you can do this with these options:
 
-    $ catmandu data --from-importer YAML --into-exporter JSON < test.yml
+    $ catmandu convert YAML to JSON < test.yml
 
 Basically you connect a YAML importer to a JSON exporter.
 
