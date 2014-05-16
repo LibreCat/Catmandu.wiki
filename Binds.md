@@ -35,7 +35,7 @@ Binds can be used to manipulate Fix functions. A Perl hash, a code reference (re
 
     1;
 
-We can execute this 'bark' bind by using a new 'do' keyword in the Fix language:
+We can execute this 'bark' Bind by using a new 'do' keyword in the Fix language:
 
     $ echo "{}" | catmandu convert --fix 'do bark(); meow(); end'
     woof! woof!
