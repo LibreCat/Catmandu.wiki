@@ -47,7 +47,9 @@ apt-get install make
 apt-get install libmodule-install-perl
 apt-get install libyaz-dev
 apt-get install libwrap0-dev
+apt-get install libxml2-dev zlib1g zlib1g-dev
 apt-get install libexpat1-dev
+apt-get install libssl-dev
 apt-get install perl-doc
 yes | cpan YAML
 yes | cpan App::cpanminus
