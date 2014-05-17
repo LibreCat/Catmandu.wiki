@@ -37,4 +37,30 @@ And execute the following command:
     {"_id":"fol05843555 "}
     {"_id":"fol05843579 "}
 
-You will see you get much less JSON output. We have removed the file 'record' (containing the MARC data) from the JSON record. This is what the 'remove_field' Fix does: remove one field in a JSON record. We will use this remove_field('record') to make our output a bit more terse and easier readable.
+You will see you get much less JSON output. We have removed the field 'record' (containing the MARC data) from the JSON record. This is what the 'remove_field' Fix does: remove one field in a JSON record. We will use this remove_field('record') to make our output a bit more terse and easier readable.
+
+With the 'marc_map' Fix from the Catmandu::MARC package we can extract MARC (sub)fields from the record. Add these to the fixes.txt file:
+
+    marc_map('245','title');
+    remove_field('record');
+
+When we run our previous catmandu command we get the following output:
+
+    $ catmandu convert MARC --fix fixes.txt < camel.usmarc
+    {"_id":"fol05731351 ","title":"ActivePerl with ASP and ADO /Tobias Martinsson."}
+    {"_id":"fol05754809 ","title":"Programming the Perl DBI /Alligator Descartes and Tim Bunce."}
+    {"_id":"fol05843555 ","title":"Perl :programmer's reference /Martin C. Brown."}
+
+We know that in the 650-a field of MARC we can find subjects. Lets add them in the Fix file 'fixes.txt':
+
+    marc_map('245','title');
+    marc_map('650a','subject');
+    remove_field('record');
+
+And run the command again:
+
+    $ catmandu convert MARC --fix fixes.txt < camel.usmarc
+    {"subject":"Perl (Computer program language)","_id":"fol05731351 ","title":"ActivePerl with ASP and ADO /Tobias Martinsson."}
+    {"subject":"Perl (Computer program language)Database management.","_id":"fol05754809 ","title":"Programming the Perl DBI /Alligator Descartes and Tim Bunce."}
+    {"subject":"Perl (Computer program language)","_id":"fol05843555 ","title":"Perl :programmer's reference /Martin C. Brown."}
+
