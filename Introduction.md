@@ -34,8 +34,9 @@ See [[Installation]] for installation and [[Concepts]] for basic terms.
 
 ### Command line
 
-Most of the Catmandu processing doesn't require you to write any code. With command line tools you can store data files into databases, index your data, export data in various formats and provide basic data cleanup operations.
+Most of the Catmandu processing doesn't require you to write any code. With our command line tools you can store data files into databases, index your data, export data in various formats and provide basic data cleanup operations.
 
+#### convert
 For example, if you have a YAML file `test.yml` like:
 
     ---
@@ -88,6 +89,8 @@ Which produces the output:
      <job>Superhero</job>
     </foo>
 
+#### import 
+
 Using this command line tools indexing data becomes also very easy. Boot up a ElasticSearch and run the command below to index the `test.yml` file:
 
     $ catmandu import YAML to ElasticSearch --index_name demo < test.yml
@@ -112,6 +115,8 @@ Using the configuration file above indexation of YAML data can be done like this
 
     $ catmandu import YAML to Demo < ~/Desktop/test.yaml
 
+#### export
+
 And exporting all data can be done like this:
 
     $ catmandu export Demo
@@ -120,6 +125,29 @@ For Catmandu stores that support a query language, exporting data can be very po
 
     $ catmandu export Demo --query "Einstein"
 
+#### cleanup
+
+The previous examples were all pretty easy. In real life we, as librarians, have to deal with data formats such as: MARC, MAB, DublinCore, RDF and more. With Catmandu you can process all these formats with the same commands as shown above.
+
+You were given a MARC file and were asked to extract all the titles from the file? With our command line tools that can be as easy as:
+
+    $ catmandu convert MARC --fix 'marc_map("245","title") remove_field(record")' < marc.mrc
+
+This will produce a JSON output containing all the titles. The '--fix' option on the command line will execute these fixes:
+
+    marc_map("245","title") 
+    remove_field(record")
+
+''Fix'' is a tiny language we invented to manipulate data. Fixes should be easy to read or create even if you don't have any programming skills!
+
+When you know how to extract data from a MARC file, it is very easy to import it into ElasticSearch:
+
+    $ catmandu import MARC --fix 'marc_map("245","title") remove_field(record")' to Demo < marc.mrc
+ 
+Notice how we made use of the 'Demo' shortcut as explained above.
+
 ***
-If you like to learn more about these commands, the proceed to the chapter about the [[command line client]].
-If you are interested in writing web applications, then please proceed to the chapter about [[Dancer & Catmandu]].
+
+* If you like to learn more about these commands, then proceed to the chapter about the [[command line client]].
+* If you need to cleanup your data, then proceed to the chapter about the [[Fixes]].
+* If you are interested in writing web applications, then please proceed to the chapter about [[Dancer & Catmandu]].
