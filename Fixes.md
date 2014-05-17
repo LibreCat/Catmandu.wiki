@@ -46,7 +46,7 @@ When we run our previous catmandu command we get the following output:
     {"_id":"fol05754809 ","title":"Programming the Perl DBI /Alligator Descartes and Tim Bunce."}
     {"_id":"fol05843555 ","title":"Perl :programmer's reference /Martin C. Brown."}
 
-We know that in the 650-a field of MARC we can find subjects. Lets add them in the Fix file 'fixes.txt':
+We know that in the 650-a field of MARC we can find subjects. Lets add them to the fixes.txt:
 
     marc_map('245','title');
     marc_map('650a','subject');
