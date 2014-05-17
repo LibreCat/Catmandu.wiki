@@ -3,13 +3,20 @@
     # Remove field test in a deeply nested hash
     remove_field('foo.bar.test');
 
+    # Remove field test in a deeply nested array 'bar'
     remove_field('foo.bar.3.test');
 
-
+    # Special path elements
+    *         - a wildcard 
     $append   - Add a new item at the end of an array
     $prepend  - Add a new item at the start of an array
     $first    - Syntactic sugar for index '0' (the head of the array)
     $last     - Syntactic sugar for index '-1' (the tail of the array)
+
+    # E.g.
+    remove_field('foo.bar.*'); # remove all the elements of 'bar'
+    remove_field('foo.bar.$last'); # remove the first element of 'bar'
+    remove_field('foo.bar.$last'); # remove the last element of 'bar'
 
 ## Modifying fields
 
@@ -137,4 +144,3 @@
     # Use an external program that can read JSON 
     # from stdin and write JSON to stdout
     cmd("java MyClass");
-
