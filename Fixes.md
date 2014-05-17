@@ -64,3 +64,26 @@ And run the command again:
     {"subject":"Perl (Computer program language)Database management.","_id":"fol05754809 ","title":"Programming the Perl DBI /Alligator Descartes and Tim Bunce."}
     {"subject":"Perl (Computer program language)","_id":"fol05843555 ","title":"Perl :programmer's reference /Martin C. Brown."}
 
+In the MARC 008 field from position 7 to 10 contains publication years. We can also add those to the 'fixes.txt' file:
+
+    marc_map('245','title');
+    marc_map('650a','subject');
+    marc_map('008/7-10,'year');
+    remove_field('record');
+
+And run the command:
+  
+    $ catmandu convert MARC --fix fixes.txt < camel.usmarc
+    {"subject":"Perl (Computer program language)","_id":"fol05731351 ","title":"ActivePerl with ASP and ADO /Tobias Martinsson.","year":"2000"}
+    {"subject":"Perl (Computer program language)Database management.","_id":"fol05754809 ","title":"Programming the Perl DBI /Alligator Descartes and Tim Bunce.","year":"2000"}
+    {"subject":"Perl (Computer program language)","_id":"fol05843555 ","title":"Perl :programmer's reference /Martin C. Brown.","year":"1999"}
+    
+You don't need to write fixes into a file to use them. E.g. if we want to have some statistic on the publication years found in the camel.usmarc file we can do something like:
+
+    $ catmandu convert MARC --fix "marc_map('008/7-10','year'); retain_field('year')" to CSV < camel.usmarc
+    year
+    2000
+    2000
+    1999
+
+With marc_map we extracted the year form the 008 field. With retain_field we deleted everything in the output except for the field 'year'. We used the CSV [[Exporter | Exporters]] to present the results in an easy format.
