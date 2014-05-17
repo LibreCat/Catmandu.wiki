@@ -88,7 +88,7 @@ Which produces the output:
      <job>Superhero</job>
     </foo>
 
-Using this command line tools indexing data becomes also very easy. Boot up the ElasticSearch and run the command below to index the `test.yml` file:
+Using this command line tools indexing data becomes also very easy. Boot up a ElasticSearch and run the command below to index the `test.yml` file:
 
     $ catmandu import YAML to ElasticSearch --index_name demo < test.yml
 
