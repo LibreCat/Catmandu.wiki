@@ -56,7 +56,7 @@ and you are required to transform it into JSON. Using the '`catmandu`' command y
 
     $ catmandu convert YAML to JSON < test.yml
 
-Basically you connect a YAML importer to a JSON exporter.
+Basically you connect a YAML importer to a JSON exporter (see [[Concepts]] if you don't know what importers and exporters are).
 
 Need some fancy export? Then use the Template exporter which uses a template file like 'test.xml.tt' below to render the output.
 
