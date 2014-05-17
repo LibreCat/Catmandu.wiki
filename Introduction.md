@@ -26,7 +26,7 @@ As programmers, we would like to reuse our code and algorithms as easy as possib
 
 #### Schemaless databases
 
-Working with native Perl hashes and arrays we would like to use an easy mechanism to store and index this data in a database of choice. In the past it was a nuisance to create database schemas and indexes to store and search your data. Certainly in institutional repositories this can be a ongoing job for a programmer because the metadata schemas are not fixed in time. Any new report will require you to add new data fields and new relations for which you need to change your database schema. With the introduction of schemaless databases the storage of complex records is really easy. With our _ElasticSearch_ Store we even can provide you a CQL style query language for retrieval.
+In the past it was a nuisance to create database schemas and indexes to store and search your data. Certainly in institutional repositories this can be a ongoing job for a programmer because the metadata schemas are not fixed in time. Any new report will require you to add new data fields and new relations for which you need to change your database schema. With the introduction of schemaless databases the storage of complex records is really easy. With our _ElasticSearch_ Store we even can provide you a CQL style query language for retrieval.
 
 ### Before you start
 
