@@ -130,5 +130,5 @@ For Catmandu stores that support a query language, exporting data can be very po
     $ catmandu export Demo --query "Einstein"
 
 ***
-
+If you like to learn more about these commands, the proceed to the chapter about the [[command line client]].
 If you are interested in writing web applications, then please proceed to the chapter about [[Dancer & Catmandu]].
