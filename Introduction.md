@@ -32,9 +32,9 @@ In the past it was a nuisance to create database schemas and indexes to store an
 
 See [[Installation]] for installation and [[Concepts]] for basic terms.
 
-### Lazy
+### Command line
 
-Most of the Catmandu processing doesn't require you to write any Perl code. With command line tools you can store data files into databases, index your data, export data in various formats and provide basis data cleanup operations.
+Most of the Catmandu processing doesn't require you to write any code. With command line tools you can store data files into databases, index your data, export data in various formats and provide basis data cleanup operations.
 
 Say, you have a YAML file `test.yml` like:
 
