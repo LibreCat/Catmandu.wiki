@@ -22,7 +22,6 @@ With the <tt>convert</tt> command you can read data from a MARC [[Importer | Imp
 You can make this conversion explicit:
    
     $ catmandu convert MARC to JSON < camel.usmarc
-    $ catmandu convert MARC to YAML < camel.usmarc
 
 To 'massage' this MARC data we first will create a Fix file which contains all the Fix commands we will 
 use. Create a text file 'fixes.txt' on your system with this input:
