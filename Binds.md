@@ -15,7 +15,7 @@ As a reminder, Fix functions are used to manipulate items. Perl hashes get in an
 
 Using the Fix you can do something like:
 
-    $ echo "{}" | catmandu convert --fix 'meow();' 
+    $ echo "{}" | catmandu convert --fix 'meow()'
     $ { "meow": "Prrr" }
 
 Binds can be used to manipulate Fix functions. A Perl hash, a code reference (representing the Fix function) and a Fix function name get in, a manipulated Perl hash gets out. As an easy example, let's create a 'bark' Bind which barks every time a 'meow' Fix gets executed.
