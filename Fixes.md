@@ -52,7 +52,7 @@ We know that in the 650-a field of MARC we can find subjects. Lets add them to t
     marc_map('650a','subject');
     remove_field('record');
 
-And run the command again:
+and run the command again:
 
     $ catmandu convert MARC --fix fixes.txt < camel.usmarc
     {"subject":"Perl (Computer program language)","_id":"fol05731351 ","title":"ActivePerl with ASP and ADO /Tobias Martinsson."}
@@ -66,7 +66,7 @@ The MARC 008 field from position 7 to 10 contains publication years. We can also
     marc_map('008/7-10,'year');
     remove_field('record');
 
-And run the command:
+and run the command:
   
     $ catmandu convert MARC --fix fixes.txt < camel.usmarc
     {"subject":"Perl (Computer program language)","_id":"fol05731351 ","title":"ActivePerl with ASP and ADO /Tobias Martinsson.","year":"2000"}
