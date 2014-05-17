@@ -24,7 +24,7 @@ use. Create a text file 'fixes.txt' on your system with this input:
 
     remove_field('record');
 
-And execute the following command:
+and execute the following command:
 
     $ catmandu convert MARC --fix fixes.txt < camel.usmarc
     {"_id":"fol05731351 "}
