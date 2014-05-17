@@ -1,7 +1,5 @@
 *This page should introduce to the fixes language*
 
-See also [[Fix packages]] for how to implement new fixes.
-
 ## Path
 
     $append   - Add a new item at the end of an array
