@@ -1,6 +1,10 @@
-*This page should introduce to the fixes language*
-
 ## Path
+
+    # Remove field test in a deeply nested hash
+    remove_field('foo.bar.test');
+
+    remove_field('foo.bar.3.test');
+
 
     $append   - Add a new item at the end of an array
     $prepend  - Add a new item at the start of an array
