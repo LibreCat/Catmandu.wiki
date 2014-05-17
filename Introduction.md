@@ -66,7 +66,7 @@ Need some fancy export? Then use the Template exporter which uses a template fil
      <job>[% job %]</job>
     </foo>
 
-To run the `catmandu` command you need to provide 'Template' as the exporter to write into and a full path to the template file (without the `.tt` extension). Note that optional arguments for Importers and Exporters can be provided with the `--from-[NAME]` , `--into-[NAME]` syntax:
+To run the `catmandu` command you need to provide 'Template' as the exporter to write into and a full path to the template file (without the `.tt` extension):
 
     $ catmandu convert YAML to Template --template `pwd`/test.xml < test.yml
 
