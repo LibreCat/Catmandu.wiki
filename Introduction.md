@@ -101,7 +101,7 @@ Using this command line tools indexing data becomes also very easy. Boot up the 
 
     $ catmandu import YAML to ElasticSearch --index_name demo < test.yml
 
-To show the results from your hard word we can export all the records from the ElasticSearch store:
+To show the results from your hard work we can export all the records from the ElasticSearch store:
 
     $ catmandu export ElasticSearch --index_name demo to JSON
     {"first":"Albert","_id":"3A07B0F8-0973-11E2-98F8-F84380C42756","last":"Einstein","job":"Physicist"}
