@@ -1,7 +1,3 @@
-* [[Fix language]]
-* [[Fix packages]]
-* [[Fixes Cheat Sheet]]
-
 Fixes can be used for easy data manipulation by non programmers. Using a small [[Fix language]] non-programmers can manipulate data objects. A plain text file of fixes can be created to specify all the data manipulations that need to be executed to 'massage' the data in the desired format.
 
 As an example we will import data from a MARC file and change some metadata fields using Fix routines. 
@@ -77,12 +73,20 @@ And run the command:
     {"subject":"Perl (Computer program language)Database management.","_id":"fol05754809 ","title":"Programming the Perl DBI /Alligator Descartes and Tim Bunce.","year":"2000"}
     {"subject":"Perl (Computer program language)","_id":"fol05843555 ","title":"Perl :programmer's reference /Martin C. Brown.","year":"1999"}
     
-You don't need to write fixes into a file to use them. E.g. if we want to have some statistic on the publication years found in the camel.usmarc file we can do something like:
+You don't need to write fixes into a file to use them. E.g. if we want to have some statistic on the publication year in the camel.usmarc file we can do something like:
 
     $ catmandu convert MARC --fix "marc_map('008/7-10','year'); retain_field('year')" to CSV < camel.usmarc
     year
     2000
     2000
     1999
+    .
+    .
 
 With marc_map we extracted the year form the 008 field. With retain_field we deleted everything in the output except for the field 'year'. We used the CSV [[Exporter | Exporters]] to present the results in an easy format.
+
+***
+
+* If you want to learn more about Fixess, then procees to our chapter about the [[Fix language]].
+* If you want an overview of all available Fixes, then browse our [[Fixes Cheat Sheet]].
+* If you are a programmer and want to create your own Fixes, then go to our [[Fix packages]].
