@@ -63,7 +63,7 @@ And run the command again:
     {"subject":"Perl (Computer program language)Database management.","_id":"fol05754809 ","title":"Programming the Perl DBI /Alligator Descartes and Tim Bunce."}
     {"subject":"Perl (Computer program language)","_id":"fol05843555 ","title":"Perl :programmer's reference /Martin C. Brown."}
 
-In the MARC 008 field from position 7 to 10 contains publication years. We can also add those to the 'fixes.txt' file:
+The MARC 008 field from position 7 to 10 contains publication years. We can also add these to the 'fixes.txt' file:
 
     marc_map('245','title');
     marc_map('650a','subject');
