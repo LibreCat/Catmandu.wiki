@@ -15,7 +15,7 @@
 
     # E.g.
     remove_field('foo.bar.*'); # remove all the elements of 'bar'
-    remove_field('foo.bar.$last'); # remove the first element of 'bar'
+    remove_field('foo.bar.$first'); # remove the first element of 'bar'
     remove_field('foo.bar.$last'); # remove the last element of 'bar'
 
 ## Modifying fields
