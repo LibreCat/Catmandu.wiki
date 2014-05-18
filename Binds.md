@@ -1,6 +1,6 @@
-Bind functions are a new addition to Catmandu version 0.91 [?]. They are used to provide processing hooks around [[Fix | Fixes]] functions. 
+Bind functions are part of the [[fix language]], introduced to Catmandu version 0.91 [?]. They are used to provide processing hooks around [[Fix|Fixes]] functions. 
 
-As a reminder, Fix functions are used to manipulate items. Perl hashes get in and Perl hashes get out. The 'meow' fix below will add a field to an incoming Perl hash:
+As a reminder, Fix functions are used to manipulate [[items]]. Perl hashes get in and Perl hashes get out. The 'meow' fix below will add a field to an incoming Perl hash:
 
     package Catmandu::Fix::meow;
     use Moo;
@@ -37,15 +37,15 @@ Binds can be used to manipulate Fix functions. A Perl hash, a code reference (re
 
 We can execute this 'bark' Bind by using the new 'do' keyword in the Fix language:
 
-    $ echo "{}" | catmandu convert --fix 'do bark(); meow(); end'
+    $ echo "{}" | catmandu convert --fix 'do bark() meow() end'
     woof! woof!
     { "meow": "Prrr" }
-    $ echo "{}" | catmandu convert --fix 'do bark(); meow(); meow(); meow(); end'
+    $ echo "{}" | catmandu convert --fix 'do bark() meow() meow() meow() end'
     woof! woof!
     woof! woof!
     woof! woof!
     { "meow": "Prrr" }
-    $ echo "{}\n{}\n{}\n" | catmandu convert --fix 'do bark(); meow(); end'
+    $ echo "{}\n{}\n{}\n" | catmandu convert --fix 'do bark() meow() end'
     woof! woof!
     woof! woof!
     woof! woof!
@@ -55,11 +55,11 @@ We can execute this 'bark' Bind by using the new 'do' keyword in the Fix languag
 
 You can use Bind to manipulate the data, execute code before or after a Fix function, and are generally used to cope with side effects. Catmandu 0.91 will provide four Bind functions as examples.
 
-#####identity
-The identity Bind doesn't do anything really to manipulate the incomming data or Fix functions. You can use identity binds to group Fix functions for other binds. E.g.:
+##### identity
 
-    do
-      identity()
+The identity Bind doesn't do anything really to manipulate the incoming data or Fix functions. You can use identity binds to group Fix functions for other binds. E.g.:
+
+    do identity()
       foo()
       bar()
     end
@@ -73,8 +73,7 @@ has the same effect as:
 
 The maybe Bind can be used around Fix functions that can throw errors. The Bind will catch errors and start ignoring all Fix functions that succeed the Fix which threw the error. E.g.:
 
-    do 
-       maybe()
+    do maybe()
        foo()
        aargh_bad_fix() # throws an error
        bar()
