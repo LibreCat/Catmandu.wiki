@@ -4,48 +4,48 @@ This cheat sheet summarizes the [[fix language]].
 # Fixes clean your data. As input you get a Perl HASH. Each fix function is a command
 # to transform the Perl HASH. Some fixes such as marc_map contain logic to transform
 # complex data structures such as MARC.
-set_field("my.name","patrick");            # { my => { name => 'Patrick'} }
-add_field("my.name2","nicolas"); 
-move_field("my.name","your.name");
-copy_field("your.name","your.name2");
-remove_field("your.name");
+set_field("my.name","patrick")             # { my => { name => 'Patrick'} }
+add_field("my.name2","nicolas")
+move_field("my.name","your.name")
+copy_field("your.name","your.name2")
+remove_field("your.name")
 
-upcase("title");                           # marc -> MARC
-downcase("title");                         # MARC -> marc
-capitalize("my.deeply.nested.field.0");    # marc -> Marc
-trim("field_with_spaces");                 # "  marc  " -> marc
-substring("title",0,1);                    # marc -> m
-prepend("title","die ");                   # marc -> die marc
-append("title"," must die");               # marc -> marc must die
+upcase("title")                            # marc -> MARC
+downcase("title")                          # MARC -> marc
+capitalize("my.deeply.nested.field.0")     # marc -> Marc
+trim("field_with_spaces")                  # "  marc  " -> marc
+substring("title",0,1)                     # marc -> m
+prepend("title","die ")                    # marc -> die marc
+append("title"," must die")                # marc -> marc must die
 
-lookup("title","dict.csv",-sep_char=>'|'); # lookup 'marc' in dict.csv and replace the value
-lookup("title","dict.csv",-default=>'test'); # lookup 'marc' in dict.csv and replace the value or set it to 'test'
-lookup("title","dict.csv",-delete=>'1');   # lookup 'marc' in dict.csv and replace the value or delete nothing found
+lookup("title","dict.csv",-sep_char=>'|')  # lookup 'marc' in dict.csv and replace the value
+lookup("title","dict.csv",-default=>'test')  # lookup 'marc' in dict.csv and replace the value or set it to 'test'
+lookup("title","dict.csv",-delete=>'1')    # lookup 'marc' in dict.csv and replace the value or delete nothing found
 
-lookup_in_store('title', 'MongoDB', -database_name => 'lookups'); # lookup the (id)-value of title in 'lookups' and
+lookup_in_store('title', 'MongoDB', -database_name => 'lookups')  # lookup the (id)-value of title in 'lookups' and
                                            # replace it with the data found
-lookup_in_store('title', 'MongoDB', -default => 'default value' , -delete => 1);
+lookup_in_store('title', 'MongoDB', -default => 'default value' , -delete => 1) 
 
-add_to_store('authors.*', 'MongoDB', '-bag', 'authors', '-database_name', 'catalog'); # add matching values to a store as a side effect
+add_to_store('authors.*', 'MongoDB', '-bag', 'authors', '-database_name', 'catalog')  # add matching values to a store as a side effect
 
 
-count("myarray");                          # count number of elements in an array or hash
-sum("numbers");                            # replace an array element with the sum of its values
-sort_field("tags");                        # sort the values of an array
-sort_field("tags",-unique => 1);           # sort the values plus keep unique values
-sort_field("tags",-reverse => 1);          # revese sort
-sort_field("tags",-numeric => 1);          # sort numerical values
-expand_date("2010-05-07");                 # Transforms a date to its parts {year => 2010, month => "5", day => "7", date => "2010-05-07"}
-cmd("java MyClass");                       # Use an external program that can read JSON 
+count("myarray")                           # count number of elements in an array or hash
+sum("numbers")                             # replace an array element with the sum of its values
+sort_field("tags")                         # sort the values of an array
+sort_field("tags",-unique => 1)            # sort the values plus keep unique values
+sort_field("tags",-reverse => 1)           # revese sort
+sort_field("tags",-numeric => 1)           # sort numerical values
+expand_date("2010-05-07")                  # Transforms a date to its parts {year => 2010, month => "5", day => "7", date => "2010-05-07"}
+cmd("java MyClass")                        # Use an external program that can read JSON 
                                            # from stdin and write JSON to stdout
 
-split_field("foo",":");                    # marc:must:die -> ['marc','must','die']
-join_field("foo",":");                     # ['marc','must','die'] -> marc:must:die
-retain_field("id");                        # delete any field except 'id'
-replace_all("title","a","x");              # marc -> mxrc
+split_field("foo",":")                     # marc:must:die -> ['marc','must','die']
+join_field("foo",":")                      # ['marc','must','die'] -> marc:must:die
+retain_field("id")                         # delete any field except 'id'
+replace_all("title","a","x")               # marc -> mxrc
 
 # Most functions can work also work on arrays. E.g.
-replace_all("author.*","a","x");           # [ 'marc','jan'] => ['mxrc','jxn']
+replace_all("author.*","a","x")            # [ 'marc','jan'] => ['mxrc','jxn']
 # Use:
 #   authors.$end (last entry)
 #   authors.$start (first entry)
@@ -54,71 +54,79 @@ replace_all("author.*","a","x");           # [ 'marc','jan'] => ['mxrc','jxn']
 #   authors.* (all authors)
 #   authors.2 (3rd author)
 
-collapse();                                # collapse deep nested hash to a flat hash
-expand();                                  # expand flat hash to deep nested hash
-clone();                                   # clone the perl hash and work on the clone
+collapse()                                 # collapse deep nested hash to a flat hash
+expand()                                   # expand flat hash to deep nested hash
+clone()                                    # clone the perl hash and work on the clone
 
-to_json('my.field');                       # convert a value of a field to json
-from_json('my.field');                     # replace the json field with the parsed value
+to_json('my.field')                        # convert a value of a field to json
+from_json('my.field')                      # replace the json field with the parsed value
 
-nothing();                                 # do nothing (used in benchmarking)
+nothing()                                  # do nothing (used in benchmarking)
 
 # Copy all 245 subfields into the my.title hash
-marc_map('245','my.title');
+marc_map('245','my.title') 
 # Copy the 245-$a$b$c subfields into the my.title hash
-marc_map('245abc','my.title');
+marc_map('245abc','my.title') 
 # Copy the 100 subfields into the my.authors array
-marc_map('100','my.authors.$append');
+marc_map('100','my.authors.$append') 
 # Add the 710 subfields into the my.authors array
-marc_map('710','my.authors.$append');
+marc_map('710','my.authors.$append')
 # Copy the 600-$x subfields into the my.subjects array while packing each into a genre.text hash
-marc_map('600x','my.subjects.$append.genre.text');
+marc_map('600x','my.subjects.$append.genre.text')
 # Copy the 008 characters 35-35 into the my.language hash
-marc_map('008_/35-35','my.language');
+marc_map('008_/35-35','my.language')
 # Copy all the 600 fields into a my.stringy hash joining them by '; '
-marc_map('600','my.stringy', -join => '; ');
+marc_map('600','my.stringy', -join => '; ')
 # When 024 field exists create the my.has024 hash with value 'found'
-marc_map('024','my.has024', -value => 'found');
+marc_map('024','my.has024', -value => 'found')
 # Do the same examples now with the marc fields in 'record2'
-marc_map('245','my.title', -record => 'record2');
+marc_map('245','my.title', -record => 'record2')
 # Remove the 900 fields
-marc_remove('900');
+marc_remove('900')
 # Add a marc field (in Catmandu::MARC 0.110)
-marc_add('999', ind1 => ' ' , ind2 => '1' , a => 'test123');
+marc_add('999', ind1 => ' ' , ind2 => '1' , a => 'test123')
 
 # uppercase the value of field 'foo' if all members of 'oogly' have the value 'doogly'
-if_all_match('oogly.*', 'doogly');
-  upcase('foo'); # foo => 'BAR'
-end();
+if all_match('oogly.*', 'doogly')
+  upcase('foo') # foo => 'BAR'
+end
+
 # inverted
-unless_all_match('oogly.*', 'doogly');
-  upcase('foo'); # foo => 'BAR'
-end();
+unless all_match('oogly.*', 'doogly')
+  upcase('foo') # foo => 'BAR'
+end;
 
 # uppercase the value of field 'foo' if field 'oogly' has the value 'doogly'
-if_any_match('oogly', 'doogly');
-  upcase('foo'); # foo => 'BAR'
-end();
+if any_match('oogly', 'doogly')
+  upcase('foo') # foo => 'BAR'
+end
+
 # inverted
-unless_any_match('oogly', 'doogly');
-  upcase('foo'); # foo => 'BAR'
-end();
+unless any_match('oogly', 'doogly')
+  upcase('foo') # foo => 'BAR'
+end
 
 # uppercase the value of field 'foo' if the field 'oogly' exists
-if_exists('oogly');
-  upcase('foo'); # foo => 'BAR'
-end();
+if exists('oogly')
+  upcase('foo') # foo => 'BAR'
+end
+
 # inverted
-unless_exists('oogly');
-  upcase('foo'); # foo => 'bar'
-end();
+unless exists('oogly')
+  upcase('foo') # foo => 'bar'
+end
 
 # compare things (needs Catmandu 0.92 or better)
-if_greater_than('year',2000)
+if greater_than('year',2000)
   add_field('recent','yes')
-end();
+end
 
-if_less_than('year',1970)
+if less_than('year',1970)
   add_field('ancient','yes')
-end();
+end
+
+# do end for Binds (needs Catmandu 0.91 or better)
+do list(path => demo)
+	add_field(foo,bar)
+end
 ```
