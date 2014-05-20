@@ -112,4 +112,13 @@ end();
 unless_exists('oogly');
   upcase('foo'); # foo => 'bar'
 end();
+
+# compare things (needs Catmandu 0.92 or better)
+if_greater_than('year',2000)
+  add_field('recent','yes')
+end();
+
+if_less_than('year',1970)
+  add_field('ancient','yes')
+end();
 ```
