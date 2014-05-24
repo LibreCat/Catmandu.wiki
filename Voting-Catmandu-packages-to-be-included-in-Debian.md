@@ -5,17 +5,17 @@
 * Catmandu-Store-MongoDB
 * Catmandu-OAI
 * Catmandu-SRU
+* Catmandu-Exporter-Template
 
 
-* Catmandu-Activiti
-* Catmandu-AlephX
+* Catmandu-Activiti _Work in progress_
+* Catmandu-AlephX _Work in progress_
 * Catmandu-ArXiv
 * Catmandu-Atom
 * Catmandu-BibTeX
 * Catmandu-Cmd-repl
 * Catmandu-DOI
 * Catmandu-EuropePMC
-* Catmandu-Exporter-Template
 * Catmandu-FedoraCommons
 * Catmandu-Fix-Date
 * Catmandu-Fix-XML
@@ -41,4 +41,4 @@
 * Catmandu-Wikidata
 * Catmandu-XLS
 * Catmandu-XML
-* Catmandu-Z3950
+* Catmandu-Z3950  _Problematic CPAN installation with ZOOM_
