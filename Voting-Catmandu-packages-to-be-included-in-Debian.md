@@ -8,8 +8,8 @@
 * Catmandu-Exporter-Template
 
 
-* Catmandu-Activiti _Work in progress_
-* Catmandu-AlephX _Work in progress_
+* Catmandu-Activiti {_Work in progress_}
+* Catmandu-AlephX {_Work in progress_}
 * Catmandu-ArXiv
 * Catmandu-Atom
 * Catmandu-BibTeX
@@ -41,4 +41,4 @@
 * Catmandu-Wikidata
 * Catmandu-XLS
 * Catmandu-XML
-* Catmandu-Z3950  _Problematic CPAN installation with ZOOM_
+* Catmandu-Z3950  {_Problematic CPAN installation with ZOOM_}
