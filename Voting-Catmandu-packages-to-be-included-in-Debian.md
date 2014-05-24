@@ -1,3 +1,5 @@
+Please sort the packages in the order you wish to see them included in Debian:
+
 * Catmandu
 * Catmandu-RDF
 * Catmandu-MARC
