@@ -1,43 +1,43 @@
-Catmandu
-Catmandu-RDF
-Catmandu-MARC
-Catmandu-Store-ElasticSearch
-Catmandu-Store-MongoDB
-Catmandu-OAI
-Catmandu-SRU
+* Catmandu
+* Catmandu-RDF
+* Catmandu-MARC
+* Catmandu-Store-ElasticSearch
+* Catmandu-Store-MongoDB
+* Catmandu-OAI
+* Catmandu-SRU
 
-Catmandu-Activiti
-Catmandu-AlephX
-Catmandu-ArXiv
-Catmandu-Atom
-Catmandu-BibTeX
-Catmandu-Cmd-repl
-Catmandu-DOI
-Catmandu-EuropePMC
-Catmandu-Exporter-Template
-Catmandu-FedoraCommons
-Catmandu-Fix-Date
-Catmandu-Fix-XML
-Catmandu-Fix-cmd
-Catmandu-Importer-DBI
-Catmandu-Importer-MODS
-Catmandu-Importer-Purr
-Catmandu-Importer-getJSON
-Catmandu-Inspire
-Catmandu-LDAP
-Catmandu-MAB2
-Catmandu-MediaMosa
-Catmandu-PICA
-Catmandu-PLoS
-Catmandu-PubMed
-Catmandu-Serializer-messagepack
-Catmandu-Serializer-storable
-Catmandu-Store-CouchDB
-Catmandu-Store-DBI
-Catmandu-Store-Lucy
-Catmandu-Store-Solr
-Catmandu-Twitter
-Catmandu-Wikidata
-Catmandu-XLS
-Catmandu-XML
-Catmandu-Z3950
+* Catmandu-Activiti
+* Catmandu-AlephX
+* Catmandu-ArXiv
+* Catmandu-Atom
+* Catmandu-BibTeX
+* Catmandu-Cmd-repl
+* Catmandu-DOI
+* Catmandu-EuropePMC
+* Catmandu-Exporter-Template
+* Catmandu-FedoraCommons
+* Catmandu-Fix-Date
+* Catmandu-Fix-XML
+* Catmandu-Fix-cmd
+* Catmandu-Importer-DBI
+* Catmandu-Importer-MODS
+* Catmandu-Importer-Purr
+* Catmandu-Importer-getJSON
+* Catmandu-Inspire
+* Catmandu-LDAP
+* Catmandu-MAB2
+* Catmandu-MediaMosa
+* Catmandu-PICA
+* Catmandu-PLoS
+* Catmandu-PubMed
+* Catmandu-Serializer-messagepack
+* Catmandu-Serializer-storable
+* Catmandu-Store-CouchDB
+* Catmandu-Store-DBI
+* Catmandu-Store-Lucy
+* Catmandu-Store-Solr
+* Catmandu-Twitter
+* Catmandu-Wikidata
+* Catmandu-XLS
+* Catmandu-XML
+* Catmandu-Z3950
