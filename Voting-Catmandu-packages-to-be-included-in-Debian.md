@@ -1,7 +1,13 @@
 Please sort the packages in the order you wish to see them included in Debian:
 
+Done (or awaiting final approval)
 * Catmandu
 * Catmandu-RDF
+* Catmandu-Atom
+* Catmandu-Store-Lucy
+
+----
+
 * Catmandu-MARC
 * Catmandu-Store-ElasticSearch
 * Catmandu-Store-MongoDB
@@ -13,7 +19,6 @@ Please sort the packages in the order you wish to see them included in Debian:
 * Catmandu-Activiti {_Work in progress_}
 * Catmandu-AlephX {_Work in progress_}
 * Catmandu-ArXiv
-* Catmandu-Atom
 * Catmandu-BibTeX
 * Catmandu-Cmd-repl
 * Catmandu-DOI
@@ -37,7 +42,6 @@ Please sort the packages in the order you wish to see them included in Debian:
 * Catmandu-Serializer-storable
 * Catmandu-Store-CouchDB
 * Catmandu-Store-DBI
-* Catmandu-Store-Lucy
 * Catmandu-Store-Solr
 * Catmandu-Twitter
 * Catmandu-Wikidata
