@@ -1,4 +1,4 @@
-Welcome to the [Catmandu](https://metacpan.org/release/Catmandu) documentation, located at <https://github.com/LibreCat/Catmandu/wiki>! Feel free to improve this wiki and/or the Catmandu software by [[Contribution]]!
+Welcome to the [Catmandu](https://metacpan.org/release/Catmandu) documentation! Feel free to improve [this wiki](https://github.com/LibreCat/Catmandu/wiki) and/or the Catmandu software by [[Contribution]]!
 
 ```bash
 echo '{"hello":"world"}' | catmandu convert to YAML
