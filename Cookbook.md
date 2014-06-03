@@ -84,12 +84,6 @@ Here we send the output to the /dev/null to show the verbose messages.
 
 #### See some debug messages
 
-In Catmandu 0.91 you can use the '-d' option on the command line to show debug messages:
-
-    $ echo "{}" | catmandu -d convert —fix "add_field(test,123)"
-
-Or, if you want full controll in your own Perl scripts:
-
 Make sure you have `Log::Log4perl` installed (hint: `$ cpan Log::Log4perl`).
 
 In your main program do:
