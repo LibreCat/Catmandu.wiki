@@ -37,21 +37,25 @@ If you want pass arguments to your fix, you can make use of Moo and Catmandu::Fi
 
     has greeting => (fix_arg => 1);  # required first argument
     has message  => (fix_arg => 1);  # required second argument
-    has output   => (fix_opt => 'STDERR');  # optional argument , default 'STDERR'
+    has eol      => (fix_opt => '!');  # optional argument , default '!'
 
     sub fix {
         my ($self,$data) = @_;
 
-        if ($self->output eq 'STDOUT') {
-            print STDOUT $self->greeting . ", " . $self->message . "\n";
-        }
-        else {
-            print STDERR $self->greeting . ", " . $self->message . "\n";
-        }
-
+        print STDERR $self->greeting . ", " . $self->message .  $self->eol. "\n"
+ 
         # Fix your data here...
 
         $data;
     }
     
     1;
+
+Now you can write log messages in your Fixes:
+
+    $ echo '{}' | catmandu convert --fix 'foo(Hello,World)'
+    Hello, World!
+    {}
+    $ echo '{}' | catmandu convert --fix 'foo(Hello,World, eol: ?)'
+    Hello, World?
+    {}
