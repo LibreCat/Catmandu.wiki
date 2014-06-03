@@ -116,7 +116,7 @@ You will see now Catmandu log messages (e.g. for Fixes).
 
 If you want to add logging functionality in your own Perl modules you have two options;
 
-1) Your package is a Catmandu::Importer , Catmandu::Fix or Catmandu::Exporter. In this case 
+1) Your package is a Catmandu::Importer or Catmandu::Exporter. In this case 
 you are lucky because you have a logger as part of your instance:
 
     $self->log->debug('blablabla');  # where $self is an Importer,Fix or Exporter instance
