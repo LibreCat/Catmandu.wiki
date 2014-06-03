@@ -88,17 +88,33 @@ Make sure you have `Log::Log4perl` installed (hint: `$ cpan Log::Log4perl`).
 
 In your main program do:
 
+    use Catmandu;
     use Log::Any::Adapter;
     use Log::Log4perl;
     
     Log::Any::Adapter->set('Log4perl');
     Log::Log4perl::init('./log4perl.conf');
 
+    # The lines above should be enough to activate logging for Catmandu.
+    # Include the lines below to activate logging for your main program.
+    my $logger = Log::Log4perl->get_logger('myprog');
+
+    $logger->info("Starting main program");
+
     ...your code...
 
 with log4perl.conf like:
 
+    # Send a copy of all logging messages to STDOUT
     log4perl.rootLogger=DEBUG,STDOUT
+
+    # Logging specific for your main program
+    log4perl.category.myprog=INFO,STDOUT
+ 
+    # Logging specific for on part of Catmandu
+    log4perl.category.Catmandu::Fix=DEBUG,STDOUT
+
+    # Where to send the STDOUT output
     log4perl.appender.STDOUT=Log::Log4perl::Appender::Screen
     log4perl.appender.STDOUT.stderr=1
     log4perl.appender.STDOUT.utf8=1
@@ -131,8 +147,8 @@ you are lucky because you have a logger as part of your instance:
 
 If you want to see the logging messages only of your package, then use a this type of line in your log4perl.conf:
 
-    log4perl.logger.Foo::Bar=DEBUG,STDOUT
+    log4perl.category.Foo::Bar=DEBUG,STDOUT
 
 or if you want to see all the log messages for Foo packages:
 
-    log4perl.logger.Foo=DEBUG,STDOUT 
+    log4perl.category.Foo=DEBUG,STDOUT 
