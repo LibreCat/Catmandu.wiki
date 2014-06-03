@@ -29,4 +29,29 @@ Or, from the command line:
 
     $ catmandu convert JSON --fix "foo()" < data.json
 
+If you want pass arguments to your fix, you can make use of Moo and Catmandu::Fix::Has to read in required and optional parameters.
 
+    package Catmandu::Fix::foo;
+
+    use Moo;
+
+    has greeting => (fix_arg => 1);  # required first argument
+    has message  => (fix_arg => 1);  # required second argument
+    has output   => (fix_opt => 'STDERR');  # optional argument , default 'STDERR'
+
+    sub fix {
+        my ($self,$data) = @_;
+
+        if ($self->output eq 'STDOUT') {
+            print STDOUT $self->greeting . ", " . $self->message . "\n";
+        }
+        else {
+            print STDERR $self->greeting . ", " . $self->message . "\n";
+        }
+
+        # Fix your data here...
+
+        $data;
+    }
+    
+    1;
