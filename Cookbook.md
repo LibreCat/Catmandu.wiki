@@ -121,14 +121,24 @@ you are lucky because you have a logger as part of your instance:
 
     $self->log->debug('blablabla');  # where $self is an Importer,Fix or Exporter instance
 
-2) You need to create the logger yourself. With Moo this can be very easy:
+2) You need to create the logger yourself. 
 
     package Foo::Bar;
 
     use Moo;
-    with 'MooX::Log::Any';
+    use Log::Any qw($log);
+
+    our $log = Log::Any->get_logger(category => __PACKAGE__);
 
     sub bar {
         my $self = shift;
-        $self->log->debug('tadaah');
+        $log->debug('tadaah');
     }
+
+If you want to see the logging messages only of your package, then use a this type of line in your log4perl.conf:
+
+    log4perl.logger.Foo::Bar=DEBUG,STDOUT
+
+or if you want to see all the log messages for Foo packages:
+
+    log4perl.logger.Foo=DEBUG,STDOUT 
