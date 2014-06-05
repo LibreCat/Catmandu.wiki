@@ -21,6 +21,7 @@ echo '{"hello":"world"}' | catmandu convert to YAML
     * [[Fix language]]
     * [[Fix packages]]
     * [[Fixes Cheat Sheet]]
+    * [[Fix script example|Example Fix Script|]]
 * Extended features
   * [[Validators]]
   * [[Binds]]
