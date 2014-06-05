@@ -1,5 +1,6 @@
 Here is an example Fix script taken from a production system at Ghent University Library that
-can be used for inspiration:
+can be used for inspiration. This script is used to feed data from a MongoDB store of MARC
+records to a [Black Light](http://projectblacklight.org/) Solr installation.
 
 <pre><code>
 #-
