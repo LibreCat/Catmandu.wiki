@@ -135,8 +135,10 @@ if less_than('year',1970)
   add_field('ancient','yes')
 end
 
-# do end for Binds (needs Catmandu 0.91 or better)
+# do end for Binds (needs Catmandu 0.92 or better)
+# List over all items in demo and add a foo => bar field
+# { demo => [{},{},{}] } => { demo => [{foo=>bar},{foo=>bar},{foo=>bar}]}
 do list(path => demo)
-	add_field(foo,bar)
+    add_field(foo,bar)
 end
 ```
