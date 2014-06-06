@@ -92,6 +92,11 @@ marc_map('245','my.title', -record => 'record2')
 marc_remove('900')
 # Add a marc field (in Catmandu::MARC 0.110)
 marc_add('999', ind1 => ' ' , ind2 => '1' , a => 'test123')
+# Set a marc value of one (sub)field to a new value
+marc_set('LDR/6','p')
+marc_set('650p','test')
+marc_set('100[3]a','Farquhar family.')
+
 # Map all 650 subjects into an array 
 marc_map('650','subject',join:'###') 
 split_field('subject','###')
@@ -133,6 +138,14 @@ end
 
 if less_than('year',1970)
   add_field('ancient','yes')
+end
+
+# Evaludates true when a marc (sub)field matches a regular expression
+if marc_match('245','My funny title')
+  add_field('funny.title','yes')
+end
+if marc_match('LDR/6','c')
+    marc_set('LDR/6','p')
 end
 
 ## Binds (needs Catmandu 0.92 or better)
