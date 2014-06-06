@@ -136,13 +136,12 @@ you are lucky because you have a logger as part of your instance:
     package Foo::Bar;
 
     use Moo;
-    use Log::Any qw($log);
 
-    our $log = Log::Any->get_logger(category => __PACKAGE__);
+    with 'Catmandu::Logger';
 
     sub bar {
         my $self = shift;
-        $log->debug('tadaah');
+        $self->log->debug('tadaah');
     }
 
 If you want to see the logging messages only of your package, then use a this type of line in your log4perl.conf:
