@@ -12,6 +12,8 @@ This page summarizes ideas and plans for additional Catmandu modules with [[Impo
 
 **Catmandu::Importer::METS**
 
+**Catmandu::Importer::ResourceSync**: See also http://www.niso.org/workrooms/resourcesync/
+
 And all the [rest](http://en.wikipedia.org/wiki/Metadata_standards)
 
 **Catmandu::Importer::RDF**
