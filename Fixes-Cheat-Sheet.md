@@ -63,6 +63,7 @@ replace_all("author.*","a","x")            # [ 'marc','jan'] => ['mxrc','jxn']
 collapse()                                 # collapse deep nested hash to a flat hash
 expand()                                   # expand flat hash to deep nested hash
 clone()                                    # clone the perl hash and work on the clone
+reject()                                   # Reject (skip) a record
 
 to_json('my.field')                        # convert a value of a field to json
 from_json('my.field')                      # replace the json field with the parsed value
