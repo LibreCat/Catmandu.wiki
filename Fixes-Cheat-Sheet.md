@@ -135,10 +135,32 @@ if less_than('year',1970)
   add_field('ancient','yes')
 end
 
-# do end for Binds (needs Catmandu 0.92 or better)
+## Binds (needs Catmandu 0.92 or better)
+
+# The identity binder doesn't embody any computational strategy. It simply 
+# applies the bound fix functions sequentially to its input without any 
+# modification.
+do identity()
+    add_field(foo,bar)
+    add_field(foo2,bar2)
+end
+
+# Maybe, computes all the fix functions and ignores fixes once they throw errors
+# or return undef.
+do maybe()
+   foo()
+   return_undef() # rest will be ignored
+   bar()
+end
+
 # List over all items in demo and add a foo => bar field
 # { demo => [{},{},{}] } => { demo => [{foo=>bar},{foo=>bar},{foo=>bar}]}
 do list(path => demo)
     add_field(foo,bar)
+end
+
+# Print statistical information on the processing speed of fixes to the standaard error.
+do benchmark(output => /dev/stderr)
+    foo()
 end
 ```
