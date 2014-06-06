@@ -85,7 +85,7 @@ marc_map('245','my.title', -record => 'record2')
 marc_remove('900')
 # Add a marc field (in Catmandu::MARC 0.110)
 marc_add('999', ind1 => ' ' , ind2 => '1' , a => 'test123')
-# Map all 650 subjects into a an array 
+# Map all 650 subjects into an array 
 marc_map('650','subject',join:'###') 
 split_field('subject','###')
 
