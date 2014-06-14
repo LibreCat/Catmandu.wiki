@@ -24,7 +24,7 @@ And all the [rest](http://en.wikipedia.org/wiki/Metadata_standards)
 
 ### Exporters
 
-**Catmandu::Exporter::Table**: export ASCII table such as implemented by [csvlook](http://csvkit.readthedocs.org/en/0.7.3/scripts/csvlook.html) (see [this example](http://csvkit.readthedocs.org/en/latest/tutorial/examining_the_data.html#reading-through-data-with-csvlook-and-less). The exporter may be configured for more table formats, such as [described here](http://johnmacfarlane.net/pandoc/demo/example9/pandocs-markdown.html#tables).
+**[Catmandu::Exporter::Table](https://github.com/nichtich/Catmandu-Exporter-Table)** (draft): export ASCII table such as implemented by [csvlook](http://csvkit.readthedocs.org/en/0.7.3/scripts/csvlook.html) (see [this example](http://csvkit.readthedocs.org/en/latest/tutorial/examining_the_data.html#reading-through-data-with-csvlook-and-less). The exporter may be configured for more table formats, such as [described here](http://johnmacfarlane.net/pandoc/demo/example9/pandocs-markdown.html#tables).
 
 **Catmandu::Exporter::SPARUL or Catmandu::Exporter::SPARQL**
 
