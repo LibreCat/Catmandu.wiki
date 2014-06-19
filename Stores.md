@@ -23,11 +23,11 @@ Stores can be used with the [[command line client]] to import, export, count, de
         to CouchDB --database_name marc --bag marc 
         < ./data/camel.mrc
 
-    $ catmandu import MAB --fix ./fix/zdb_bibliographic.fix
+    $ catmandu import MAB2 --fix ./fix/zdb_bibliographic.fix
         to MongoDB --database_name mab --bag mab 
         < ./data/journals_mab2.dat
 
-    $ catmandu import MAB --fix ./fix/zdb_bibliographic.fix
+    $ catmandu import MAB2 --fix ./fix/zdb_bibliographic.fix
          to ElasticSearch --index_name mab --bag mab
          < ./data/journals_mab2.dat
 
