@@ -2,7 +2,7 @@
 
 With Catmandu we want to make it easier to extract, transform data such as: JSON, YAML, CSV, MARC, MAB, OAI-PMH, Z39.50, SRU, RDF and much more. Using small transformation language called [[Fix language]], we want to ease the communication between domain specialists and programmers how data should be transformed.
 
-Combine Catmandu modules with web application frameworks such as [PSGI/Plack](http://plackperl.org/) document stores such as [MongoDB](http://www.mongodb.org/) and full text indexes as [Solr](http://lucene.apache.org/solr/) to create a rapid development environment for digital library services such as institutional repositories and search engines.
+Combine Catmandu modules with web application frameworks such as [PSGI/Plack](http://plackperl.org/) document stores such as [MongoDB](http://www.mongodb.org/) and full text indexes as [ElasticSearch](http://www.elasticsearch.com) to create a rapid development environment for digital library services such as institutional repositories and search engines.
 
 In other words, Catmandu facilitates processing of open data, big data, data science, data journalism, and other buzzwords!
 
