@@ -55,3 +55,8 @@ yes | cpan YAML
 yes | cpan App::cpanminus
 /usr/local/bin/cpanm Task::Catmandu
 ```
+### OpenBSD 53
+```bash
+cpan App::cpanminus
+cpanm Catmandu
+```
