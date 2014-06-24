@@ -32,6 +32,8 @@ And all the [rest](http://en.wikipedia.org/wiki/Metadata_standards)
 
 ### Stores
 
+**Catmandu::Store::Directory**: use the file system as simple read/write/delete store.
+
 **Catmandu::Store::GoogleSpreadsheet**: use A Google Drive/Docs Spreadsheet as store for reading and writing tabular data. See [API documentation](https://developers.google.com/google-apps/spreadsheets/) and [Net::GoogleDrive](https://metacpan.org/pod/Net::GoogleDrive) for a very basic interface.
 
 ### Fixes and binds
