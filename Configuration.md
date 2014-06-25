@@ -1,6 +1,11 @@
 Catmandu **configuration options** can be stored in a file in the local directory. The file can be YAML, JSON or Perl format and is called `catmandu.yml`, `catmandu.json` or `catmandu.pl`. In this file you can set the default Catmandu stores and exporters to be used. Here is an example of a `catmandu.yml` file:
 
     ---
+    exporter:
+      JSON:
+      package: JSON
+      options:
+        pretty: 1
     store:
       mo:
        package: MongoDB
