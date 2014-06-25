@@ -1,7 +1,11 @@
 Here we provide a list of related projects that also provide libarry data processing tools.
 
+## selected formats
 * easyM2R - https://github.com/cKlee/easyM2R
 * MARCspec - http://cklee.github.io/marc-spec/marc-spec.html (mapping language for MARC)
 * solrmarc - https://code.google.com/p/solrmarc/
+
+## general frameworks
 * d:swarm - http://dmp.slub-dresden.de/en/datenmanagement/
 * Metadata Interoperability Framework (MIF) - http://elag2014.org/programme/elag-workshops-list-page/11-5/ [PPT](https://elag2014.files.wordpress.com/2014/06/11-5-alloing-s-mif.pptx)
+* [metafacture](https://github.com/culturegraph/metafacture-core/wiki) - used in [culturegraph](http://culturegraph.github.io)
