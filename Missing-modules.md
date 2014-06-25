@@ -49,6 +49,8 @@ And all the [rest](http://en.wikipedia.org/wiki/Metadata_standards)
      fix()
     end
 
+**Catmandu::Fix::Lua**: use Lua as efficient and safe (sandboxed) fix language.
+
 ### Validators
 
 **Catmandu::Validator::JSONSchema**: validate based on a [JSON Schema](http://json-schema.org/). See <https://github.com/LibreCat/Catmandu-Validator-JSONSchema> for a draft.
