@@ -37,6 +37,7 @@ echo '{"hello":"world"}' | catmandu convert to YAML
   * [[Command line client Cheat Sheet]]
   * [[Fixes Cheat Sheet]]
   * [[Cookbook]]
+* [[Related Projects]]
 
 *Where to go from here?*
 
