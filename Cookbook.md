@@ -190,7 +190,10 @@ Catmandu::Store instance:
 		# This subroutine is used to loop over all items
 		# in a store and should return a item HASH for
 		# every call
-		return { foo => $self->store->foo };
+		return { 
+			name => $self->name,
+			foo => $self->store->foo 
+		};
 	};
     }
 
@@ -230,9 +233,9 @@ With this skeleton Store you have enough code to run basic tests. Save these pac
 and a <tt>catmandu</tt> command to test your implementation:
 
    $ catmandu -I lib export Foo --foo bar
-   {"foo":"bar"}
-   {"foo":"bar"}
-   {"foo":"bar"}
+   {"foo":"bar","name":"data"}
+   {"foo":"bar","name":"data"}
+   {"foo":"bar","name":"data"}
    .
    .
    .
