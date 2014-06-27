@@ -175,9 +175,11 @@ As example, this is a skeleton for a 'Foo' Catmandu::Store which requires at lea
 
     1;
  
-For this Catmandu::Store::Foo we can define a module to implement the Bag functions:
+For this Catmandu::Store::Foo we can define a module 'Catmandu::Store::Foo::Bag' 
+to implement the Bag functions. Notice how in the generator the bag can access the
+Catmandu::Store instance:
 
-    package Catmandu::Store::CHI::Bag;
+    package Catmandu::Store::Foo::Bag;
     use Moo;
 
     with 'Catmandu::Bag';
@@ -219,3 +221,28 @@ For this Catmandu::Store::Foo we can define a module to implement the Bag functi
     }
 
     1;
+
+With this skeleton Store you have enough code to run basic tests. Save these package in a lib directory:
+
+   lib/Catmandu/Store/Foo.pm
+   lib/Catmandu/Store/Foo/Bag.pm
+
+and a <tt>catmandu</tt> command to test your implementation:
+
+   $ catmandu -I lib export Foo --foo bar
+   {"foo":"bar"}
+   {"foo":"bar"}
+   {"foo":"bar"}
+   .
+   .
+   .
+
+Or create a test.pl script to access your new Store via Perl:
+
+    #!/usr/bin/env perl
+    use lib qw(./lib);
+    use Catmandu;
+
+    my $store = Catmandu->store('Foo', foo => 'bar');
+
+    $store->add({ test => 123});
