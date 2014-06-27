@@ -20,6 +20,8 @@ And all the [rest](http://en.wikipedia.org/wiki/Metadata_standards)
 
 **Catmandu::Importer::SPARQL**
 
+**Catmandu::Importer::MQ** (import from a message queue..e.g using Net::Stomp)
+
 ...
 
 ### Exporters
@@ -35,6 +37,8 @@ And all the [rest](http://en.wikipedia.org/wiki/Metadata_standards)
 **Catmandu::Store::Directory**: use the file system as simple read/write/delete store.
 
 **Catmandu::Store::GoogleSpreadsheet**: use A Google Drive/Docs Spreadsheet as store for reading and writing tabular data. See [API documentation](https://developers.google.com/google-apps/spreadsheets/) and [Net::GoogleDrive](https://metacpan.org/pod/Net::GoogleDrive) for a very basic interface.
+
+**Catmandu::Store::S3**: use Amazon S3 as a backend store
 
 ### Fixes and binds
 
