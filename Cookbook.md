@@ -151,3 +151,71 @@ If you want to see the logging messages only of your package, then use a this ty
 or if you want to see all the log messages for Foo packages:
 
     log4perl.category.Foo=DEBUG,STDOUT 
+
+#### How to create a new Catmandu::Store
+
+A Catmandu::Store is used to store items. Stores can have one or more compartments where to store the
+items. Each such compartment is a Catmandu::Bag. You can compare a Store with a database and a Bag with
+a table in a database. Like tables, Bags have names. When no name is provided for a Bag, then 'data' is
+used.
+
+To implement a Catmandu store you need to create at least two packages:
+
+1. A 'Catmandu::Store', defining the general parameters, possible connection parameters and actions
+for the whole store.
+2. A 'Catmandu::Bag', which is used to list, add,fetch and delete items from a Bag.
+
+As example, this is a skeleton for a 'Foo' Catmandu::Store which requires at least one 'foo' connection parameter:
+
+    package Catmandu::Store::Foo;
+    use Moo;
+    with 'Catmandu::Store';
+    
+    has 'foo' => (is => 'ro' , required => 1);
+
+    1;
+ 
+For this Catmandu::Store::Foo we can define a module to implement the Bag functions:
+
+    package Catmandu::Store::CHI::Bag;
+    use Moo;
+
+    with 'Catmandu::Bag';
+
+    sub generator {
+	my $self = shift;
+	sub {
+		# This subroutine is used to loop over all items
+		# in a store and should return a item HASH for
+		# every call
+		return { foo => $self->store->foo };
+	};
+    }
+
+    sub get {
+	my ($self,$id) = @_;
+        # return a item HASH given an $id
+	return {};
+    }
+
+    sub add {
+	my ($self,$data) = @_;
+        # add/update an item HASH to the bag and return the item with an _id field set
+	return $data;
+    }
+
+    sub delete {
+	my ($self,$id) = @_;
+        # delete an item from the bag given an $id
+	1;
+    }
+
+    sub delete_all {
+        my ($self) = @_;
+        # delete all items
+        $self->each(sub {
+            $self->delete($_[0]->{_id});
+       });
+    }
+
+    1;
