@@ -185,34 +185,34 @@ Catmandu::Store instance:
     with 'Catmandu::Bag';
 
     sub generator {
-	my $self = shift;
-	sub {
-		# This subroutine is used to loop over all items
-		# in a store and should return a item HASH for
-		# every call
-		return { 
-			name => $self->name,
-			foo => $self->store->foo 
-		};
-	};
+        my $self = shift;
+        sub {
+            # This subroutine is used to loop over all items
+            # in a store and should return a item HASH for
+            # every call
+            return { 
+                 name => $self->name,
+                 foo => $self->store->foo 
+           };
+        };
     }
 
     sub get {
-	my ($self,$id) = @_;
+        my ($self,$id) = @_;
         # return a item HASH given an $id
-	return {};
+        return {};
     }
 
     sub add {
-	my ($self,$data) = @_;
+        my ($self,$data) = @_;
         # add/update an item HASH to the bag and return the item with an _id field set
-	return $data;
+        return $data;
     }
 
     sub delete {
-	my ($self,$id) = @_;
+        my ($self,$id) = @_;
         # delete an item from the bag given an $id
-	1;
+        1;
     }
 
     sub delete_all {
@@ -220,7 +220,7 @@ Catmandu::Store instance:
         # delete all items
         $self->each(sub {
             $self->delete($_[0]->{_id});
-       });
+        });
     }
 
     1;
