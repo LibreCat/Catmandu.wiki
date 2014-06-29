@@ -4,6 +4,7 @@ Here we provide a list of related projects that also provide libarry data proces
 * easyM2R - https://github.com/cKlee/easyM2R
 * MARCspec - http://cklee.github.io/marc-spec/marc-spec.html (mapping language for MARC)
 * solrmarc - https://code.google.com/p/solrmarc/
+* marc2rdf - https://github.com/digibib/marc2rdf (uses JSON mappings [such as this](https://github.com/digibib/marc2rdf/blob/master/config/templates/mappings.json))
 
 ## general frameworks
 * d:swarm - http://dmp.slub-dresden.de/en/datenmanagement/
