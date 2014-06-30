@@ -234,6 +234,7 @@ With this skeleton Store you have enough code to run basic tests. Save these pac
 and a <tt>catmandu</tt> command to test your implementation:
 
    $ catmandu -I lib export Foo --foo bar
+
    {"foo":"bar","name":"data"}
    {"foo":"bar","name":"data"}
    {"foo":"bar","name":"data"}
