@@ -1,4 +1,4 @@
-Here we provide a list of related projects that also provide libarry data processing tools.
+Here we provide a list of related projects that also provide library data processing tools.
 
 ## selected formats
 * easyM2R - https://github.com/cKlee/easyM2R
