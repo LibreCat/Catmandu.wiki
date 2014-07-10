@@ -9,6 +9,7 @@ Here we provide a list of related projects that also provide library data proces
 ## general frameworks
 * d:swarm - http://dmp.slub-dresden.de/en/datenmanagement/
 * Metadata Interoperability Framework (MIF) - http://elag2014.org/programme/elag-workshops-list-page/11-5/ [PPT](https://elag2014.files.wordpress.com/2014/06/11-5-alloing-s-mif.pptx)
+* [MINT](http://mint.image.ece.ntua.gr/redmine/projects/mint/wiki) - Metadata Interoperability Services
 * [metafacture](https://github.com/culturegraph/metafacture-core/wiki) - used in [culturegraph](http://culturegraph.github.io)
 * [Metadata Services Toolkit](https://code.google.com/p/xcmetadataservicestoolkit/) - part of the eXtensible Catalog (XC)
 * [REPOX](http://repox.ist.utl.pt/) - Data Aggregation and Interoperability Manager
