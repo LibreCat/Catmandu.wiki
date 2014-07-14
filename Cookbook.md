@@ -105,22 +105,22 @@ In your main program do:
 
 with log4perl.conf like:
 
-    # Send a copy of all logging messages to STDOUT
-    log4perl.rootLogger=DEBUG,STDOUT
+    # Send a copy of all logging messages to STDERR
+    log4perl.rootLogger=DEBUG,STDERR
 
     # Logging specific for your main program
-    log4perl.category.myprog=INFO,STDOUT
+    log4perl.category.myprog=INFO,STDERR
  
     # Logging specific for on part of Catmandu
-    log4perl.category.Catmandu::Fix=DEBUG,STDOUT
+    log4perl.category.Catmandu::Fix=DEBUG,STDERR
 
-    # Where to send the STDOUT output
-    log4perl.appender.STDOUT=Log::Log4perl::Appender::Screen
-    log4perl.appender.STDOUT.stderr=1
-    log4perl.appender.STDOUT.utf8=1
+    # Where to send the STDERR output
+    log4perl.appender.STDERR=Log::Log4perl::Appender::Screen
+    log4perl.appender.STDERR.stderr=1
+    log4perl.appender.STDERR.utf8=1
 
-    log4perl.appender.STDOUT.layout=PatternLayout
-    log4perl.appender.STDOUT.layout.ConversionPattern=%d [%P] - %p %l time=%r : %m%n
+    log4perl.appender.STDERR.layout=PatternLayout
+    log4perl.appender.STDERR.layout.ConversionPattern=%d [%P] - %p %l time=%r : %m%n
 
 You will see now Catmandu log messages (e.g. for Fixes). 
 
