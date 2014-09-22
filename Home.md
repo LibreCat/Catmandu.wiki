@@ -1,5 +1,7 @@
 Welcome to the [Catmandu](https://metacpan.org/release/Catmandu) documentation! Feel free to improve [this wiki](https://github.com/LibreCat/Catmandu/wiki) and/or the Catmandu software by [[Contribution]]!
 
+Catmandu provides a command line client and a suite of Perl modules to ease the import, storage, retrieval, export and transformation of data.
+
 ```bash
 echo '{"hello":"world"}' | catmandu convert to YAML
 ```
