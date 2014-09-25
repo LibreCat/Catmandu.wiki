@@ -1,16 +1,40 @@
 .SUFFIXES: .md .html .pdf
+.PHONY: git-clean files
 
-default: handbook.html
+NAME=catmandu-book
 
-images:
-	rsync -r --include="*.jpg" --include="*.png" ../files/ files/
+default: $(NAME).html
 
-handbook.md: ../*.md metadata.yml
+$(NAME).md: files ../*.md metadata.yml
 	cat metadata.yml > $@
 	perl combine-handbook.pl < ../Home.md >> $@
+
+files:
+	rsync -r --include="*.jpg" --include="*.png" --exclude="*" ../files/ files/
 
 PANDOC_OPTIONS=--toc -N -s -S --section-divs --css layout.css
 
 .md.html:
 	pandoc $(PANDOC_OPTIONS) -t html5 -o $@ $<
+
+# requires LaTeX 
+.md.pdf:
+	pandoc $(PANDOC_OPTIONS) -o $@ $<
+
+git-clean:
+	@if git status --porcelain 2>/dev/null | grep -q .; then exit 1; fi
+
+gh-pages: git-clean $(NAME).html
+	cp layout.css files
+	git checkout gh-pages
+	rsync -r files/ ../files/
+	cp $(NAME).html ../index.html
+	mv files/layout.css ..
+	git add -A
+	git commit -m "update via Makefile"
+	git checkout master
+
+clean:
+	rm $(NAME).*
+	rm -rf files/
 
