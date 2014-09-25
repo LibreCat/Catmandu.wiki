@@ -64,6 +64,12 @@ collapse()                                 # collapse deep nested hash to a flat
 expand()                                   # expand flat hash to deep nested hash
 clone()                                    # clone the perl hash and work on the clone
 reject()                                   # Reject (skip) a record
+reject [condition]                         # Reject a record on some condition:
+                                           #   reject all_match(...)
+                                           #   reject any_match(...)
+                                           #   reject exists(...)
+select()                                   # Select a record
+select [condition]                         # Select only those records that match a condition (see reject)
 
 to_json('my.field')                        # convert a value of a field to json
 from_json('my.field')                      # replace the json field with the parsed value

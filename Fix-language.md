@@ -154,11 +154,23 @@ The [[Fixes Cheat Sheet]] contains a condense summary of the fix language.
     # Clone the perl hash and work on the clone
     clone()
 
-    # Reject the item to be dropped
+    # Reject all items from from the output
     reject()
 
-    # ???
+    # Reject all items with have an 'igore_me' field
+    reject exists(ignore_me)
+
+    # Reject all items with have a 'ignore' field with value 'true'
+    reject all_match(ignore,true)
+
+    # Select all items 
     select()
+  
+    # Select only those items that have an 'include_me' field
+    select exists(include_me)
+
+    # Select only those items that have an 'include' field with value 'true'
+    select all_match(include,true)
 
 ## External programs
 
