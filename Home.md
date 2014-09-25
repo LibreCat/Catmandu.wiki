@@ -23,7 +23,7 @@ echo '{"hello":"world"}' | catmandu convert to YAML
     * [[Fix language]]
     * [[Fix packages]]
     * [[Fixes Cheat Sheet]]
-    * [[Fix script example|Example Fix Script|]]
+    * [[Fix script example|Example Fix Script]]
 * Extended features
   * [[Validators]]
   * [[Binds]]
@@ -40,6 +40,8 @@ echo '{"hello":"world"}' | catmandu convert to YAML
   * [[Fixes Cheat Sheet]]
   * [[Cookbook]]
 * [[Related Projects]]
+
+----
 
 *Where to go from here?*
 

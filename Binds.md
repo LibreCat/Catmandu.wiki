@@ -55,7 +55,7 @@ We can execute this 'bark' Bind by using the new 'do' keyword in the Fix languag
 
 You can use Bind to manipulate the data, execute code before or after a Fix function, and are generally used to cope with side effects. Catmandu 0.91 will provide four Bind functions as examples.
 
-##### identity
+#### identity
 
 The identity Bind doesn't do anything really to manipulate the incoming data or Fix functions. You can use identity binds to group Fix functions for other binds. E.g.:
 
@@ -69,7 +69,7 @@ has the same effect as:
     foo()
     bar()
 
-##### maybe
+#### maybe
 
 The maybe Bind can be used around Fix functions that can throw errors. The Bind will catch errors and start ignoring all Fix functions that succeed the Fix which threw the error. E.g.:
 
@@ -83,7 +83,7 @@ has the same effect as:
 
     foo()
 
-##### list
+#### list
 
 The list Bind can be used to execute Fix functions (or nested Binds) multiple times on every element in a list. E.g.:
 
@@ -102,7 +102,7 @@ has the same effect as:
     add_field(demo.0.foo , bar)
     add_field(demo.1.foo , bar)
 
-##### benchmark
+#### benchmark
 
 The Benchmark Bind can be used to calculate benchmark statistics for Fixes over all records in the input. E.g. if we have as input 1000 records this fix:
 
