@@ -19,5 +19,5 @@
 5. Update and push to `gh-pages` branch
 
        make gh-pages
-       git push gh-pages
+       git push homepage gh-pages
 

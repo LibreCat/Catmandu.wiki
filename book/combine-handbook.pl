@@ -21,12 +21,11 @@ while (<>) {
     my ($depth, $section) = ($1,$2);
 
     $depth =~ s/    /#/g;
-    my $format = "\n#$depth %s\n\n";
 
     if ( $section !~ /\[\[([^|]*\|)?(.+)\]\]/ ) {
-        printf $format, $section;
+        say "\n#$depth $section\n";
     } else {
-        printf($format, ($section = $2));
+        $section = $2;
 
         my ($file) = grep { -e $_ } map { $_ =~ s/ /-/g; "../$_.md"} 
                      ucfirst($section), lcfirst($section);
@@ -35,7 +34,10 @@ while (<>) {
 
             $markdown =~ s/\[\[(([^|\]]+)\|)?([^\]]+)\]\]/crossref($3,$2)/gem;
             $markdown =~ s/^(####+.+)/$1 {.unnumbered}/gm;
+    
+            my $wikilink = "[&#x270E;](https://github.com/LibreCat/Catmandu/wiki/$section/_edit)";
 
+            say "\n#$depth $section $wikilink\n";
             say $markdown;
         } else {
             warn "file not found: $section\n";
