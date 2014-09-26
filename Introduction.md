@@ -6,6 +6,8 @@ Combine Catmandu modules with web application frameworks such as [PSGI/Plack](ht
 
 In other words, Catmandu facilitates processing of open data, big data, data science, data journalism, and other buzzwords!
 
+## Overview
+
 ### Where do we use it?
 
 Catmandu is used in the [[LibreCat]] project for several applications.
@@ -39,91 +41,115 @@ Most of the Catmandu processing doesn't require you to write any code. With our 
 #### convert
 For example, if you have a YAML file `test.yml` like:
 
-    ---
-    first: Charly
-    last: Parker
-    job: Artist
-    ---
-    first: Albert
-    last: Einstein
-    job: Physicist
-    ---
-    first: Bruce
-    last: Wayne
-    job: Superhero
-    ...
+```yaml
+---
+first: Charly
+last: Parker
+job: Artist
+---
+first: Albert
+last: Einstein
+job: Physicist
+---
+first: Bruce
+last: Wayne
+job: Superhero
+...
+```
 
-and you are required to transform it into JSON. Using the '`catmandu`' command you can do this with these options:
+and you are required to transform it into JSON. Using the `catmandu` command you can do this with these options:
 
-    $ catmandu convert YAML to JSON < test.yml
+```bash
+$ catmandu convert YAML to JSON < test.yml
+```
 
 Basically you connect a YAML importer to a JSON exporter (see [[Concepts]] if you don't know what importers and exporters are).
 
 Need some fancy export? Then use the Template exporter which uses a template file like 'test.xml.tt' below to render the output.
 
-    <foo>
-     <first>[% first %]</first>
-     <last>[% last %]</last>
-     <job>[% job %]</job>
-    </foo>
+```xml
+<foo>
+ <first>[% first %]</first>
+ <last>[% last %]</last>
+ <job>[% job %]</job>
+</foo>
+```
 
 To run the `catmandu` command you need to provide 'Template' as the exporter to write into and a full path to the template file (without the `.tt` extension):
 
-    $ catmandu convert YAML to Template --template `pwd`/test.xml < test.yml
+```bash
+$ catmandu convert YAML to Template --template `pwd`/test.xml < test.yml
+```
 
 Which produces the output:
 
-    <foo>
-     <first>Charly</first>
-     <last>Parker</last>
-     <job>Artist</job>
-    </foo>
-    <foo>
-     <first>Albert</first>
-     <last>Einstein</last>
-     <job>Physicist</job>
-    </foo>
-    <foo>
-     <first>Bruce</first>
-     <last>Wayne</last>
-     <job>Superhero</job>
-    </foo>
+```xml
+<foo>
+ <first>Charly</first>
+ <last>Parker</last>
+ <job>Artist</job>
+</foo>
+<foo>
+ <first>Albert</first>
+ <last>Einstein</last>
+ <job>Physicist</job>
+</foo>
+<foo>
+ <first>Bruce</first>
+ <last>Wayne</last>
+ <job>Superhero</job>
+</foo>
+```
 
 #### import 
 
 Using this command line tools indexing data becomes also very easy. Boot up a ElasticSearch and run the command below to index the `test.yml` file:
 
-    $ catmandu import YAML to ElasticSearch --index_name demo < test.yml
+```bash
+$ catmandu import YAML to ElasticSearch --index_name demo < test.yml
+```
 
 To show the results from your hard work we can export all the records from the ElasticSearch store:
 
-    $ catmandu export ElasticSearch --index_name demo to JSON
-    {"first":"Albert","_id":"3A07B0F8-0973-11E2-98F8-F84380C42756","last":"Einstein","job":"Physicist"}
-    {"first":"Charly","_id":"3A0792D0-0973-11E2-8724-A22A2812F5B2","last":"Parker","job":"Artist"}
-    {"first":"Bruce","_id":"3A07B5EE-0973-11E2-97BF-E053E6A92BE5","last":"Wayne","job":"Superhero"}
+```bash
+$ catmandu export ElasticSearch --index_name demo to JSON
+```
+```json
+{"first":"Albert","_id":"3A07B0F8-0973-11E2-98F8-F84380C42756","last":"Einstein","job":"Physicist"}
+{"first":"Charly","_id":"3A0792D0-0973-11E2-8724-A22A2812F5B2","last":"Parker","job":"Artist"}
+{"first":"Bruce","_id":"3A07B5EE-0973-11E2-97BF-E053E6A92BE5","last":"Wayne","job":"Superhero"}
+```
 
 We can even be more lazy by creating a catmandu.yml file containing the connection parameters to the ElasticSearch:
 
-    ---
-    store:
-     Demo:
-      package: ElasticSearch
-      options:
-        index_name: demo
+```yaml
+---
+store:
+ Demo:
+  package: ElasticSearch
+  options:
+    index_name: demo
+```
 
 Using the configuration file above indexation of YAML data can be done like this:
 
-    $ catmandu import YAML to Demo < ~/Desktop/test.yaml
+```bash
+$ catmandu import YAML to Demo < ~/Desktop/test.yaml
+```
 
 #### export
 
 And exporting all data can be done like this:
 
-    $ catmandu export Demo
+```bash
+$ catmandu export Demo
+```
 
 For Catmandu stores that support a query language, exporting data can be very powerfull using the '--query' option. E.g. we can export all records about 'Einstein' from our ElasticSearch store using:
 
-    $ catmandu export Demo --query "Einstein"
+```bash
+$ catmandu export Demo --query "Einstein"
+```
 
 #### cleanup
 
@@ -131,22 +157,28 @@ The previous examples were all pretty easy. In real life we, as librarians, have
 
 You were given a MARC file and were asked to extract all the titles from the file? With our command line tools that can be as easy as:
 
-    $ catmandu convert MARC --fix 'marc_map("245","title") remove_field(record")' < marc.mrc
+```bash
+$ catmandu convert MARC --fix 'marc_map("245","title") remove_field(record")' < marc.mrc
+```
 
 This will produce a JSON output containing all the titles. The '--fix' option on the command line will execute these fixes:
 
-    marc_map("245","title") 
-    remove_field(record")
+```lua
+marc_map("245","title") 
+remove_field(record)
+```
 
-''Fix'' is a tiny language we invented to manipulate data. Fixes should be easy to read or create even if you don't have any programming skills!
+The [[Fix language]] is a tiny language we invented to manipulate data. Fixes should be easy to read or create even if you don't have any programming skills!
 
 When you know how to extract data from a MARC file, it is very easy to import it into ElasticSearch:
 
-    $ catmandu import MARC --fix 'marc_map("245","title") remove_field(record")' to Demo < marc.mrc
+```bash
+$ catmandu import MARC --fix 'marc_map("245","title") remove_field(record")' to Demo < marc.mrc
+```
  
 Notice how we made use of the 'Demo' shortcut as explained above.
 
-***
+---
 
 * If you like to learn more about these commands, then proceed to the chapter about the [[command line client]].
 * If you need to cleanup your data, then proceed to the chapter about the [[Fixes]].

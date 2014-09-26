@@ -2,7 +2,9 @@ To get Catmandu running on your system you need to download and install the CPAN
 
 As Catmandu has numerous dependencies, we recommend installing them fully automatically, which can be done as follows.
 
-    $ cpanm Task::Catmandu
+```bash
+$ cpanm Task::Catmandu
+```
 
 Here are some Catmandu installation hints for various platforms.
 

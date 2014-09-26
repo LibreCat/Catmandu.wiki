@@ -203,7 +203,7 @@ In this example we will download ElasticSearch version 0.19.3 from [this](http:/
     $ cd elasticsearch-0.19.3
     $ bin/elasticsearch
 
-After running the last command <tt>bin/elasticsearch</tt> we have started the search daemon. Now we can index some data with  Catmandu:
+After running the last command `bin/elasticsearch` we have started the search daemon. Now we can index some data with  Catmandu:
 
     use Catmandu::Importer::YAML;
     use Catmandu::Store::ElasticSearch;
