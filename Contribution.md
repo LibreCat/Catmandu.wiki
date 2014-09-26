@@ -83,8 +83,7 @@ at [[patch submission]].
 * **LibreCat/Catmandu-MARC** - @phochste	
 * **LibreCat/Catmandu-OAI** - @pietsch, @phochste
 * **LibreCat/Catmandu-Store-Lucy** - @nics	
-* **LibreCat/Catmandu-LDAP** - @nics	
-* **LibreCat/Catmandu-Daemon** - @phochste	
+* **LibreCat/Catmandu-LDAP** - @nics		
 * **LibreCat/Catmandu-Z3950** - @pietsch	
 * **LibreCat/Catmandu-SRU** - @pietsch	
 * **LibreCat/Catmandu-PubMed** - @pietsch, @vpeil
