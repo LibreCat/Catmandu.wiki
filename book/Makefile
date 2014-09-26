@@ -1,5 +1,5 @@
 .SUFFIXES: .md .html .pdf
-.PHONY: git-clean files
+.PHONY: git-clean files push
 
 NAME=catmandu-book
 
@@ -35,6 +35,10 @@ gh-pages: git-clean $(NAME).html
 	git add -A
 	git commit -m "update via Makefile"
 	git checkout master
+
+push:
+	git push homepage gh-pages
+	git push origin master
 
 clean:
 	rm $(NAME).*
