@@ -74,6 +74,58 @@ Official developers have write access to this repository, contributors are
 invited to fork the dev branch (!) and submit a pull request, as described 
 at [[patch submission]].
 
+### Core Maintainers ###
+
+* **LibreCat/Catmandu** - nics	
+* **LibreCat/Catmandu-Cmd-repl** - pietsch	
+* **LibreCat/Catmandu-Cmd-fuse** - nics	
+* **LibreCat/Catmandu-Store-MongoDB** - nics	
+* **LibreCat/Catmandu-MARC** - phochste	
+* **LibreCat/Catmandu-OAI** - pietsch, phochste
+* **LibreCat/Catmandu-Store-Lucy** - nics	
+* **LibreCat/Catmandu-LDAP** - nics	
+* **LibreCat/Catmandu-Daemon** - phochste	
+* **LibreCat/Catmandu-Z3950** - pietsch	
+* **LibreCat/Catmandu-SRU** - pietsch	
+* **LibreCat/Catmandu-PubMed** - pietsch, vpeil
+* **LibreCat/Catmandu-PLoS** - pietsch, vpeil
+* **LibreCat/Catmandu-DOI**	- pietsch, vpeil
+* **LibreCat/Catmandu-ArXiv** - pietsch, vpeil
+* **LibreCat/Catmandu-Inspire** - vpeil	
+* **LibreCat/Catmandu-Store-Solr** - nicolasfranck , nics
+* **LibreCat/Catmandu-Store-Elasticsearch** - nics	
+* **LibreCat/Plack-Session-Store-Catmandu** - nics	
+* **LibreCat/Dancer-Session-Catmandu** - nics	
+* **LibreCat/Dancer-Plugin-Catmandu-OAI** - nicolasfranck  
+* **LibreCat/Dancer-Plugin-Catmandu-SRU** - nics, phochste
+* **LibreCat/Catmandu-Exporter-ODS** - snorri	
+* **LibreCat/Catmandu-Exporter-RTF** - petrakohorst	
+* **LibreCat/Catmandu-Plack-REST**  - phochste	
+* **LibreCat/Catmandu-AWS** - phochste	
+* **LibreCat/Task-Catmandu** - nics	
+* **LibreCat/Catmandu-FedoraCommons** - phochste	
+* **LibreCat/Catmandu-AlephX** - nicolasfranck  	
+* **LibreCat/Catmandu-DSpace** - nicolasfranck  	
+* **LibreCat/LibreCat-Sitemap** - phochste
+* **LibreCat/Catmandu-Twitter** - pietsch	
+* **LibreCat/Catmandu-MediaMosa** - nicolasfranck  	
+* **LibreCat/Dancer-Plugin-Auth-RBAC-Credentials-Catmandu** - nicolasfranck  
+* **LibreCat/Catmandu-Fix-cmd** - nichtich	
+* **LibreCat/WWW-ORCID** - nics	
+* **LibreCat/Catmandu-Store-CouchDB** - nics	
+* **LibreCat/Catmandu-ORCID** - pietsch	
+* **LibreCat/Catmandu-BibTeX** - pietsch	
+* **LibreCat/Catmandu-Atom** - phochste	
+* **LibreCat/Catmandu-XLS** - nics	
+* **LibreCat/Catmandu-Store-DBI** - nicolasfranck  	
+* **LibreCat/MODS-Record** - phochste
+* **LibreCat/Catmandu-EuropePMC** - vpeil	
+* **LibreCat/Catmandu-Importer-DBI** - phochste	
+* **LibreCat/Catmandu-Serializer-storable** - nics	
+* **LibreCat/Catmandu-Serializer-messagepack** - nicolasfranck  	
+* **LibreCat/Catmandu-Exporter-Template** - vpeil	
+* **LibreCat/Catmandu-Fix-XML** - nichtich	
+
 ## Acknowledgement
 
 This guide was based on <Dancer2::Development>.
