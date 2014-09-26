@@ -88,7 +88,7 @@ at [[patch submission]].
 * **LibreCat/Catmandu-SRU** - @pietsch	
 * **LibreCat/Catmandu-PubMed** - @pietsch, @vpeil
 * **LibreCat/Catmandu-PLoS** - @pietsch, @vpeil
-* **LibreCat/Catmandu-DOI** - @pietsch, @vpeil
+* **LibreCat/Catmandu-CrossRef** -@pietsch, @vpeil
 * **LibreCat/Catmandu-ArXiv** - @pietsch, @vpeil
 * **LibreCat/Catmandu-Inspire** - @vpeil	
 * **LibreCat/Catmandu-Store-Solr** - @nicolasfranck , @nics
