@@ -1,4 +1,4 @@
-Importers are Catmandu packages to read data into an application. We provide importers for MARC, JSON, YAML, CSV, Excel, and other input formats. One can also import from remote sources for instance via Atom and OAI-PMH endpoints. For writing data see [[Exporters]].
+Importers are Catmandu packages to read data into an application. We provide importers for MARC, JSON, YAML, CSV, Excel, and other input formats. One can also import from remote sources for instance via generic protocols Atom and OAI-PMH endpoints. We also provide importers for different sources as arXiv.org, eurpopmc.org, inspirehet.net or crossref.org. For writing data see [[Exporters]].
 
 As an example, lets create a Perl script to read a YAML file containing an array of values. We use the `each` function to loop through all the items
 
@@ -30,3 +30,4 @@ Here is an example script to read 10 records from an OAI-PMH endpoint into an ap
     });
 
     print "Read sample of $count OAI items\n";
+
