@@ -113,7 +113,7 @@ at [[patch submission]].
 * **LibreCat/WWW-ORCID** - @nics	
 * **LibreCat/Catmandu-Store-CouchDB** - @nics	
 * **LibreCat/Catmandu-ORCID** - @pietsch	
-* **LibreCat/Catmandu-BibTeX** - @pietsch	
+* **LibreCat/Catmandu-BibTeX** - @pietsch, @vpeil	
 * **LibreCat/Catmandu-Atom** - @phochste	
 * **LibreCat/Catmandu-XLS** - @nics	
 * **LibreCat/Catmandu-Store-DBI** - @nicolasfranck  	
