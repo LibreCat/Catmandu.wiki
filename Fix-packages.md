@@ -7,27 +7,27 @@ For an extended introduction into creating Fix packages read the two blog posts 
 
 The easiest way to create a new 'Fix' is by creating a Perl package in the Catmandu::Fix namespace that has a 'fix' instance method. For example:
 
-    package Catmandu::Fix::foo;
+```perl
+package Catmandu::Fix::foo;
 
-    use Moo;
+use Moo;
 
-    sub fix {
-        my ($self,$data) = @_;
+sub fix {
+    my ($self,$data) = @_;
 
-        # Fix your data here...
+    # Fix your data here...
 
-        $data;
-    }
-    
-    1;
+    $data;
+}
 
-When this code is installed in your PERL5LIB path as <tt>Catmandu/Fix/foo.pm</tt> then you fix scripts can execute this fix by running:
+1;
+```
 
-    foo()
+When this code is installed in your PERL5LIB path as `Catmandu/Fix/foo.pm` then you fix scripts can execute this fix by running `foo()` in the fix language:
 
-Or, from the command line:
-
-    $ catmandu convert JSON --fix "foo()" < data.json
+```bash
+$ catmandu convert JSON --fix "foo()" < data.json
+```
 
 ----
 
@@ -35,25 +35,27 @@ Or, from the command line:
 
 If you want pass arguments to your fix, you can make use of Moo and Catmandu::Fix::Has to read in required and optional parameters.
 
-    package Catmandu::Fix::foo;
+```perl
+package Catmandu::Fix::foo;
 
-    use Moo;
+use Moo;
 
-    has greeting => (fix_arg => 1);  # required first argument
-    has message  => (fix_arg => 1);  # required second argument
-    has eol      => (fix_opt => '!');  # optional argument , default '!'
+has greeting => (fix_arg => 1);  # required first argument
+has message  => (fix_arg => 1);  # required second argument
+has eol      => (fix_opt => '!');  # optional argument , default '!'
 
-    sub fix {
-        my ($self,$data) = @_;
+sub fix {
+    my ($self,$data) = @_;
 
-        print STDERR $self->greeting . ", " . $self->message .  $self->eol. "\n";
- 
-        # Fix your data here...
+    print STDERR $self->greeting . ", " . $self->message .  $self->eol. "\n";
 
-        $data;
-    }
-    
-    1;
+    # Fix your data here...
+
+    $data;
+}
+
+1;
+```
 
 Now you can write log messages in your Fixes:
 

@@ -2,16 +2,17 @@ Importers are Catmandu packages to read data into an application. We provide imp
 
 As an example, lets create a Perl script to read a YAML file containing an array of values. We use the `each` function to loop through all the items
 
-    #!/usr/bin/env perl
-    use Catmandu::Importer::YAML;
-    my $importer = Catmandu::Importer::YAML->new(file => "./test.yaml");
+```perl
+use Catmandu qw(importer);
+my $importer = importer('YAML', file => "./test.yaml");
 
-    my $count = $importer->each(sub {
-        my $obj = shift;
-        # .. your code ..
-    });
+my $count = $importer->each(sub {
+    my $obj = shift;
+    # .. your code ..
+});
 
-    print "Read: $count YAML items\n";
+print "Read: $count YAML items\n";
+```
 
 Running this script using this [test.yaml](files/test.yaml) file you should see as output
 
@@ -19,15 +20,15 @@ Running this script using this [test.yaml](files/test.yaml) file you should see 
 
 Here is an example script to read 10 records from an OAI-PMH endpoint into an application:
 
-    #!/usr/bin/env perl
-    use Catmandu::Importer::OAI;
+```perl
+use Catmandu qw(importer);
 
-    my $importer = Catmandu::Importer::OAI->new(url => 'http://biblio.ugent.be/oai');
+my $importer = importer('OAI', url => 'http://biblio.ugent.be/oai');
 
-    my $count = $importer->take(10)->each(sub {
-       my $obj = shift;
-       # .. your code ..
-    });
+my $count = $importer->take(10)->each(sub {
+   my $obj = shift;
+   # .. your code ..
+});
 
-    print "Read sample of $count OAI items\n";
-
+print "Read sample of $count OAI items\n";
+```

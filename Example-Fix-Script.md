@@ -2,7 +2,7 @@ Here is an example Fix script taken from a production system at Ghent University
 can be used for inspiration. This script is used to feed data from a MongoDB store of MARC
 records to a [Black Light](http://projectblacklight.org/) Solr installation.
 
-<pre><code>
+```bash
 #-
 #- LLUDSS - Data cleaning fixes. Using MARC records as input
 #-
@@ -337,4 +337,4 @@ add_field('_bag','data')
 remove_field('record')
 remove_field('merge')
 remove_field('version')
-</code></pre>
+```

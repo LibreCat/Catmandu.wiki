@@ -231,7 +231,7 @@ With this skeleton Store you have enough code to run basic tests. Save these pac
    lib/Catmandu/Store/Foo.pm
    lib/Catmandu/Store/Foo/Bag.pm
 
-and a <tt>catmandu</tt> command to test your implementation:
+and a `catmandu` command to test your implementation:
 
    $ catmandu -I lib export Foo --foo bar
 

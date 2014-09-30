@@ -6,9 +6,9 @@ First, make sure that you have Catmandu::MARC installed on your system.
 
      $ cpanm Catmandu::MARC
 
-We will use the Catmandu [[command line client]] to extract data from an example USMARC file you can download via this: [[link | files/camel.usmarc]] - <tt>camel.usmarc</tt>.
+We will use the Catmandu [[command line client]] to extract data from an example USMARC file you can download via this: [[link | files/camel.usmarc]] - `camel.usmarc`.
 
-With the <tt>convert</tt> command you can read data from a MARC [[Importer | Importers]] and convert it into a new format. By default, convert will output JSON:
+With the `convert` command you can read data from a MARC [[Importer | Importers]] and convert it into a new format. By default, convert will output JSON:
 
     $ catmandu convert MARC < camel.usmarc
     {"record":[["LDR",null,null,"_","00755cam  22002414a 4500"],["001",null,null...

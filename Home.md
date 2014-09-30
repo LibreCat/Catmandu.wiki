@@ -6,7 +6,7 @@ Catmandu provides a command line client and a suite of Perl modules to ease the 
 echo '{"hello":"world"}' | catmandu convert to YAML
 ```
 
-A full HTML version of this documentation is also available at <https://librecat.org/Catmandu/>.
+A full HTML version of this documentation is also available at <http://librecat.org/Catmandu/>.
 
 ## Table of contents
 
@@ -27,20 +27,20 @@ A full HTML version of this documentation is also available at <https://librecat
     * [[Fixes Cheat Sheet]]
     * [[Fix script example|Example Fix Script]]
 * Extended features
-  * [[Validators]]
-  * [[Binds]]
-  * [[Plugins]]
+    * [[Validators]]
+    * [[Binds]]
+    * [[Plugins]]
 * Beyond Catmandu
-  * [[Dancer & Catmandu]]
-  * [[Missing modules]]
+    * [[Dancer & Catmandu]]
+    * [[Missing modules]]
 * [[Contribution]]
-  * [[Development Setup]]
-  * [[Coding guidelines]]
-  * [[Patch Submission]]
+    * [[Development Setup]]
+    * [[Coding guidelines]]
+    * [[Patch Submission]]
 * [[Cheat sheets]]
-  * [[Command line client Cheat Sheet]]
-  * [[Fixes Cheat Sheet]]
-  * [[Cookbook]]
+    * [[Command line client Cheat Sheet]]
+    * [[Fixes Cheat Sheet]]
+    * [[Cookbook]]
 * [[Related Projects]]
 
 ----
