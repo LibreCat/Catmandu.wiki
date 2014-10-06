@@ -115,7 +115,7 @@ at [[patch submission]].
 * **LibreCat/Catmandu-ORCID** - @pietsch	
 * **LibreCat/Catmandu-BibTeX** - @pietsch, @vpeil	
 * **LibreCat/Catmandu-Atom** - @phochste	
-* **LibreCat/Catmandu-XLS** - @nics	
+* **LibreCat/Catmandu-XLS** - @jorol, @nics	
 * **LibreCat/Catmandu-Store-DBI** - @nicolasfranck  	
 * **LibreCat/MODS-Record** - @phochste
 * **LibreCat/Catmandu-EuropePMC** - @vpeil	
