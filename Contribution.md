@@ -124,6 +124,7 @@ at [[patch submission]].
 * **LibreCat/Catmandu-Serializer-messagepack** - @nicolasfranck  	
 * **LibreCat/Catmandu-Exporter-Template** - @vpeil	
 * **LibreCat/Catmandu-Fix-XML** - @nichtich	
+* **LibreCat/Catmandu-Importer-Parltrack** - @jonas
 
 ## Acknowledgement
 
