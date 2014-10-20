@@ -42,6 +42,10 @@ A full HTML version of this documentation is also available at <http://librecat.
     * [[Fixes Cheat Sheet]]
     * [[Cookbook]]
 * [[Related Projects]]
+* [[Examples]]
+    * [[MARC to RDF]]
+    * [[CSV to MARC]]
+    * ...
 
 ----
 
