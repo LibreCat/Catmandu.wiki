@@ -125,6 +125,7 @@ at [[patch submission]].
 * **LibreCat/Catmandu-Exporter-Template** - @vpeil	
 * **LibreCat/Catmandu-Fix-XML** - @nichtich	
 * **LibreCat/Catmandu-Importer-Parltrack** - @jonas
+* **LibreCat/Catmandu-Importer-CPAN** - @nichtich @phochste
 
 ## Acknowledgement
 
