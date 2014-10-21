@@ -85,6 +85,7 @@ at [[patch submission]].
 * **LibreCat/Catmandu-Cmd-fuse** - @nics
 * **LibreCat/Catmandu-Cmd-repl** - @pietsch
 * **LibreCat/Catmandu-CrossRef** -@pietsch, @vpeil
+* **LibreCat/Catmandu-DBI** - @nicolasfranck
 * **LibreCat/Catmandu-DSpace** - @nicolasfranck
 * **LibreCat/Catmandu-EuropePMC** - @vpeil
 * **LibreCat/Catmandu-Exporter-ODS** - @snorri
@@ -94,7 +95,6 @@ at [[patch submission]].
 * **LibreCat/Catmandu-Fix-XML** - @nichtich
 * **LibreCat/Catmandu-Fix-cmd** - @nichtich
 * **LibreCat/Catmandu-Importer-CPAN** - @nichtich @phochste
-* **LibreCat/Catmandu-Importer-DBI** - @phochste
 * **LibreCat/Catmandu-Importer-Parltrack** - @jonas
 * **LibreCat/Catmandu-Inspire** - @vpeil
 * **LibreCat/Catmandu-LDAP** - @nics
