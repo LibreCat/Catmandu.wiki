@@ -81,7 +81,7 @@ marc_map('245','my.title')
 # Copy the 245-$a$b$c subfields into the my.title hash in the order of the record
 marc_map('245abc','my.title') 
 # Copy the 245-$c$b$a subfields into the my.title hash in the order of the mapping
-marc_map('245cba','my.title') 
+marc_map('245cba','my.title' , -pluck => 1) 
 # Copy the 100 subfields into the my.authors array
 marc_map('100','my.authors.$append') 
 # Add the 710 subfields into the my.authors array
