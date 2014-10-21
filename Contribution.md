@@ -110,7 +110,6 @@ at [[patch submission]].
 * **LibreCat/Catmandu-Serializer-messagepack** - @nicolasfranck
 * **LibreCat/Catmandu-Serializer-storable** - @nics
 * **LibreCat/Catmandu-Store-CouchDB** - @nics
-* **LibreCat/Catmandu-Store-DBI** - @nicolasfranck
 * **LibreCat/Catmandu-Store-Elasticsearch** - @nics
 * **LibreCat/Catmandu-Store-Lucy** - @nics
 * **LibreCat/Catmandu-Store-MongoDB** - @nics
