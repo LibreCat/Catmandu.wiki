@@ -76,56 +76,57 @@ at [[patch submission]].
 
 ### Core Maintainers ###
 
-* **LibreCat/Catmandu** - @nics	
-* **LibreCat/Catmandu-Cmd-repl** - @pietsch	
-* **LibreCat/Catmandu-Cmd-fuse** - @nics	
-* **LibreCat/Catmandu-Store-MongoDB** - @nics	
-* **LibreCat/Catmandu-MARC** - @phochste	
-* **LibreCat/Catmandu-OAI** - @pietsch, @phochste
-* **LibreCat/Catmandu-Store-Lucy** - @nics	
-* **LibreCat/Catmandu-LDAP** - @nics		
-* **LibreCat/Catmandu-Z3950** - @pietsch	
-* **LibreCat/Catmandu-SRU** - @pietsch	
-* **LibreCat/Catmandu-PubMed** - @pietsch, @vpeil
-* **LibreCat/Catmandu-PLoS** - @pietsch, @vpeil
-* **LibreCat/Catmandu-CrossRef** -@pietsch, @vpeil
+* **LibreCat/Catmandu** - @nics
+* **LibreCat/Catmandu-AWS** - @phochste
+* **LibreCat/Catmandu-AlephX** - @nicolasfranck
 * **LibreCat/Catmandu-ArXiv** - @pietsch, @vpeil
-* **LibreCat/Catmandu-Inspire** - @vpeil	
-* **LibreCat/Catmandu-Store-Solr** - @nicolasfranck , @nics
-* **LibreCat/Catmandu-Store-Elasticsearch** - @nics	
-* **LibreCat/Plack-Session-Store-Catmandu** - @nics	
-* **LibreCat/Dancer-Session-Catmandu** - @nics	
-* **LibreCat/Dancer-Plugin-Catmandu-OAI** - @nicolasfranck  
-* **LibreCat/Dancer-Plugin-Catmandu-SRU** - @nics, phochste
-* **LibreCat/Catmandu-Exporter-ODS** - @snorri	
-* **LibreCat/Catmandu-Exporter-RTF** - @petrakohorst	
-* **LibreCat/Catmandu-Plack-REST**  - @phochste	
-* **LibreCat/Catmandu-AWS** - @phochste	
-* **LibreCat/Task-Catmandu** - @nics	
-* **LibreCat/Catmandu-FedoraCommons** - @phochste	
-* **LibreCat/Catmandu-AlephX** - @nicolasfranck  	
-* **LibreCat/Catmandu-DSpace** - @nicolasfranck  	
-* **LibreCat/LibreCat-Sitemap** - @phochste
-* **LibreCat/Catmandu-Twitter** - @pietsch	
-* **LibreCat/Catmandu-MediaMosa** - @nicolasfranck  	
-* **LibreCat/Dancer-Plugin-Auth-RBAC-Credentials-Catmandu** - @nicolasfranck  
-* **LibreCat/Catmandu-Fix-cmd** - @nichtich	
-* **LibreCat/WWW-ORCID** - @nics	
-* **LibreCat/Catmandu-Store-CouchDB** - @nics	
-* **LibreCat/Catmandu-ORCID** - @pietsch	
-* **LibreCat/Catmandu-BibTeX** - @pietsch, @vpeil	
-* **LibreCat/Catmandu-Atom** - @phochste	
-* **LibreCat/Catmandu-XLS** - @jorol, @nics	
-* **LibreCat/Catmandu-Store-DBI** - @nicolasfranck  	
-* **LibreCat/MODS-Record** - @phochste
-* **LibreCat/Catmandu-EuropePMC** - @vpeil	
-* **LibreCat/Catmandu-Importer-DBI** - @phochste	
-* **LibreCat/Catmandu-Serializer-storable** - @nics	
-* **LibreCat/Catmandu-Serializer-messagepack** - @nicolasfranck  	
-* **LibreCat/Catmandu-Exporter-Template** - @vpeil	
-* **LibreCat/Catmandu-Fix-XML** - @nichtich	
-* **LibreCat/Catmandu-Importer-Parltrack** - @jonas
+* **LibreCat/Catmandu-Atom** - @phochste
+* **LibreCat/Catmandu-BibTeX** - @pietsch, @vpeil
+* **LibreCat/Catmandu-Cmd-fuse** - @nics
+* **LibreCat/Catmandu-Cmd-repl** - @pietsch
+* **LibreCat/Catmandu-CrossRef** -@pietsch, @vpeil
+* **LibreCat/Catmandu-DSpace** - @nicolasfranck
+* **LibreCat/Catmandu-EuropePMC** - @vpeil
+* **LibreCat/Catmandu-Exporter-ODS** - @snorri
+* **LibreCat/Catmandu-Exporter-RTF** - @petrakohorst
+* **LibreCat/Catmandu-Exporter-Template** - @vpeil
+* **LibreCat/Catmandu-FedoraCommons** - @phochste
+* **LibreCat/Catmandu-Fix-XML** - @nichtich
+* **LibreCat/Catmandu-Fix-cmd** - @nichtich
 * **LibreCat/Catmandu-Importer-CPAN** - @nichtich @phochste
+* **LibreCat/Catmandu-Importer-DBI** - @phochste
+* **LibreCat/Catmandu-Importer-Parltrack** - @jonas
+* **LibreCat/Catmandu-Inspire** - @vpeil
+* **LibreCat/Catmandu-LDAP** - @nics
+* **LibreCat/Catmandu-MARC** - @phochste
+* **LibreCat/Catmandu-MediaMosa** - @nicolasfranck
+* **LibreCat/Catmandu-OAI** - @pietsch, @phochste
+* **LibreCat/Catmandu-ORCID** - @pietsch
+* **LibreCat/Catmandu-PLoS** - @pietsch, @vpeil
+* **LibreCat/Catmandu-Plack-REST**  - @phochste
+* **LibreCat/Catmandu-PubMed** - @pietsch, @vpeil
+* **LibreCat/Catmandu-RDF** - @nichtich
+* **LibreCat/Catmandu-SRU** - @pietsch
+* **LibreCat/Catmandu-Serializer-messagepack** - @nicolasfranck
+* **LibreCat/Catmandu-Serializer-storable** - @nics
+* **LibreCat/Catmandu-Store-CouchDB** - @nics
+* **LibreCat/Catmandu-Store-DBI** - @nicolasfranck
+* **LibreCat/Catmandu-Store-Elasticsearch** - @nics
+* **LibreCat/Catmandu-Store-Lucy** - @nics
+* **LibreCat/Catmandu-Store-MongoDB** - @nics
+* **LibreCat/Catmandu-Store-Solr** - @nicolasfranck , @nics
+* **LibreCat/Catmandu-Twitter** - @pietsch
+* **LibreCat/Catmandu-XLS** - @jorol, @nics
+* **LibreCat/Catmandu-Z3950** - @pietsch
+* **LibreCat/Dancer-Plugin-Auth-RBAC-Credentials-Catmandu** - @nicolasfranck
+* **LibreCat/Dancer-Plugin-Catmandu-OAI** - @nicolasfranck
+* **LibreCat/Dancer-Plugin-Catmandu-SRU** - @nics, phochste
+* **LibreCat/Dancer-Session-Catmandu** - @nics
+* **LibreCat/LibreCat-Sitemap** - @phochste
+* **LibreCat/MODS-Record** - @phochste
+* **LibreCat/Plack-Session-Store-Catmandu** - @nics
+* **LibreCat/Task-Catmandu** - @nics
+* **LibreCat/WWW-ORCID** - @nics
 
 ## Acknowledgement
 
