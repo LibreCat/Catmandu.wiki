@@ -97,7 +97,7 @@ In your main program do:
 
     # The lines above should be enough to activate logging for Catmandu.
     # Include the lines below to activate logging for your main program.
-    my $logger = Log::Log4perl->get_logger('myprog');
+    my $logger = Catmandu->log;
 
     $logger->info("Starting main program");
 
