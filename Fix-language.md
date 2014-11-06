@@ -1,7 +1,7 @@
 Catmandu comes with a small domain specific language for manipulation of data
 [[items]]. The fix language consists of
 
-* *pathes* to refer to particular parts of an item
+* *paths* to refer to particular parts of an item
 * *functions* to manipulate (parts of) an item
 * *conditionals* to control when to apply which fix functions
 * *[[binds]]* to manipulate the execution of fix functions
