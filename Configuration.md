@@ -11,7 +11,7 @@ Catmandu **configuration options** can be stored in a file in the local director
        package: MongoDB
        options:
         database_name: bibliographic
-        bag: marc
+        default_bag: marc
 
 For large configs it's more convenient to **split the config** into several files. You can do so by including the config hash key in the file name.
 
