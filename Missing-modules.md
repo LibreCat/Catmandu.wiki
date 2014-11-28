@@ -16,8 +16,6 @@ This page summarizes ideas and plans for additional Catmandu modules with [[Impo
 
 And all the [rest](http://en.wikipedia.org/wiki/Metadata_standards)
 
-**Catmandu::Importer::RDF**
-
 **Catmandu::Importer::SPARQL**
 
 **Catmandu::Importer::MQ** (import from a message queue..e.g using Net::Stomp)
