@@ -29,6 +29,7 @@ git-clean:
 gh-pages: git-clean $(NAME).html
 	cp layout.css files
 	git checkout gh-pages
+	git pull homepage gh-pages
 	rsync -r files/ ../files/
 	cp $(NAME).html ../index.html
 	mv files/layout.css ..
