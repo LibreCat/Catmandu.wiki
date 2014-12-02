@@ -24,7 +24,7 @@ PANDOC_OPTIONS+=--css layout.css
 	pandoc $(PANDOC_OPTIONS) -o $@ $<
 
 git-clean:
-	@if git status --porcelain 2>/dev/null | grep -q .; then echo "Nothing changed"; exit 0; fi 
+	@if git status --porcelain 2>/dev/null | grep -q .; then echo "Nothing changed"; exit 1; fi 
 
 gh-pages: git-clean $(NAME).html
 	cp layout.css files
@@ -34,7 +34,7 @@ gh-pages: git-clean $(NAME).html
 	cp $(NAME).html ../index.html
 	mv files/layout.css ..
 	git add --all :/
-	git commit -m "update via Makefile" 
+	git commit -m "update via Makefile"  || true
 	git checkout master
 
 push:
