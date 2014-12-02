@@ -183,3 +183,4 @@ Notice how we made use of the 'Demo' shortcut as explained above.
 * If you like to learn more about these commands, then proceed to the chapter about the [[command line client]].
 * If you need to cleanup your data, then proceed to the chapter about the [[Fixes]].
 * If you are interested in writing web applications, then please proceed to the chapter about [[Dancer & Catmandu]].
+* Or, follow our [advent calendar](http://librecatproject.wordpress.com)
