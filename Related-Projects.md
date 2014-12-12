@@ -6,6 +6,7 @@ Here we provide a list of related projects that also provide library data proces
 * solrmarc - https://code.google.com/p/solrmarc/
 * marc2rdf - https://github.com/digibib/marc2rdf (uses JSON mappings [such as this](https://github.com/digibib/marc2rdf/blob/master/config/templates/mappings.json))
 * marctools - https://github.com/ubleipzig/marctools (various MARC command line utilities)
+* [App::YAML::Filter](https://metacpan.org/release/App-YAML-Filter)
 
 ## general frameworks
 * [DNet](http://www.d-net.research-infrastructures.eu/node/43)
