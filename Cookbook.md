@@ -84,7 +84,7 @@ Here we send the output to the /dev/null to show the verbose messages.
 
 #### See some debug messages
 
-Make sure you have `Log::Log4perl` installed (hint: `$ cpan Log::Log4perl`).
+Make sure you have `Log::Log4perl` installed (hint: `$ cpan Log::Any::Adapter::Log4perl`).
 
 In your main program do:
 
