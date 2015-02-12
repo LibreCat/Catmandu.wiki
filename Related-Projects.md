@@ -19,3 +19,4 @@ Here we provide a list of related projects that also provide library data proces
 * [Metadata Services Toolkit](https://code.google.com/p/xcmetadataservicestoolkit/) - part of the eXtensible Catalog (XC)
 * [REPOX](http://repox.ist.utl.pt/) - Data Aggregation and Interoperability Manager
 * [OpenRefine](http://openrefine.org/) - (formerly Google Refine) a toolkit to work with tabular data.
+* [Krikri](https://github.com/dpla/KriKri) - DPLA Ruby on Rails engine for metadata aggregation, enhancement and quality control.
