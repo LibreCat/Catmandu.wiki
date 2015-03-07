@@ -20,3 +20,4 @@ Here we provide a list of related projects that also provide library data proces
 * [REPOX](http://repox.ist.utl.pt/) - Data Aggregation and Interoperability Manager
 * [OpenRefine](http://openrefine.org/) - (formerly Google Refine) a toolkit to work with tabular data.
 * [Krikri](https://github.com/dpla/KriKri) - DPLA Ruby on Rails engine for metadata aggregation, enhancement and quality control.
+* [Pig](http://pig.apache.org/) - Apache Pig is a platform for analyzing large data sets that consists of a high-level language for expressing data analysis programs, coupled with infrastructure for evaluating these programs.
