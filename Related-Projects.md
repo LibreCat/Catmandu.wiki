@@ -9,6 +9,7 @@ Here we provide a list of related projects that also provide library data proces
 * [App::YAML::Filter](https://metacpan.org/release/App-YAML-Filter)
 * MARCEdit - http://marcedit.reeset.net/
 * [jq](http://stedolan.github.io/jq/)
+* [Cocoon](http://cocoon.apache.org/2.2/1290_1_1.html) - Apache Cocoon XML pipeline
 
 ## general frameworks
 * [DNet](http://www.d-net.research-infrastructures.eu/node/43)
