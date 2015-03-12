@@ -112,6 +112,8 @@ split_field('subject','###')
 # uppercase the value of field 'foo' if all members of 'oogly' have the value 'doogly'
 if all_match('oogly.*', 'doogly')
   upcase('foo') # foo => 'BAR'
+else
+  downcase('foo') # foo => 'bar'
 end
 
 # inverted
