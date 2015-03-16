@@ -56,11 +56,11 @@ yes | cpan App::cpanminus
 /usr/local/bin/cpanm Task::Catmandu
 ```
 
-### openSUSE 12.3
+### openSUSE
 
 ```bash
 sudo zypper install --type pattern devel_basis
-sudo zypper install libxml2-devel xsltproc
+sudo zypper install libxml2-devel libxslt-devel
 curl -L http://cpanmin.us | perl - App::cpanminus  ## unless you already have cpanm
 cpanm Task::Catmandu
 ```
