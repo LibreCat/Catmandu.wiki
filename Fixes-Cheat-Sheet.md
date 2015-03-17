@@ -186,4 +186,19 @@ end
 do benchmark(output => /dev/stderr)
     foo()
 end
+
+# Filter out an array (needs Catmandu 0.9302 or better)
+#    data:
+#       - name: patrick
+#       - name: nicolas
+# to:
+#    data:
+#       - name: patrick
+do with(path => data)
+    reject all_match(name,nicolas)
+    # Or:
+    # if all_match(name,nicolas)
+    #  reject()
+    # end
+end
 ```
