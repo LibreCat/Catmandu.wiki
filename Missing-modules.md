@@ -16,8 +16,6 @@ This page summarizes ideas and plans for additional Catmandu modules with [[Impo
 
 And all the [rest](http://en.wikipedia.org/wiki/Metadata_standards)
 
-**Catmandu::Importer::SPARQL**
-
 **Catmandu::Importer::MQ** (import from a message queue..e.g using Net::Stomp)
 
 ...
@@ -26,9 +24,9 @@ And all the [rest](http://en.wikipedia.org/wiki/Metadata_standards)
 
 **[Catmandu::Exporter::Table](https://github.com/nichtich/Catmandu-Exporter-Table)** (draft): export ASCII table such as implemented by [csvlook](http://csvkit.readthedocs.org/en/0.7.3/scripts/csvlook.html) (see [this example](http://csvkit.readthedocs.org/en/latest/tutorial/examining_the_data.html#reading-through-data-with-csvlook-and-less). The exporter may be configured for more table formats, such as [described here](http://johnmacfarlane.net/pandoc/demo/example9/pandocs-markdown.html#tables).
 
-**Catmandu::Exporter::SPARUL or Catmandu::Exporter::SPARQL**
+**Catmandu::Exporter::SPARUL (see https://github.com/LibreCat/Catmandu-RDF/issues/16)
 
-**Catmandu::Exporter::RDFPatch**
+**Catmandu::Exporter::LDPatch** (see https://github.com/LibreCat/Catmandu-RDF/issues/17)
 
 ### Stores
 
@@ -55,13 +53,11 @@ And all the [rest](http://en.wikipedia.org/wiki/Metadata_standards)
 
 ### Validators
 
-**Catmandu::Validator::JSONSchema**: validate based on a [JSON Schema](http://json-schema.org/). See <https://github.com/LibreCat/Catmandu-Validator-JSONSchema> for a draft.
-
 **Catmandu::Validator::Entails**: validate by entailed record, as implemented by [Test::JSON::Entails](https://metacpan.org/pod/Test::JSON::Entails)
 
 **Catmandu::Validator::Moose**: validate with a given Moose class [as described here](http://blogs.perl.org/users/samuel_kaufman/2014/05/validating-nested-json-hashes-with-moose.html)
 
-**Catmandu::Validator::cmd**: validate with an external command. See https://github.com/LibreCat/Catmandu-Fix-cmd/issues/2
+**Catmandu::Validator::cmd**: validate with an external command (see https://github.com/LibreCat/Catmandu-Fix-cmd/issues/2)
 
 ### Combined modules
 
