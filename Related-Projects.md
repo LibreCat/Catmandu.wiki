@@ -22,3 +22,4 @@ Here we provide a list of related projects that also provide library data proces
 * [OpenRefine](http://openrefine.org/) - (formerly Google Refine) a toolkit to work with tabular data.
 * [Krikri](https://github.com/dpla/KriKri) - DPLA Ruby on Rails engine for metadata aggregation, enhancement and quality control.
 * [Pig](http://pig.apache.org/) - Apache Pig is a platform for analyzing large data sets that consists of a high-level language for expressing data analysis programs, coupled with infrastructure for evaluating these programs.
+* [App::RecordStream](https://github.com/benbernard/RecordStream) - App::RecordStream - recs - A system for command-line analysis of data
