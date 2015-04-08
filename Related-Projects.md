@@ -26,3 +26,4 @@ Here we provide a list of related projects that also provide library data proces
 * [OpenRefine](http://openrefine.org/) - (formerly Google Refine) a toolkit to work with tabular data.
 * [Pig](http://pig.apache.org/) - Apache Pig is a platform for analyzing large data sets that consists of a high-level language for expressing data analysis programs, coupled with infrastructure for evaluating these programs.
 * [REPOX](http://repox.ist.utl.pt/) - Data Aggregation and Interoperability Manager
+* [Supplejack](http://digitalnz.github.io/supplejack/about.html) - Supplejack was designed to provide assurance to the quality of data management activities when working at scale.
