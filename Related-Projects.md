@@ -12,15 +12,16 @@ Here we provide a list of related projects that also provide library data proces
 * [Cocoon](http://cocoon.apache.org/2.2/1290_1_1.html) - Apache Cocoon XML pipeline
 
 ## general frameworks
+* [Akara](http://akara.info/)
+* [App::RecordStream](https://github.com/benbernard/RecordStream) - App::RecordStream - recs - A system for command-line analysis of data
 * [DNet](http://www.d-net.research-infrastructures.eu/node/43)
 * [d:swarm](http://dmp.slub-dresden.de/en/datenmanagement/)
+* [Heiðrún](https://github.com/dpla/heidrun) - Heiðrún is the DPLA metadata ingestion and QA system, and is an implementation of the Kri-kri Rails engine.
+* [Krikri](https://github.com/dpla/KriKri) - DPLA Ruby on Rails engine for metadata aggregation, enhancement and quality control.
 * Metadata Interoperability Framework (MIF) - http://elag2014.org/programme/elag-workshops-list-page/11-5/ [PPT](https://elag2014.files.wordpress.com/2014/06/11-5-alloing-s-mif.pptx)
 * [MINT](http://mint.image.ece.ntua.gr/redmine/projects/mint/wiki) - Metadata Interoperability Services
 * [metafacture](https://github.com/culturegraph/metafacture-core/wiki) - used in [culturegraph](http://culturegraph.github.io)
 * [Metadata Services Toolkit](https://code.google.com/p/xcmetadataservicestoolkit/) - part of the eXtensible Catalog (XC)
-* [REPOX](http://repox.ist.utl.pt/) - Data Aggregation and Interoperability Manager
 * [OpenRefine](http://openrefine.org/) - (formerly Google Refine) a toolkit to work with tabular data.
-* [Krikri](https://github.com/dpla/KriKri) - DPLA Ruby on Rails engine for metadata aggregation, enhancement and quality control.
-* [Heiðrún](https://github.com/dpla/heidrun) - Heiðrún is the DPLA metadata ingestion and QA system, and is an implementation of the Kri-kri Rails engine.
 * [Pig](http://pig.apache.org/) - Apache Pig is a platform for analyzing large data sets that consists of a high-level language for expressing data analysis programs, coupled with infrastructure for evaluating these programs.
-* [App::RecordStream](https://github.com/benbernard/RecordStream) - App::RecordStream - recs - A system for command-line analysis of data
+* [REPOX](http://repox.ist.utl.pt/) - Data Aggregation and Interoperability Manager
