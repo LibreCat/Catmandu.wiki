@@ -20,6 +20,7 @@ Here we provide a list of related projects that also provide library data proces
 * [Krikri](https://github.com/dpla/KriKri) - DPLA Ruby on Rails engine for metadata aggregation, enhancement and quality control.
 * Metadata Interoperability Framework (MIF) - http://elag2014.org/programme/elag-workshops-list-page/11-5/ [PPT](https://elag2014.files.wordpress.com/2014/06/11-5-alloing-s-mif.pptx)
 * [MINT](http://mint.image.ece.ntua.gr/redmine/projects/mint/wiki) - Metadata Interoperability Services
+* [Meresco](https://github.com/seecr?query=meresco) - Under the Meresco name Dutch public institutions share quality software components related to metadata management and search.
 * [metafacture](https://github.com/culturegraph/metafacture-core/wiki) - used in [culturegraph](http://culturegraph.github.io)
 * [Metadata Services Toolkit](https://code.google.com/p/xcmetadataservicestoolkit/) - part of the eXtensible Catalog (XC)
 * [OpenRefine](http://openrefine.org/) - (formerly Google Refine) a toolkit to work with tabular data.
