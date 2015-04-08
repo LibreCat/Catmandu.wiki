@@ -12,7 +12,7 @@ Here we provide a list of related projects that also provide library data proces
 * [Cocoon](http://cocoon.apache.org/2.2/1290_1_1.html) - Apache Cocoon XML pipeline
 
 ## general frameworks
-* [Akara](http://akara.info/)
+* [Akara](http://akara.info/) - Akara is a platform for developing data services available on the Web, using REST architecture. Akara is open source software written in Python and C
 * [App::RecordStream](https://github.com/benbernard/RecordStream) - App::RecordStream - recs - A system for command-line analysis of data
 * [DNet](http://www.d-net.research-infrastructures.eu/node/43)
 * [d:swarm](http://dmp.slub-dresden.de/en/datenmanagement/)
