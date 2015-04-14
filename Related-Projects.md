@@ -18,7 +18,7 @@ Here we provide a list of related projects that also provide library data proces
 * [d:swarm](http://dmp.slub-dresden.de/en/datenmanagement/)
 * [Heiðrún](https://github.com/dpla/heidrun) - Heiðrún is the DPLA metadata ingestion and QA system, and is an implementation of the Kri-kri Rails engine.
 * [Krikri](https://github.com/dpla/KriKri) - DPLA Ruby on Rails engine for metadata aggregation, enhancement and quality control.
-* [Luwak](https://github.com/flaxsearch/luwak) - A Lucene extention to search data stream. See also [this](http://blog.confluent.io/2015/04/13/real-time-full-text-search-with-luwak-and-samza/) blog entry.
+* [Luwak](https://github.com/flaxsearch/luwak) - A Lucene extention to search data streams. See also [this](http://blog.confluent.io/2015/04/13/real-time-full-text-search-with-luwak-and-samza/) blog entry.
 * Metadata Interoperability Framework (MIF) - http://elag2014.org/programme/elag-workshops-list-page/11-5/ [PPT](https://elag2014.files.wordpress.com/2014/06/11-5-alloing-s-mif.pptx)
 * [MINT](http://mint.image.ece.ntua.gr/redmine/projects/mint/wiki) - Metadata Interoperability Services
 * [Meresco](https://github.com/seecr?query=meresco) - Under the Meresco name Dutch public institutions share quality software components related to metadata management and search.
