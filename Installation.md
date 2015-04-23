@@ -60,6 +60,7 @@ yes | cpan App::cpanminus
 ### CentOS 7
 
 ```bash
+yum group install "Development Tools"
 yum install perl-devel perl-YAML perl-CPAN perl-App-cpanminus -y
 yum install openssl-devel tcp_wrappers-devel expat expat-devel libxml2 libxml2-devel libxslt-devel -y
 cpanm Test::More Task::Catmandu
