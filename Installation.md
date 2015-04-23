@@ -62,8 +62,7 @@ yes | cpan App::cpanminus
 ```bash
 yum install perl-devel perl-YAML perl-CPAN perl-App-cpanminus -y
 yum install openssl-devel tcp_wrappers-devel expat expat-devel libxml2 libxml2-devel libxslt-devel -y
-cpanm Test::More
-cpanm Task::Catmandu
+cpanm Test::More Task::Catmandu
 ```
 ### openSUSE
 
