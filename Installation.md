@@ -35,6 +35,7 @@ apt-get install libexpat1-dev
 apt-get install libxslt1-dev
 apt-get install libssl-dev
 apt-get install perl-doc
+yes | cpan Test::More
 yes | cpan YAML
 yes | cpan App::cpanminus
 /usr/local/bin/cpanm Task::Catmandu
