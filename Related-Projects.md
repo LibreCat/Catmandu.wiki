@@ -11,6 +11,7 @@ Here we provide a list of related projects that also provide library data proces
 * [jq](http://stedolan.github.io/jq/)
 * [Cocoon](http://cocoon.apache.org/2.2/1290_1_1.html) - Apache Cocoon XML pipeline
 * [Librisxl](https://github.com/libris/librisxl/) - Tools for conversion of libris.kb.se data
+* [csvkit](https://csvkit.readthedocs.org/en/0.9.1/) - Csvkit is a suite of utilities for converting to and working with CSV, the king of tabular file formats.
 
 ## general frameworks
 * [Akara](http://akara.info/) - Akara is a platform for developing data services available on the Web, using REST architecture. Akara is open source software written in Python and C
