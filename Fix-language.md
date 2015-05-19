@@ -42,12 +42,6 @@ add_field('name','Smith')  # {name => 'Smith'}
 # Change a value
 set_field('name','Doe')  # {name => 'Doe'}
 
-# Append to a value
-append('name', ', John')  # {name => 'Doe, John'}
-
-# Prepend to a value
-prepend('name', ', Mr. ')  # {name => 'Mr. Doe, John'}
-
 # Extract a substring from the value
 substring('name',0,3)  # {name => 'Mr.'}   
 
@@ -80,6 +74,12 @@ count('ddc')  # 3
 ## Strings
 
 ```bash
+# Append to a value
+append('name', ', John')  # {name => 'Doe, John'}
+
+# Prepend to a value
+prepend('name', ', Mr. ')  # {name => 'Mr. Doe, John'}
+
 # {format => 'marc'}
 # Capitalize a value
 capitalize('format')  # {format => 'Marc'}
