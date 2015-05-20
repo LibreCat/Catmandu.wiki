@@ -192,6 +192,20 @@ do benchmark(output => /dev/stderr)
     foo()
 end
 
+# Find all ISBN in a stream
+do hashmap(exporter => JSON, join => ',')
+  # Need an identity binder to group all operations that calculate key_value pairs
+  do identity()
+   copy_field(isbn,key)
+   copy_field(_id,value)
+  end
+end
+
+# Count the number of ISBN occurrences in a stream
+do hashmap(count: 1)
+   copy_field(isbn,key)
+end
+
 # Filter out an array (needs Catmandu 0.9302 or better)
 #    data:
 #       - name: patrick
