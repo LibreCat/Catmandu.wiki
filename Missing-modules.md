@@ -2,9 +2,9 @@ This page summarizes ideas and plans for additional Catmandu modules with [[Impo
 
 ### Importers
 
-**Catmandu::Importer::Europeana**: See also http://www.theeuropeanlibrary.org/tel4/access
+**Catmandu::Importer::Europeana** (see <http://www.theeuropeanlibrary.org/tel4/access>)
 
-**Catmandu::Importer::Sleep**: See also http://dataprotocols.org/sleep/
+**Catmandu::Importer::Sleep**  (see also http://dataprotocols.org/sleep/>)
 
 **Catmandu::Importer::ONIX**
 
@@ -12,9 +12,9 @@ This page summarizes ideas and plans for additional Catmandu modules with [[Impo
 
 **Catmandu::Importer::METS**
 
-**Catmandu::Importer::ResourceSync**: See also http://www.niso.org/workrooms/resourcesync/
+**Catmandu::Importer::ResourceSync** (see <http://www.niso.org/workrooms/resourcesync/>)
 
-And all the [rest](http://en.wikipedia.org/wiki/Metadata_standards)
+...and many more [metadata standards](http://en.wikipedia.org/wiki/Metadata_standards).
 
 **Catmandu::Importer::MQ** (import from a message queue..e.g using Net::Stomp)
 
@@ -22,11 +22,11 @@ And all the [rest](http://en.wikipedia.org/wiki/Metadata_standards)
 
 ### Exporters
 
-**[Catmandu::Exporter::Table](https://github.com/nichtich/Catmandu-Exporter-Table)** (draft): export ASCII table such as implemented by [csvlook](http://csvkit.readthedocs.org/en/0.7.3/scripts/csvlook.html) (see [this example](http://csvkit.readthedocs.org/en/latest/tutorial/examining_the_data.html#reading-through-data-with-csvlook-and-less). The exporter may be configured for more table formats, such as [described here](http://johnmacfarlane.net/pandoc/demo/example9/pandocs-markdown.html#tables).
+**Catmandu::Exporter::SPARUL** (see <https://github.com/LibreCat/Catmandu-RDF/issues/16>)
 
-**Catmandu::Exporter::SPARUL (see https://github.com/LibreCat/Catmandu-RDF/issues/16)
+**Catmandu::Exporter::LDPatch** (see <https://github.com/LibreCat/Catmandu-RDF/issues/17>)
 
-**Catmandu::Exporter::LDPatch** (see https://github.com/LibreCat/Catmandu-RDF/issues/17)
+...
 
 ### Stores
 
@@ -35,6 +35,8 @@ And all the [rest](http://en.wikipedia.org/wiki/Metadata_standards)
 **Catmandu::Store::GoogleSpreadsheet**: use A Google Drive/Docs Spreadsheet as store for reading and writing tabular data. See [API documentation](https://developers.google.com/google-apps/spreadsheets/) and [Net::GoogleDrive](https://metacpan.org/pod/Net::GoogleDrive) for a very basic interface.
 
 **Catmandu::Store::S3**: use Amazon S3 as a backend store
+
+...
 
 ### Fixes and binds
 
@@ -51,6 +53,8 @@ And all the [rest](http://en.wikipedia.org/wiki/Metadata_standards)
 
 **Catmandu::Fix::Lua**: use Lua as efficient and safe (sandboxed) fix language.
 
+...
+
 ### Validators
 
 **Catmandu::Validator::Entails**: validate by entailed record, as implemented by [Test::JSON::Entails](https://metacpan.org/pod/Test::JSON::Entails)
@@ -58,6 +62,8 @@ And all the [rest](http://en.wikipedia.org/wiki/Metadata_standards)
 **Catmandu::Validator::Moose**: validate with a given Moose class [as described here](http://blogs.perl.org/users/samuel_kaufman/2014/05/validating-nested-json-hashes-with-moose.html)
 
 **Catmandu::Validator::cmd**: validate with an external command (see https://github.com/LibreCat/Catmandu-Fix-cmd/issues/2)
+
+...
 
 ### Combined modules
 
