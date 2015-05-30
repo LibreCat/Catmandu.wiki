@@ -4,7 +4,7 @@ This page summarizes ideas and plans for additional Catmandu modules with [[Impo
 
 **Catmandu::Importer::Europeana** (see <http://www.theeuropeanlibrary.org/tel4/access>)
 
-**Catmandu::Importer::Sleep**  (see also http://dataprotocols.org/sleep/>)
+**Catmandu::Importer::Sleep**  (see also http://dataprotocols.org/sleep/)
 
 **Catmandu::Importer::ONIX**
 
