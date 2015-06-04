@@ -92,5 +92,5 @@ cpanm Catmandu
 ### Windows, Mac OSX, Linux 
 via [ActivePerl](http://www.activestate.com/activeperl/downloads)
 ```bash
-ppm Catmandu
+ppm install Catmandu
 ```
