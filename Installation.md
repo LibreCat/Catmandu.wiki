@@ -10,7 +10,6 @@ Here are some Catmandu installation hints for various platforms.
 
 ### Debian
 
-
 Several Catmandu packages are being packages as Debian packages but not in the stable branch yet (see [[Voting Catmandu packages to be included in Debian]]).
 
 Try [this search](https://packages.debian.org/search?keywords=libcatmandu&searchon=names&suite=all&section=all) to get a list of all current Catmandu packages in Debian unstable and testing.
@@ -93,4 +92,14 @@ cpanm Catmandu
 via [ActivePerl](http://www.activestate.com/activeperl/downloads)
 ```bash
 ppm install Catmandu
+```
+
+### Docker
+
+A [docker image of Catmandu](https://registry.hub.docker.com/u/librecat/catmandu/) is build with each release. After [installation of docker](https://docs.docker.com/installation/#installation) get and use the Catmandu image like this:
+
+```bash
+$ sudo docker pull librecat/catmandu
+$ sudo docker run -it librecat/catmandu
+root@{docker-container-id} $ catmandu help
 ```
