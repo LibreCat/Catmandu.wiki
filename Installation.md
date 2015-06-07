@@ -50,7 +50,7 @@ yum install gcc -y
 yum install openssl-devel -y
 yum install tcp_wrappers-devel -y
 yum install expat expat-devel -y
-yum install libxml2 libxml2-devel libxslt-devel -y
+yum install libxml2 libxml2-devel libxslt libxslt-devel -y
 yes | cpan YAML
 yes | cpan App::cpanminus
 /usr/local/bin/cpanm Task::Catmandu
@@ -61,7 +61,7 @@ yes | cpan App::cpanminus
 ```bash
 yum group install "Development Tools"
 yum install perl-devel perl-YAML perl-CPAN perl-App-cpanminus -y
-yum install openssl-devel tcp_wrappers-devel expat expat-devel libxml2 libxml2-devel libxslt-devel -y
+yum install openssl-devel tcp_wrappers-devel expat expat-devel libxml2 libxml2-devel libxslt libxslt-devel -y
 cpanm Test::More Task::Catmandu
 ```
 ### openSUSE
