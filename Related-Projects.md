@@ -17,7 +17,7 @@ Here we provide a list of related projects that also provide library data proces
 * [Akara](http://akara.info/) - Akara is a platform for developing data services available on the Web, using REST architecture. Akara is open source software written in Python and C
 * [App::RecordStream](https://github.com/benbernard/RecordStream) - App::RecordStream - recs - A system for command-line analysis of data
 * [DNet](http://www.d-net.research-infrastructures.eu/node/43)
-* [d:swarm](http://dmp.slub-dresden.de/en/datenmanagement/)
+* [d:swarm](http://dmp.slub-dresden.de/en/datenmanagement/) - data management platform for enrichment, normalization and linkage of knowledge data structures.
 * [Heiðrún](https://github.com/dpla/heidrun) - Heiðrún is the DPLA metadata ingestion and QA system, and is an implementation of the Kri-kri Rails engine.
 * [JAQL](https://code.google.com/p/jaql/) - Query Language for JavaScript(r) Object Notation (JSON)
 * [Krikri](https://github.com/dpla/KriKri) - DPLA Ruby on Rails engine for metadata aggregation, enhancement and quality control.
