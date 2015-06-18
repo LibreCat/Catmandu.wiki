@@ -1,9 +1,4 @@
-For an extended introduction into creating Fix packages read the two blog posts at:
-
-* [[ Create a fixer - Part 1 | http://librecat.org/catmandu/2014/03/14/create-a-fixer.html]]
-* [[ Create a fixer - Part 2 | http://librecat.org/catmandu/2014/03/26/creating-a-fixer-2.html]]
-
-#### Create a Fix (short version)
+#### Create a simple Fix package
 
 The easiest way to create a new 'Fix' is by creating a Perl package in the Catmandu::Fix namespace that has a 'fix' instance method. For example:
 
@@ -13,9 +8,10 @@ package Catmandu::Fix::foo;
 use Moo;
 
 sub fix {
-    my ($self,$data) = @_;
+    my ($self, $data) = @_;
 
-    # Fix your data here...
+    # modify your data here, for instance...
+    $data->{foo} = 'bar';
 
     $data;
 }
@@ -23,15 +19,16 @@ sub fix {
 1;
 ```
 
-When this code is installed in your PERL5LIB path as `Catmandu/Fix/foo.pm` then you fix scripts can execute this fix by running `foo()` in the fix language:
+When this code is available in your perl library path as `Catmandu/Fix/foo.pm` it can be used as fix function `foo()`. To try out save the file as `lib/Catmandu/Fix/foo.pm` in your local directory and execute:
 
 ```bash
-$ catmandu convert JSON --fix "foo()" < data.json
+$ echo '{}' | catmandu -I lib convert JSON --fix "foo()"
+{"foo":"bar"}
 ```
 
-----
+#### Fix creation with helper packages
 
-*The following instruction seems to be outdated:*
+*The following instruction is incomplete, see POD of Catmandu::Fix*
 
 If you want pass arguments to your fix, you can make use of Moo and Catmandu::Fix::Has to read in required and optional parameters.
 
@@ -42,12 +39,12 @@ use Moo;
 
 has greeting => (fix_arg => 1);  # required first argument
 has message  => (fix_arg => 1);  # required second argument
-has eol      => (fix_opt => '!');  # optional argument , default '!'
+has eol      => (fix_opt => 1, default => sub { '!' });  # optional argument , default '!'
 
 sub fix {
     my ($self,$data) = @_;
 
-    print STDERR $self->greeting . ", " . $self->message .  $self->eol. "\n";
+    $self->log->debug($self->greeting . ", " . $self->message .  $self->eol. "\n";
 
     # Fix your data here...
 
@@ -65,3 +62,12 @@ Now you can write log messages in your Fixes:
     $ echo '{}' | catmandu convert --fix 'foo(Hello,World, eol: ?)'
     Hello, World?
     {}
+
+See also Catmandu::Fix::SimpleGetValue.
+
+#### Extended introduction
+
+For an extended introduction into creating Fix packages read the two blog posts at:
+
+* [[ Create a fixer - Part 1 | http://librecat.org/catmandu/2014/03/14/create-a-fixer.html]]
+* [[ Create a fixer - Part 2 | http://librecat.org/catmandu/2014/03/26/creating-a-fixer-2.html]]
