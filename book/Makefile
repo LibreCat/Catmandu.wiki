@@ -1,7 +1,7 @@
 .SUFFIXES: .md .html .pdf
 .PHONY: git-clean files push
 
-NAME=catmandu-book
+NAME=index
 
 default: $(NAME).html
 
