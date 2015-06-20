@@ -35,7 +35,7 @@ while (<>) {
             $markdown =~ s/\[\[(([^|\]]+)\|)?([^\]]+)\]\]/crossref($3,$2)/gem;
             $markdown =~ s/^(####+.+)/$1 {.unnumbered}/gm;
     
-            my $wikilink = "[&#x270E;](https://github.com/LibreCat/Catmandu/wiki/$section/_edit)";
+            my $wikilink = "[&#x270E;](https://github.com/LibreCat/Catmandu/wiki/$section)";
 
             say "\n#$depth $section $wikilink\n";
             say $markdown;
