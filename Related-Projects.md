@@ -15,7 +15,7 @@ Here we provide a list of related projects that also provide library data proces
 
 ## general frameworks
 * [Akara](http://akara.info/) - Akara is a platform for developing data services available on the Web, using REST architecture. Akara is open source software written in Python and C
-* [App::RecordStream](https://github.com/benbernard/RecordStream) - App::RecordStream - recs - A system for command-line analysis of data
+* [App::RecordStream](https://github.com/benbernard/RecordStream) - App::RecordStream - recs - A system for command-line analysis of data.
 * [COMSODE](http://www.comsode.eu/) - The project COMSODE is an SME-driven RTD project aimed at progressing the capabilities in the field of Open Data re-use.
 * [DNet](http://www.d-net.research-infrastructures.eu/node/43)
 * [d:swarm](http://dmp.slub-dresden.de/en/datenmanagement/) - data management platform for enrichment, normalization and linkage of knowledge data structures.
