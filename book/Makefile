@@ -26,7 +26,7 @@ PANDOC_OPTIONS+=--css layout.css
 git-clean:
 	@if git status --porcelain 2>/dev/null | grep -q .; then echo "Nothing changed"; exit 1; fi 
 
-gh-pages: git-clean $(NAME).html
+gh-pages: $(NAME).html
 	cp layout.css files
 	git checkout gh-pages
 	git pull homepage gh-pages
