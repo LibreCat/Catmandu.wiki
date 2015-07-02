@@ -47,6 +47,7 @@ yum groupinstall "Development Tools"
 yum install perl-ExtUtils-MakeMaker
 yum install perl-CPAN -y
 yum install gcc -y
+yum install gdbm gdbm-devel -y
 yum install openssl-devel -y
 yum install tcp_wrappers-devel -y
 yum install expat expat-devel -y
