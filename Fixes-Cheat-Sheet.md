@@ -61,10 +61,6 @@ join_field("foo",":")                      # ['marc','must','die'] -> marc:must:
 retain_field("id")                         # delete any field except 'id'
 replace_all("title","a","x")               # marc -> mxrc
 
-# Create hashes from arrays and arrays from hashes
-array(tags)                                # { 'name' => 'Peter', age => '12' } => ['name', 'Peter', 'age', 12]
-hash(tags)                                 # ['name', 'Peter', 'age', 12] => {name => 'Peter', age => 12}
-
 # Most functions can work also work on arrays. E.g.
 replace_all("author.*","a","x")            # [ 'marc','jan'] => ['mxrc','jxn']
 # Use:
