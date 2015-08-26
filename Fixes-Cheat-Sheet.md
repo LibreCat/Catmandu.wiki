@@ -9,10 +9,20 @@ add_field("my.name2","nicolas")
 move_field("my.name","your.name")
 copy_field("your.name","your.name2")
 remove_field("your.name")
+
 set_array("foo")                           # Create an empty array foo => []
 set_array("foo","a","b","c")               # Create an array with three values foo => ['a','b','c']
 set_hash("foo")                            # Create an empty hash foo => {}
 set_hash("foo",a: b,c: d)                  # Create an hash with two values foo => { a => 'b' , c => 'd' }
+
+array("foo")                               # Create an array from a hash :
+                                           # foo => {"name":"value"} => [ "name" , "value" ]
+hash("foo")                                # Create a hash from an array
+                                           # foo => [ "name" , "value" ] => {"name":"value"}
+
+assoc(fields, pairs.*.key, pairs.*.val)    # Associate two values as a hash key and value
+                                           # {pairs => [{key => 'year', val => 2009}, {key => 'subject', val => 'Perl'}]}
+                                           # {fields => {subject => 'Perl', year => 2009}, pairs => [...]}
 
 upcase("title")                            # marc -> MARC
 downcase("title")                          # MARC -> marc
@@ -41,10 +51,10 @@ sort_field("tags",-reverse => 1)           # revese sort
 sort_field("tags",-numeric => 1)           # sort numerical values
 filter("tags","[Cc]at")                    # filter array values tags = ["Cats","Dogs"] => ["Cats"]
 expand_date("2010-05-07")                  # Transforms a date to its parts {year => 2010, month => "5", day => "7", date => "2010-05-07"}
+
 cmd("java MyClass")                        # Use an external program that can read JSON 
                                            # from stdin and write JSON to stdout
-log("message")                             # Send a message to Log::Any (new in Catmandu 0.92)
-log("message",-level => DEBUG)             # Send a message to Log::Any of log level 'DEBUG'
+perlcode("myscript.pl")                    # Execute Perl code as fix function
 
 split_field("foo",":")                     # marc:must:die -> ['marc','must','die']
 join_field("foo",":")                      # ['marc','must','die'] -> marc:must:die
