@@ -32,23 +32,23 @@ substring("title",0,1)                     # marc -> m
 prepend("title","die ")                    # marc -> die marc
 append("title"," must die")                # marc -> marc must die
 
-lookup("title","dict.csv",-sep_char=>'|')  # lookup 'marc' in dict.csv and replace the value
-lookup("title","dict.csv",-default=>'test')  # lookup 'marc' in dict.csv and replace the value or set it to 'test'
-lookup("title","dict.csv",-delete=>'1')    # lookup 'marc' in dict.csv and replace the value or delete nothing found
+lookup("title","dict.csv", sep_char:'|')  # lookup 'marc' in dict.csv and replace the value
+lookup("title","dict.csv", default:test)  # lookup 'marc' in dict.csv and replace the value or set it to 'test'
+lookup("title","dict.csv", delete:1)    # lookup 'marc' in dict.csv and replace the value or delete nothing found
 
-lookup_in_store('title', 'MongoDB', -database_name => 'lookups')  # lookup the (id)-value of title in 'lookups' and
+lookup_in_store('title', 'MongoDB', database_name:lookups)  # lookup the (id)-value of title in 'lookups' and
                                            # replace it with the data found
-lookup_in_store('title', 'MongoDB', -default => 'default value' , -delete => 1) 
+lookup_in_store('title', 'MongoDB', default:'default value' , delete:1) 
 
-add_to_store('authors.*', 'MongoDB', '-bag', 'authors', '-database_name', 'catalog')  # add matching values to a store as a side effect
+add_to_store('authors.*', 'MongoDB', bag:authors, database_name:catalog)  # add matching values to a store as a side effect
 
 
 count("myarray")                           # count number of elements in an array or hash
 sum("numbers")                             # replace an array element with the sum of its values
 sort_field("tags")                         # sort the values of an array
-sort_field("tags",-uniq => 1)              # sort the values plus keep unique values
-sort_field("tags",-reverse => 1)           # revese sort
-sort_field("tags",-numeric => 1)           # sort numerical values
+sort_field("tags", uniq:1)                 # sort the values plus keep unique values
+sort_field("tags", reverse:1)              # revese sort
+sort_field("tags", numeric:1)              # sort numerical values
 filter("tags","[Cc]at")                    # filter array values tags = ["Cats","Dogs"] => ["Cats"]
 expand_date("2010-05-07")                  # Transforms a date to its parts {year => 2010, month => "5", day => "7", date => "2010-05-07"}
 
@@ -92,7 +92,7 @@ marc_map('245','my.title')
 # Copy the 245-$a$b$c subfields into the my.title hash in the order of the record
 marc_map('245abc','my.title') 
 # Copy the 245-$c$b$a subfields into the my.title hash in the order of the mapping
-marc_map('245cba','my.title' , -pluck => 1) 
+marc_map('245cba','my.title' , pluck:1) 
 # Copy the 100 subfields into the my.authors array
 marc_map('100','my.authors.$append') 
 # Add the 710 subfields into the my.authors array
@@ -102,22 +102,22 @@ marc_map('600x','my.subjects.$append.genre.text')
 # Copy the 008 characters 35-35 into the my.language hash
 marc_map('008_/35-35','my.language')
 # Copy all the 600 fields into a my.stringy hash joining them by '; '
-marc_map('600','my.stringy', -join => '; ')
+marc_map('600','my.stringy', join:'; ')
 # When 024 field exists create the my.has024 hash with value 'found'
-marc_map('024','my.has024', -value => 'found')
+marc_map('024','my.has024', value:found)
 # Do the same examples now with the marc fields in 'record2'
-marc_map('245','my.title', -record => 'record2')
+marc_map('245','my.title', record:record2)
 # Remove the 900 fields
 marc_remove('900')
 # Add a marc field (in Catmandu::MARC 0.110)
-marc_add('999', ind1 => ' ' , ind2 => '1' , a => 'test123')
+marc_add('999', ind1:' ' , ind2:'1' , a:'test123')
 # Set a marc value of one (sub)field to a new value
 marc_set('LDR/6','p')
 marc_set('650p','test')
 marc_set('100[3]a','Farquhar family.')
 
 # Map all 650 subjects into an array 
-marc_map('650','subject',join:'###') 
+marc_map('650','subject', join:'###') 
 split_field('subject','###')
 
 # uppercase the value of field 'foo' if all members of 'oogly' have the value 'doogly'
@@ -189,17 +189,17 @@ end
 
 # List over all items in demo and add a foo => bar field
 # { demo => [{},{},{}] } => { demo => [{foo=>bar},{foo=>bar},{foo=>bar}]}
-do list(path => demo)
+do list(path: demo)
     add_field(foo,bar)
 end
 
 # Print statistical information on the processing speed of fixes to the standaard error.
-do benchmark(output => /dev/stderr)
+do benchmark(output:/dev/stderr)
     foo()
 end
 
 # Find all ISBN in a stream
-do hashmap(exporter => JSON, join => ',')
+do hashmap(exporter: JSON, join:',')
   # Need an identity binder to group all operations that calculate key_value pairs
   do identity()
    copy_field(isbn,key)
@@ -219,7 +219,7 @@ end
 # to:
 #    data:
 #       - name: patrick
-do with(path => data)
+do with(path:data)
     reject all_match(name,nicolas)
     # Or:
     # if all_match(name,nicolas)
