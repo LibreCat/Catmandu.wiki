@@ -50,7 +50,6 @@ sort_field("tags", uniq:1)                 # sort the values plus keep unique va
 sort_field("tags", reverse:1)              # revese sort
 sort_field("tags", numeric:1)              # sort numerical values
 filter("tags","[Cc]at")                    # filter array values tags = ["Cats","Dogs"] => ["Cats"]
-expand_date("2010-05-07")                  # Transforms a date to its parts {year => 2010, month => "5", day => "7", date => "2010-05-07"}
 
 cmd("java MyClass")                        # Use an external program that can read JSON 
                                            # from stdin and write JSON to stdout
