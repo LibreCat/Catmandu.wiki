@@ -151,6 +151,16 @@ unless exists('oogly')
   upcase('foo') # foo => 'bar'
 end
 
+# add a new field when the 'year' field is equal to 2018
+if all_equal('year','2018')
+ add_field('my.funny.title','true')
+end
+
+# add a new field when at least one of the 'year'-s is equal to 2018
+if any_equal('years.*','2018')
+ add_field('my.funny.title','true')
+end
+
 # compare things (needs Catmandu 0.92 or better)
 if greater_than('year',2000)
   add_field('recent','yes')
