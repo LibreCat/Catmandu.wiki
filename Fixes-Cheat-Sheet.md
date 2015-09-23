@@ -175,7 +175,7 @@ if marc_match('245','My funny title')
   add_field('funny.title','yes')
 end
 if marc_match('LDR/6','c')
-    marc_set('LDR/6','p')
+  marc_set('LDR/6','p')
 end
 
 ## Binds (needs Catmandu 0.92 or better)
@@ -184,27 +184,27 @@ end
 # applies the bound fix functions sequentially to its input without any 
 # modification.
 do identity()
-    add_field(foo,bar)
-    add_field(foo2,bar2)
+  add_field(foo,bar)
+  add_field(foo2,bar2)
 end
 
 # Maybe, computes all the fix functions and ignores fixes once they throw errors
 # or return undef.
 do maybe()
-   foo()
-   return_undef() # rest will be ignored
-   bar()
+  foo()
+  return_undef() # rest will be ignored
+  bar()
 end
 
 # List over all items in demo and add a foo => bar field
 # { demo => [{},{},{}] } => { demo => [{foo=>bar},{foo=>bar},{foo=>bar}]}
 do list(path: demo)
-    add_field(foo,bar)
+  add_field(foo,bar)
 end
 
 # Print statistical information on the processing speed of fixes to the standaard error.
 do benchmark(output:/dev/stderr)
-    foo()
+  foo()
 end
 
 # Find all ISBN in a stream
@@ -218,7 +218,7 @@ end
 
 # Count the number of ISBN occurrences in a stream
 do hashmap(count: 1)
-   copy_field(isbn,key)
+  copy_field(isbn,key)
 end
 
 # Filter out an array (needs Catmandu 0.9302 or better)
@@ -229,10 +229,10 @@ end
 #    data:
 #       - name: patrick
 do with(path:data)
-    reject all_match(name,nicolas)
-    # Or:
-    # if all_match(name,nicolas)
-    #  reject()
-    # end
+  reject all_match(name,nicolas)
+  # Or:
+  # if all_match(name,nicolas)
+  #  reject()
+  # end
 end
 ```
