@@ -1,18 +1,23 @@
-Please sort the packages in the order you wish to see them included in Debian:
+# Avaliable in Debian
 
-Done (or awaiting final approval)
+Stable:
 * Catmandu
-* Catmandu-RDF
 * Catmandu-Atom
-* Catmandu-Store-Lucy
-
-----
-
+* Catmandu-Importer-getJSON
+* Catmandu-MAB2
 * Catmandu-MARC
-* Catmandu-Store-ElasticSearch
-* Catmandu-Store-MongoDB
-* Catmandu-OAI
+* Catmandu-RDF
 * Catmandu-SRU
+* Catmandu-Store-Lucy
+* Catmandu-Store-MongoDB
+* Catmandu-Wikidata
+
+# Wishlist
+
+Please sort in order of urgency you wish them included...
+
+* Catmandu-Store-ElasticSearch
+* Catmandu-OAI
 * Catmandu-Exporter-Template
 
 
@@ -30,10 +35,8 @@ Done (or awaiting final approval)
 * Catmandu-Importer-DBI
 * Catmandu-Importer-MODS
 * Catmandu-Importer-Purr
-* Catmandu-Importer-getJSON
 * Catmandu-Inspire
 * Catmandu-LDAP
-* Catmandu-MAB2
 * Catmandu-MediaMosa
 * Catmandu-PICA
 * Catmandu-PLoS
@@ -44,7 +47,6 @@ Done (or awaiting final approval)
 * Catmandu-Store-DBI
 * Catmandu-Store-Solr
 * Catmandu-Twitter
-* Catmandu-Wikidata
 * Catmandu-XLS
 * Catmandu-XML
 * Catmandu-Z3950  {_Problematic CPAN installation with ZOOM_}
