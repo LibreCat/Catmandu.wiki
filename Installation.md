@@ -10,14 +10,20 @@ Here are some Catmandu installation hints for various platforms.
 
 ### Debian
 
-Several Catmandu packages are officially included in Debian but not all yet (see [[Voting Catmandu packages to be included in Debian]]).
+Several Catmandu packages are officially included in Debian but not all
+(see [[Voting Catmandu packages to be included in Debian]]
+and [this search](https://packages.debian.org/libcatmandu) of currently available packages).
 
-Try [this search](https://packages.debian.org/libcatmandu) to get a list of all current Catmandu packages in the various Debian suites.
-
-Newest Catmandu can be installed this way:
-
+You can install all packages officially included in Debian:
 ```bash
-sudo apt-get install libcatmandu*-perl cpanminus build-essential libexpat1-dev libssl-dev libxml2-dev libxslt1-dev libgdbm-dev
+sudo apt-get update
+sudo apt-get install libcatmandu*-perl
+```
+
+Alternatively, you can build newest Catmandu and dependencies from source:
+```bash
+sudo apt-get update
+sudo apt-get install cpanminus build-essential libexpat1-dev libssl-dev libxml2-dev libxslt1-dev libgdbm-dev
 cpanm --interactive Task::Catmandu
 ```
 
