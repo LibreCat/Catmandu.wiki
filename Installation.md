@@ -20,6 +20,45 @@ sudo apt-get update
 sudo apt-get install libcatmandu*-perl
 ```
 
+Alternatively, you can build newest Catmandu as unofficial packages, using most possible official packages:
+```bash
+sudo apt update
+sudo apt install dh-make-perl liblocal-lib-perl apt-file
+sudo apt-file update
+sudo apt install libtest-fatal-perl libmodule-build-tiny-perl libmoo-perl libmodule-pluggable-perl libcapture-tiny-perl libclass-load-perl libgetopt-long-descriptive-perl libio-tiecombine-perl libstring-rewriteprefix-perl libio-handle-util-perl
+cpan2deb --vcs '' MooX::Aliases
+cpan2deb --vcs '' Log::Any
+cpan2deb --vcs '' App::Cmd
+cpan2deb --vcs '' LaTeX::ToUnicode
+cpan2deb --vcs '' PICA::Data
+cpan2deb --vcs '' LV
+cpan2deb --vcs '' MODS::Record
+sudo dpkg -i lib*-perl_*.deb
+cpan2deb --vcs '' BibTeX::Parser
+sudo dpkg -i libbibtex-parser-perl_*.deb
+sudo apt install libexporter-tiny-perl
+cpan2deb --vcs '' JSON::Path
+sudo dpkg -i libjson-path-perl_*.deb
+cpan2deb --vcs '' JSON::Hyper
+sudo dpkg -i libjson-hyper-perl_*.deb
+sudo apt install libhttp-link-parser-perl libautovivification-perl libmatch-simple-perl
+cpan2deb --vcs '' JSON::Schema
+sudo dpkg -i libjson-schema-perl_*.deb
+sudo apt install libjson-xs-perl libtest-exception-perl libtest-deep-perl libfile-slurp-tiny-perl liburi-template-perl libtry-tiny-byclass-perl libdata-util-perl libdata-compare-perl libhash-merge-simple-perl libthrowable-perl libclone-perl libdata-uuid-perl libmarpa-r2-perl libconfig-onion-perl libmodule-info-perl libtext-csv-perl libcgi-expand-perl
+dh-make-perl --vcs '' --cpan Catmandu
+perl -i -pe 's/libossp-uuid-perl[^,\n]*/libdata-uuid-perl/g' libcatmandu-perl/debian/control
+( cd libcatmandu-perl && dpkg-buildpackage -b -us -uc -d )
+sudo dpkg -i libcatmandu-perl_*.deb
+dh-make-perl --vcs '' --cpan Catmandu::Twitter
+perl -i -pe 's/liburi-perl\K[^,\n]*//g' libcatmandu-twitter-perl/debian/control
+( cd libcatmandu-twitter-perl && dpkg-buildpackage -b -us -uc -d )
+sudo apt install libchi-perl libnet-ldap-perl libdatetime-format-strptime-perl libxml-libxslt-perl libxml-struct-perl libnet-twitter-perl libxml-parser-perl libspreadsheet-xlsx-perl libexcel-writer-xlsx-perl libdevel-repl-perl libio-pty-easy-perl
+cpan2deb --recursive --vcs '' Task::Catmandu
+sudo apt install 'libcatmandu-*'
+sudo dpkg -i libcatmandu-twitter-perl_*.deb
+sudo dpkg -i ~/.cpan/build/libcatmandu-*-perl_*.deb
+```
+
 Alternatively, you can build newest Catmandu and dependencies from source:
 ```bash
 sudo apt-get update
