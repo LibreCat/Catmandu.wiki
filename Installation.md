@@ -139,7 +139,7 @@ via [ActivePerl](http://www.activestate.com/activeperl/downloads)
 ppm install Catmandu
 ```
 
-#### Or, via Docker
+Or, via **Docker**
 
 A [docker image of Catmandu](https://registry.hub.docker.com/u/librecat/catmandu/) is build with each release. After [installation of docker](https://docs.docker.com/installation/#installation) get and use the Catmandu image like this:
 
