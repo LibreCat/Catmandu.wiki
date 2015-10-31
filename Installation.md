@@ -139,12 +139,14 @@ via [ActivePerl](http://www.activestate.com/activeperl/downloads)
 ppm install Catmandu
 ```
 
-### Docker
+#### Or, via Docker
 
 A [docker image of Catmandu](https://registry.hub.docker.com/u/librecat/catmandu/) is build with each release. After [installation of docker](https://docs.docker.com/installation/#installation) get and use the Catmandu image like this:
 
 ```bash
-$ sudo docker pull librecat/catmandu
-$ sudo docker run -it librecat/catmandu
-root@{docker-container-id} $ catmandu help
+# Upgrade to the latest version
+docker pull librecat/catmandu
+
+# Run the docker command
+docker run -it librecat/catmandu
 ```
