@@ -8,6 +8,7 @@ Here we provide a list of related projects that also provide library data proces
 * marctools - https://github.com/ubleipzig/marctools (various MARC command line utilities)
 * [App::YAML::Filter](https://metacpan.org/release/App-YAML-Filter)
 * MARCEdit - http://marcedit.reeset.net/
+* [MARiMbA](http://mayor2.dia.fi.upm.es/oeg-upm/index.php/en/technologies/228-marimba) -  is a command-line tool, designed with librarians in mind, to transform MARC (MAchine-Readable Cataloging) records to RDF
 * [jq](http://stedolan.github.io/jq/)
 * [Cocoon](http://cocoon.apache.org/2.2/1290_1_1.html) - Apache Cocoon XML pipeline
 * [Librisxl](https://github.com/libris/librisxl/) - Tools for conversion of libris.kb.se data
