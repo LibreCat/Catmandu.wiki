@@ -33,6 +33,7 @@ Here we provide a list of related projects that also provide library data proces
 * [Metadata Services Toolkit](https://code.google.com/p/xcmetadataservicestoolkit/) - part of the eXtensible Catalog (XC)
 * [MUPD8](https://github.com/walmartlabs/mupd8) - Data stream processing from Wallmartlabs.
 * [OpenRefine](http://openrefine.org/) - (formerly Google Refine) a toolkit to work with tabular data.
+* [Petl](https://petl.readthedocs.org/en/latest/) - Python ETL library
 * [Pig](http://pig.apache.org/) - Apache Pig is a platform for analyzing large data sets that consists of a high-level language for expressing data analysis programs, coupled with infrastructure for evaluating these programs.
 * [REPOX](http://repox.ist.utl.pt/) - Data Aggregation and Interoperability Manager
 * [Samza](http://samza.apache.org/) - Apache Samza is a distributed stream processing framework.
