@@ -171,6 +171,12 @@ if less_than('year',1970)
   add_field('ancient','yes')
 end
 
+# execute fixes if one path is contained in another
+# foo => 1 , bar => [3,2,1]  => in(foo,bar) -> true
+if in(foo,bar)
+   add_field(test,ok)
+end
+
 # Evaludates true when a marc (sub)field matches a regular expression
 if marc_match('245','My funny title')
   add_field('funny.title','yes')
