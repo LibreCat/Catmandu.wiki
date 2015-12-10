@@ -128,6 +128,10 @@ split_field('subject','###')
 # Include fixes from another file
 include('/path/to/myfixes.txt')
 
+# Send debug messages to a logger
+log('test123')
+log('hello world' , level => 'DEBUG')
+
 # uppercase the value of field 'foo' if all members of 'oogly' have the value 'doogly'
 if all_match('oogly.*', 'doogly')
   upcase('foo') # foo => 'BAR'
