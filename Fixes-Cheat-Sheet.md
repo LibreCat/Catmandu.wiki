@@ -42,6 +42,8 @@ lookup_in_store('title', 'MongoDB', default:'default value' , delete:1)
 
 add_to_store('authors.*', 'MongoDB', bag:authors, database_name:catalog)  # add matching values to a store as a side effect
 
+add_to_exporter(data,CSV,header:1,file:/tmp/data.csv) # send the 'data' path to an alternative exporter
+add_to_exporter(.,CSV,header:1,file:/tmp/data.csv)    # send the complete record to an alternative exporter
 
 count("myarray")                           # count number of elements in an array or hash
 sum("numbers")                             # replace an array element with the sum of its values
