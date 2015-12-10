@@ -32,6 +32,41 @@ substring("title",0,1)                     # marc -> m
 prepend("title","die ")                    # marc -> die marc
 append("title"," must die")                # marc -> marc must die
 
+# replace the value with a formatted (sprintf-like) version
+# e.g. numbers: 
+#         - 41
+#         - 15
+format(number,"%-10.10d %-5.5d") # numbers => "0000000041 00015"
+# e.g. hash:
+#        name: Albert
+format(name,"%-10s: %s") # hash: "name      : Albert"
+
+# date: "2015-03-07"
+parse_text(date, '(\d\d\d\d)-(\d\d)-(\d\d)')
+# date: 
+#    - 2015
+#    - 03
+#    - 07
+
+#  parses a text into an array or hash of values
+# date: "2015-03-07"
+parse_text(date, '(\d\d\d\d)-(\d\d)-(\d\d)')
+# date: 
+#    - 2015
+#    - 03
+#    - 07 
+ 
+# date: "2015-03-07"
+parse_text(date, '(?<year>\d\d\d\d)-(?<month>\d\d)-(?<day>\d\d)')
+# date:
+#   year: "2015"
+#   month: "03" 
+#   day: "07"
+ 
+# date: "abcd"
+parse_text(date, '(\d\d\d\d)-(\d\d)-(\d\d)')
+# date: "abcd"
+
 lookup("title","dict.csv", sep_char:'|')  # lookup 'marc' in dict.csv and replace the value
 lookup("title","dict.csv", default:test)  # lookup 'marc' in dict.csv and replace the value or set it to 'test'
 lookup("title","dict.csv", delete:1)    # lookup 'marc' in dict.csv and replace the value or delete nothing found
