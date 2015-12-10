@@ -127,6 +127,10 @@ from_json('my.field')                      # replace the json field with the par
 
 nothing()                                  # do nothing (used in benchmarking)
 
+
+# Delete all the empty fields
+vacuum()
+
 # Copy all 245 subfields into the my.title hash
 marc_map('245','my.title') 
 # Copy the 245-$a$b$c subfields into the my.title hash in the order of the record
