@@ -40,6 +40,9 @@ lookup_in_store('title', 'MongoDB', database_name:lookups)  # lookup the (id)-va
                                            # replace it with the data found
 lookup_in_store('title', 'MongoDB', default:'default value' , delete:1) 
 
+# Replace the data in foo.bar with an external file or url
+import(foo.bar, JSON, file: "http://foo.com/bar.json", data_path: data.*)
+
 add_to_store('authors.*', 'MongoDB', bag:authors, database_name:catalog)  # add matching values to a store as a side effect
 
 add_to_exporter(data,CSV,header:1,file:/tmp/data.csv) # send the 'data' path to an alternative exporter
