@@ -177,6 +177,16 @@ if in(foo,bar)
    add_field(test,ok)
 end
 
+# only execute fixes if all path values are the boolean true, 1 or "true"
+if is_true(data.*.has_error)
+  add_field(error,yes)
+end
+
+# only execute fixes if all path values are the boolean true, 0 or "false"
+if is_false(data.*.has_error)
+  add_field(error,no)
+end
+
 # Evaludates true when a marc (sub)field matches a regular expression
 if marc_match('245','My funny title')
   add_field('funny.title','yes')
