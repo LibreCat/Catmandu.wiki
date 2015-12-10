@@ -98,7 +98,7 @@ perlcode("myscript.pl")                    # Execute Perl code as fix function
 
 split_field("foo",":")                     # marc:must:die -> ['marc','must','die']
 join_field("foo",":")                      # ['marc','must','die'] -> marc:must:die
-retain_field("id")                         # delete any field except 'id'
+retain("id","id2","id3")                   # delete any field except 'id', 'id2', 'id3'
 replace_all("title","a","x")               # marc -> mxrc
 
 # Most functions can work also work on arrays. E.g.
