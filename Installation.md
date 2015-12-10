@@ -136,11 +136,11 @@ cpanm Catmandu
 ### OSX
 
 ```bash
-$ curl -L http://install.perlbrew.pl | bash # installs perlbrew
-$ perlbrew install perl-5.22.0  # installs a fresh, isolated perl base in your home folder
-$ perlbrew switch perl-5.22.0 # use perl 5.22.0 binary instead of 5.18.0
-$ perlbrew install-cpanm # install cpanm. (If next step fails somehow)
-$ cpanm --interactive Task::Catmandu # install Catmandu
+curl -L http://install.perlbrew.pl | bash # installs perlbrew
+perlbrew install perl-5.22.0  # installs a fresh, isolated perl base in your home folder
+perlbrew switch perl-5.22.0 # use perl 5.22.0 binary instead of 5.18.0
+perlbrew install-cpanm # install cpanm. (If next step fails somehow)
+cpanm --interactive Task::Catmandu # install Catmandu
 ```
 ### Windows, Mac OSX, Linux 
 
