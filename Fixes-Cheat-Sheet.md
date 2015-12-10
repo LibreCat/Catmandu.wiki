@@ -89,6 +89,7 @@ sort_field("tags")                         # sort the values of an array
 sort_field("tags", uniq:1)                 # sort the values plus keep unique values
 sort_field("tags", reverse:1)              # revese sort
 sort_field("tags", numeric:1)              # sort numerical values
+uniq(tags)                                 # strip duplicate values from an array
 filter("tags","[Cc]at")                    # filter array values tags = ["Cats","Dogs"] => ["Cats"]
 flatten(deep)                              # {deep => [1, [2, 3], 4, [5, [6, 7]]]} => {deep => [1, 2, 3, 4, 5, 6, 7]}
 
