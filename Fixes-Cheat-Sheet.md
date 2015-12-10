@@ -318,4 +318,10 @@ do visitor()
      upcase(scalar)
    end
 end
+
+# a binder runs fixes on records from an importer
+do importer(OAI,url: "http://lib.ugent.be/oai") 
+  retain(_id)
+  add_to_exporter(.,YAML)
+end
 ```
