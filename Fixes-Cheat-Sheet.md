@@ -96,6 +96,7 @@ flatten(deep)                              # {deep => [1, [2, 3], 4, [5, [6, 7]]
 cmd("java MyClass")                        # Use an external program that can read JSON 
                                            # from stdin and write JSON to stdout
 perlcode("myscript.pl")                    # Execute Perl code as fix function
+sleep(1,SECOND)                            # Do nothing for one second
 
 split_field("foo",":")                     # marc:must:die -> ['marc','must','die']
 join_field("foo",":")                      # ['marc','must','die'] -> marc:must:die
