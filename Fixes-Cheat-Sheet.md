@@ -310,4 +310,12 @@ end
 do timeout(time => 5, units => seconds)
   ...
 end
+
+# a binder that computes Fix-es for every element in record
+do visitor()
+   # upcase all the 'name' fields in the record
+   if all_match(key,name)
+     upcase(scalar)
+   end
+end
 ```
