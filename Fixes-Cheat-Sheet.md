@@ -305,4 +305,9 @@ do with(path:data)
   #  reject()
   # end
 end
+
+#  run fixes that should run within a time limit
+do timeout(time => 5, units => seconds)
+  ...
+end
 ```
