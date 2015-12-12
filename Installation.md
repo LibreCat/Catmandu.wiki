@@ -133,6 +133,15 @@ cpan App::cpanminus
 cpanm Catmandu
 ```
 
+### OSX
+
+```bash
+curl -L http://install.perlbrew.pl | bash # installs perlbrew
+perlbrew install perl-5.22.0  # installs a fresh, isolated perl base in your home folder
+perlbrew switch perl-5.22.0 # use perl 5.22.0 binary instead of 5.18.0
+perlbrew install-cpanm # install cpanm. (If next step fails somehow)
+cpanm --interactive Task::Catmandu # install Catmandu
+```
 ### Windows, Mac OSX, Linux 
 
 A [docker image of Catmandu](https://registry.hub.docker.com/u/librecat/catmandu/) is build with each release. After [installation of docker](https://docs.docker.com/installation/#installation) get and use the Catmandu image like this:

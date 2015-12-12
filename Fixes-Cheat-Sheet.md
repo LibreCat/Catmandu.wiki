@@ -32,6 +32,41 @@ substring("title",0,1)                     # marc -> m
 prepend("title","die ")                    # marc -> die marc
 append("title"," must die")                # marc -> marc must die
 
+# replace the value with a formatted (sprintf-like) version
+# e.g. numbers: 
+#         - 41
+#         - 15
+format(number,"%-10.10d %-5.5d") # numbers => "0000000041 00015"
+# e.g. hash:
+#        name: Albert
+format(name,"%-10s: %s") # hash: "name      : Albert"
+
+# date: "2015-03-07"
+parse_text(date, '(\d\d\d\d)-(\d\d)-(\d\d)')
+# date: 
+#    - 2015
+#    - 03
+#    - 07
+
+#  parses a text into an array or hash of values
+# date: "2015-03-07"
+parse_text(date, '(\d\d\d\d)-(\d\d)-(\d\d)')
+# date: 
+#    - 2015
+#    - 03
+#    - 07 
+ 
+# date: "2015-03-07"
+parse_text(date, '(?<year>\d\d\d\d)-(?<month>\d\d)-(?<day>\d\d)')
+# date:
+#   year: "2015"
+#   month: "03" 
+#   day: "07"
+ 
+# date: "abcd"
+parse_text(date, '(\d\d\d\d)-(\d\d)-(\d\d)')
+# date: "abcd"
+
 lookup("title","dict.csv", sep_char:'|')  # lookup 'marc' in dict.csv and replace the value
 lookup("title","dict.csv", default:test)  # lookup 'marc' in dict.csv and replace the value or set it to 'test'
 lookup("title","dict.csv", delete:1)    # lookup 'marc' in dict.csv and replace the value or delete nothing found
@@ -40,8 +75,13 @@ lookup_in_store('title', 'MongoDB', database_name:lookups)  # lookup the (id)-va
                                            # replace it with the data found
 lookup_in_store('title', 'MongoDB', default:'default value' , delete:1) 
 
+# Replace the data in foo.bar with an external file or url
+import(foo.bar, JSON, file: "http://foo.com/bar.json", data_path: data.*)
+
 add_to_store('authors.*', 'MongoDB', bag:authors, database_name:catalog)  # add matching values to a store as a side effect
 
+add_to_exporter(data,CSV,header:1,file:/tmp/data.csv) # send the 'data' path to an alternative exporter
+add_to_exporter(.,CSV,header:1,file:/tmp/data.csv)    # send the complete record to an alternative exporter
 
 count("myarray")                           # count number of elements in an array or hash
 sum("numbers")                             # replace an array element with the sum of its values
@@ -49,16 +89,18 @@ sort_field("tags")                         # sort the values of an array
 sort_field("tags", uniq:1)                 # sort the values plus keep unique values
 sort_field("tags", reverse:1)              # revese sort
 sort_field("tags", numeric:1)              # sort numerical values
+uniq(tags)                                 # strip duplicate values from an array
 filter("tags","[Cc]at")                    # filter array values tags = ["Cats","Dogs"] => ["Cats"]
 flatten(deep)                              # {deep => [1, [2, 3], 4, [5, [6, 7]]]} => {deep => [1, 2, 3, 4, 5, 6, 7]}
 
 cmd("java MyClass")                        # Use an external program that can read JSON 
                                            # from stdin and write JSON to stdout
 perlcode("myscript.pl")                    # Execute Perl code as fix function
+sleep(1,SECOND)                            # Do nothing for one second
 
 split_field("foo",":")                     # marc:must:die -> ['marc','must','die']
 join_field("foo",":")                      # ['marc','must','die'] -> marc:must:die
-retain_field("id")                         # delete any field except 'id'
+retain("id","id2","id3")                   # delete any field except 'id', 'id2', 'id3'
 replace_all("title","a","x")               # marc -> mxrc
 
 # Most functions can work also work on arrays. E.g.
@@ -86,6 +128,10 @@ to_json('my.field')                        # convert a value of a field to json
 from_json('my.field')                      # replace the json field with the parsed value
 
 nothing()                                  # do nothing (used in benchmarking)
+
+
+# Delete all the empty fields
+vacuum()
 
 # Copy all 245 subfields into the my.title hash
 marc_map('245','my.title') 
@@ -119,6 +165,13 @@ marc_set('100[3]a','Farquhar family.')
 # Map all 650 subjects into an array 
 marc_map('650','subject', join:'###') 
 split_field('subject','###')
+
+# Include fixes from another file
+include('/path/to/myfixes.txt')
+
+# Send debug messages to a logger
+log('test123')
+log('hello world' , level => 'DEBUG')
 
 # uppercase the value of field 'foo' if all members of 'oogly' have the value 'doogly'
 if all_match('oogly.*', 'doogly')
@@ -169,6 +222,22 @@ end
 
 if less_than('year',1970)
   add_field('ancient','yes')
+end
+
+# execute fixes if one path is contained in another
+# foo => 1 , bar => [3,2,1]  => in(foo,bar) -> true
+if in(foo,bar)
+   add_field(test,ok)
+end
+
+# only execute fixes if all path values are the boolean true, 1 or "true"
+if is_true(data.*.has_error)
+  add_field(error,yes)
+end
+
+# only execute fixes if all path values are the boolean true, 0 or "false"
+if is_false(data.*.has_error)
+  add_field(error,no)
 end
 
 # Evaludates true when a marc (sub)field matches a regular expression
@@ -235,5 +304,24 @@ do with(path:data)
   # if all_match(name,nicolas)
   #  reject()
   # end
+end
+
+#  run fixes that should run within a time limit
+do timeout(time => 5, units => seconds)
+  ...
+end
+
+# a binder that computes Fix-es for every element in record
+do visitor()
+   # upcase all the 'name' fields in the record
+   if all_match(key,name)
+     upcase(scalar)
+   end
+end
+
+# a binder runs fixes on records from an importer
+do importer(OAI,url: "http://lib.ugent.be/oai") 
+  retain(_id)
+  add_to_exporter(.,YAML)
 end
 ```
