@@ -156,7 +156,9 @@ marc_map('245','my.title', record:record2)
 # Remove the 900 fields
 marc_remove('900')
 # Add a marc field (in Catmandu::MARC 0.110)
-marc_add('999', ind1:' ' , ind2:'1' , a:'test123')
+marc_add('999', ind1, ' ' , ind2, '1' , a, 'test123')
+# Add a marc field populated with data from your record
+marc_add('245', a , $.my.title.field, c , $.my.author.field)
 # Set a marc value of one (sub)field to a new value
 marc_set('LDR/6','p')
 marc_set('650p','test')
