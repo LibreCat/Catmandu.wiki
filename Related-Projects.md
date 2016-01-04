@@ -41,3 +41,4 @@ Here we provide a list of related projects that also provide library data proces
 * [Spark Streaming](http://spark.apache.org/docs/latest/streaming-programming-guide.html) - Spark Streaming is an extension of the core Spark API that enables scalable, high-throughput, fault-tolerant stream processing of live data streams.
 * [Storm](http://storm.apache.org/) - Apache Storm is a distributed stream processing framework.
 * [Supplejack](http://digitalnz.github.io/supplejack/about.html) - Supplejack was designed to provide assurance to the quality of data management activities when working at scale.
+* [TeePee](https://github.com/polettix/teepee) - Command line tool to extract data from structures
