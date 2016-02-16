@@ -25,8 +25,8 @@ helps other new users find us!
 
 Subscribing to the mailing list and providing assistance to new users is incredibly valuable.
 
-* Mailing list: `librecat-dev@mail.librecat.org`
-* Subscribe or view archives here: <http://mail.librecat.org/mailman/listinfo/librecat-dev>
+* Mailing list: `librecat-dev@lists.uni-bielefeld.de`
+* Subscribe or view archives here: <https://lists.uni-bielefeld.de/mailman2/cgi/unibi/listinfo/librecat-dev>
 
 ### Documentation
 
