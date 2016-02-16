@@ -95,6 +95,7 @@ yum install gdbm gdbm-devel -y
 yum install openssl-devel -y
 yum install tcp_wrappers-devel -y
 yum install expat expat-devel -y
+yum install libgdbm-dev -y
 yum install libxml2 libxml2-devel libxslt libxslt-devel -y
 yes | cpan YAML
 yes | cpan App::cpanminus
