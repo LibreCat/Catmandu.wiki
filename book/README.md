@@ -14,6 +14,7 @@
 4. Create and check `catmandu-book.html`
 
        cd book
+       git pull
        make
 
 5. Update and push to `gh-pages` branch
