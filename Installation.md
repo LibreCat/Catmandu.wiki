@@ -77,6 +77,7 @@ apt-get install libxml2-dev zlib1g zlib1g-dev
 apt-get install libexpat1-dev
 apt-get install libxslt1-dev
 apt-get install libssl-dev
+apt-get install libgdbm-dev
 apt-get install perl-doc
 yes | cpan Test::More
 yes | cpan YAML
@@ -95,7 +96,6 @@ yum install gdbm gdbm-devel -y
 yum install openssl-devel -y
 yum install tcp_wrappers-devel -y
 yum install expat expat-devel -y
-yum install libgdbm-dev -y
 yum install libxml2 libxml2-devel libxslt libxslt-devel -y
 yes | cpan YAML
 yes | cpan App::cpanminus
