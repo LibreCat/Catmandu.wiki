@@ -137,11 +137,20 @@ cpanm Catmandu
 ### OSX
 
 ```bash
-curl -L http://install.perlbrew.pl | bash # installs perlbrew
-perlbrew install perl-5.22.0  # installs a fresh, isolated perl base in your home folder
-perlbrew switch perl-5.22.0 # use perl 5.22.0 binary instead of 5.18.0
-perlbrew install-cpanm # install cpanm. (If next step fails somehow)
-cpanm --interactive Task::Catmandu # install Catmandu
+brew install libxml++ libxml2 xml2 libxslt
+# Install plenv from https://github.com/tokuhirom/plenv
+git clone https://github.com/tokuhirom/plenv.git ~/.plenv
+echo 'export PATH="$HOME/.plenv/bin:$PATH"' >> ~/.bash_profile
+echo 'eval "$(plenv init -)"' >> ~/.bash_profile
+exec $SHELL -l
+git clone https://github.com/tokuhirom/Perl-Build.git ~/.plenv/plugins/perl-build/
+# Install a modern Perl
+plenv install 5.22.0
+plenv rehash
+cpan App::cpanminus
+# Install catmandu
+cpanm Catmandu Catmandu::MARC
+plenv rehash
 ```
 ### Windows, Mac OSX, Linux 
 
