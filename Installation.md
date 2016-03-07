@@ -108,7 +108,7 @@ yes | cpan App::cpanminus
 yum group install "Development Tools"
 yum install perl-devel perl-YAML perl-CPAN perl-App-cpanminus -y
 yum install openssl-devel tcp_wrappers-devel expat expat-devel libxml2 libxml2-devel libxslt libxslt-devel -y
-cpanm Test::More Task::Catmandu
+cpanm Test::More Catmandu Catmandu::MARC
 ```
 ### openSUSE
 
