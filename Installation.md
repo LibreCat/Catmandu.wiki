@@ -1,9 +1,9 @@
 To get Catmandu running on your system you need to download and install at least the CPAN [Catmandu](https://metacpan.org/pod/Catmandu) module. Additional modules add support for more input and output formats, databases, and processing options.
 
-To install all recommended modules and select optional extension just install [Task::Catmandu](https://metacpan.org/release/Task-Catmandu):
+To install all modules select at least Catmandu (and probably Catmandu::MARC)
 
 ```bash
-$ cpanm --interactive Task::Catmandu
+$ cpanm Catmandu Catmandu::MARC
 ```
 
 Here are some Catmandu installation hints for various platforms.
@@ -63,7 +63,7 @@ Alternatively, you can build newest Catmandu and dependencies from source:
 ```bash
 sudo apt-get update
 sudo apt-get install cpanminus build-essential libexpat1-dev libssl-dev libxml2-dev libxslt1-dev libgdbm-dev
-cpanm --interactive Task::Catmandu
+cpanm Catmandu Catmandu::MARC
 ```
 
 ### Ubuntu Server 12.04.4 LTS
@@ -82,7 +82,7 @@ apt-get install perl-doc
 yes | cpan Test::More
 yes | cpan YAML
 yes | cpan App::cpanminus
-/usr/local/bin/cpanm Task::Catmandu
+/usr/local/bin/cpanm Catmandu Catmandu::MARC
 ```
 
 ### CentOS 6.4
@@ -99,7 +99,7 @@ yum install expat expat-devel -y
 yum install libxml2 libxml2-devel libxslt libxslt-devel -y
 yes | cpan YAML
 yes | cpan App::cpanminus
-/usr/local/bin/cpanm Task::Catmandu
+/usr/local/bin/cpanm Catmandu Catmandu::MARC
 ```
 
 ### CentOS 7
@@ -116,7 +116,7 @@ cpanm Test::More Task::Catmandu
 sudo zypper install --type pattern devel_basis
 sudo zypper install libxml2-devel libxslt-devel
 curl -L http://cpanmin.us | perl - App::cpanminus  ## unless you already have cpanm
-cpanm Task::Catmandu
+cpanm Catmandu Catmandu::MARC
 ```
 
 ### Raspbian GNU/Linux 7 on the Raspberry Pi (armhf)
@@ -131,7 +131,7 @@ sudo apt-get install libboolean-perl libdevel-repl-perl libnet-twitter-perl libx
 
 ```bash
 cpan App::cpanminus
-cpanm Catmandu
+cpanm Catmandu Catmandu::MARC
 ```
 
 ### OSX
