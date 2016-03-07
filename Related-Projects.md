@@ -15,6 +15,8 @@ Here we provide a list of related projects that also provide library data proces
 * [csvkit](https://csvkit.readthedocs.org/en/0.9.1/) - Csvkit is a suite of utilities for converting to and working with CSV, the king of tabular file formats.
 * [TARQL](https://github.com/tarql/tarql/wiki/TARQL-Mapping-Language) - a SPARQL-based data mapping language to convert CSV, XML, JSON to RDF
 * [DNB-Conv-Tools](http://sourceforge.net/projects/dnb-conv-tools/?source=navbar) - Java conversion tools for MARC, ONIX, MAB, Pica and others
+* [pymarc](https://github.com/edsu/pymarc) - pymarc is a python library for working with bibliographic data encoded in MARC21
+* [MARCgrep.pl](http://en.pusc.it/bib/MARCgrep) - MARCgrep.pl is a Perl script to filter or count bibliographic records based on condition built upon tag name, indicators, subfield, field value (or tag, positions, value for control fields 00x).
 
 ## general frameworks
 * [Akara](http://akara.info/) - Akara is a platform for developing data services available on the Web, using REST architecture. Akara is open source software written in Python and C
