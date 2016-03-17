@@ -1,22 +1,23 @@
 Here we provide a list of related projects that also provide library data processing tools.
 
 ## selected formats
-* easyM2R - https://github.com/cKlee/easyM2R
-* MARCspec - http://cklee.github.io/marc-spec/marc-spec.html (mapping language for MARC)
-* solrmarc - https://code.google.com/p/solrmarc/
-* marc2rdf - https://github.com/digibib/marc2rdf (uses JSON mappings [such as this](https://github.com/digibib/marc2rdf/blob/master/config/templates/mappings.json))
-* marctools - https://github.com/ubleipzig/marctools (various MARC command line utilities)
 * [App::YAML::Filter](https://metacpan.org/release/App-YAML-Filter)
-* MARCEdit - http://marcedit.reeset.net/
-* [MARiMbA](http://mayor2.dia.fi.upm.es/oeg-upm/index.php/en/technologies/228-marimba) -  is a command-line tool, designed with librarians in mind, to transform MARC (MAchine-Readable Cataloging) records to RDF
-* [jq](http://stedolan.github.io/jq/)
 * [Cocoon](http://cocoon.apache.org/2.2/1290_1_1.html) - Apache Cocoon XML pipeline
-* [Librisxl](https://github.com/libris/librisxl/) - Tools for conversion of libris.kb.se data
 * [csvkit](https://csvkit.readthedocs.org/en/0.9.1/) - Csvkit is a suite of utilities for converting to and working with CSV, the king of tabular file formats.
-* [TARQL](https://github.com/tarql/tarql/wiki/TARQL-Mapping-Language) - a SPARQL-based data mapping language to convert CSV, XML, JSON to RDF
 * [DNB-Conv-Tools](http://sourceforge.net/projects/dnb-conv-tools/?source=navbar) - Java conversion tools for MARC, ONIX, MAB, Pica and others
-* [pymarc](https://github.com/edsu/pymarc) - pymarc is a python library for working with bibliographic data encoded in MARC21
+* easyM2R - https://github.com/cKlee/easyM2R
+* [jq](http://stedolan.github.io/jq/)
+* [Librisxl](https://github.com/libris/librisxl/) - Tools for conversion of libris.kb.se data
+* [MABLE](https://www.kobv.de/entwicklung/software/mable/) - MABLE+ ist ein Java-gestütztes Software-Tool zur automatischen Daten- und Fehleranalyse von Bibliothekskatalogen.
+* MARCEdit - http://marcedit.reeset.net/
 * [MARCgrep.pl](http://en.pusc.it/bib/MARCgrep) - MARCgrep.pl is a Perl script to filter or count bibliographic records based on condition built upon tag name, indicators, subfield, field value (or tag, positions, value for control fields 00x).
+* marc2rdf - https://github.com/digibib/marc2rdf (uses JSON mappings [such as this](https://github.com/digibib/marc2rdf/blob/master/config/templates/mappings.json))
+* MARCspec - http://cklee.github.io/marc-spec/marc-spec.html (mapping language for MARC)
+* marctools - https://github.com/ubleipzig/marctools (various MARC command line utilities)
+* [MARiMbA](http://mayor2.dia.fi.upm.es/oeg-upm/index.php/en/technologies/228-marimba) -  is a command-line tool, designed with librarians in mind, to transform MARC (MAchine-Readable Cataloging) records to RDF
+* [pymarc](https://github.com/edsu/pymarc) - pymarc is a python library for working with bibliographic data encoded in MARC21
+* solrmarc - https://code.google.com/p/solrmarc/
+* [TARQL](https://github.com/tarql/tarql/wiki/TARQL-Mapping-Language) - a SPARQL-based data mapping language to convert CSV, XML, JSON to RDF
 
 ## general frameworks
 * [Akara](http://akara.info/) - Akara is a platform for developing data services available on the Web, using REST architecture. Akara is open source software written in Python and C
