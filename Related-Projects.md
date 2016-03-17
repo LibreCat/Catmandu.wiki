@@ -9,6 +9,7 @@ Here we provide a list of related projects that also provide library data proces
 * [jq](http://stedolan.github.io/jq/)
 * [Librisxl](https://github.com/libris/librisxl/) - Tools for conversion of libris.kb.se data
 * [MABLE](https://www.kobv.de/entwicklung/software/mable/) - MABLE+ ist ein Java-gestütztes Software-Tool zur automatischen Daten- und Fehleranalyse von Bibliothekskatalogen.
+* [MABTools](http://www.dnb.de/DE/Standardisierung/Formate/MABxml/mabxml_node.html) - MAB tools created by the Deutschen Nationalbibliothek
 * MARCEdit - http://marcedit.reeset.net/
 * [MARCgrep.pl](http://en.pusc.it/bib/MARCgrep) - MARCgrep.pl is a Perl script to filter or count bibliographic records based on condition built upon tag name, indicators, subfield, field value (or tag, positions, value for control fields 00x).
 * marc2rdf - https://github.com/digibib/marc2rdf (uses JSON mappings [such as this](https://github.com/digibib/marc2rdf/blob/master/config/templates/mappings.json))
