@@ -68,7 +68,7 @@ A mailing list is available here: `librecat-dev@mail.librecat.org`
 
 ### Repositories
 
-The official repository is hosted on GitHub at <http://github.com:LibreCat/Catmandu>.
+The official repository is hosted on GitHub at <http://github.com/LibreCat/Catmandu>.
 
 Official developers have write access to this repository, contributors are
 invited to fork the dev branch (!) and submit a pull request, as described 
