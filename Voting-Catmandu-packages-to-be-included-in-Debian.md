@@ -1,4 +1,4 @@
-# Avaliable in Debian
+# Available in Debian
 
 Stable:
 * Catmandu
