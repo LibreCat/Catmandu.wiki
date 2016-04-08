@@ -44,12 +44,15 @@ This page summarizes ideas and plans for additional Catmandu modules with [[Impo
 
 **Catmandu::Fix::Bind::validate**: validate a record inside the Fix language. E.g.
 
-    # This will reject the record if it the resulting fixes create an invalid record
-    do validate(JSONSchema, schemafile.json)
-     fix()
-     fix()
-     fix()
+    unless valid(JSONSchema, schemafile.json)
+      reject()
     end
+
+Could also validate part of the record
+
+    unless valid(JSONSchema, person-schema.json, path: author)
+       ...cleanup author field...
+    end    
 
 **Catmandu::Fix::Lua**: use Lua as efficient and safe (sandboxed) fix language.
 
