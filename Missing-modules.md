@@ -45,7 +45,7 @@ This page summarizes ideas and plans for additional Catmandu modules with [[Impo
 **Catmandu::Fix::Bind::validate**: validate a record inside the Fix language. E.g.
 
     # This will reject the record if it the resulting fixes create an invalid record
-    do validate(JSONSchema)
+    do validate(JSONSchema, schemafile.json)
      fix()
      fix()
      fix()
@@ -57,6 +57,8 @@ This page summarizes ideas and plans for additional Catmandu modules with [[Impo
 
 ### Validators
 
+**Catmandu::Validator::JSONTableSchema**: validate against a [JSON Table Schema](http://dataprotocols.org/json-table-schema/)
+
 **Catmandu::Validator::Entails**: validate by entailed record, as implemented by [Test::JSON::Entails](https://metacpan.org/pod/Test::JSON::Entails)
 
 **Catmandu::Validator::Moose**: validate with a given Moose class [as described here](http://blogs.perl.org/users/samuel_kaufman/2014/05/validating-nested-json-hashes-with-moose.html)
@@ -64,7 +66,3 @@ This page summarizes ideas and plans for additional Catmandu modules with [[Impo
 **Catmandu::Validator::cmd**: validate with an external command (see https://github.com/LibreCat/Catmandu-Fix-cmd/issues/2)
 
 ...
-
-### Combined modules
-
-**Catmandu::Zotero** to use [Zotero Web](https://www.zotero.org/support/dev/web_api/v2/start) as Store and or Importer/Exporter, so Zotero can be used as bibliographic database.
