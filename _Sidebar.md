@@ -3,6 +3,12 @@
 * [Project Homepage](http://librecat.org)
 * [[Introduction]]
 * [[Installation]]
+* [[Concepts]]
 * [[Command line client]]
+* [[Items]]
+* [[Importers]]
+* [[Exporters]]
+* [[Stores]]
+* [[Fixes]]
 * [[Contribution]]
 * [[Cheat Sheets]]
