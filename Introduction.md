@@ -12,7 +12,7 @@ Catmandu has the following features, one can:
 
 ### Where do we use it?
 
-Catmandu is used in the [[LibreCat]] project for several applications.
+Catmandu is used in the [[LibreCat]] project for build institutional repositories and the creation of search engines. For a overview of use-cases see our [Homepage](http://librecat.org/use-cases.html).
 
 We have more than 60 Catmandu projects available at [GitHub LibreCat](https://github.com/organizations/LibreCat).
 
