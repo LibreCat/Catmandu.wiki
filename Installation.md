@@ -1,6 +1,6 @@
 To get Catmandu running on your system you need to download and install at least the CPAN [Catmandu](https://metacpan.org/pod/Catmandu) module. Additional modules add support for more input and output formats, databases, and processing options.
 
-To install all modules select at least Catmandu (and probably Catmandu::MARC)
+To install Catmandu modules select at least Catmandu (and probably Catmandu::MARC, Catmandu::OAI, Catmandu::RDF, Catmandu::XLS)
 
 ```bash
 $ cpanm Catmandu Catmandu::MARC
