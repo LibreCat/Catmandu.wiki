@@ -18,7 +18,7 @@ colors
 ARRAY(0x7f8885a16a50)
 ```
 
-The is an _ARRAY_ output, indicating that the colors field is nested. To fix this a transformation needs to be provided:
+The is an _ARRAY_ output, indicating that the colors field is nested. To fix this, a transformation needs to be provided:
 
 ```bash
 $ echo '{"colors":["red","green","blue"]}' | catmandu convert JSON to CSV --fix 'join_field(colors,",")'
