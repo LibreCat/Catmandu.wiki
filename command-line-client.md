@@ -116,3 +116,40 @@ Some database support a query syntax to query for records to be exported. For in
 ```bash
 $ catmandu export MongoDB --database_name marc_data --query '{"year": "1971"}'
 ```
+
+#### convert
+It is often handy to store the configuration options of importers, exporter and stores into a file. This allows you to create shorter easier commands. To do this a file 'catmandu.yml' needs to be created in your working directory with content like:
+
+```yaml
+---
+importer:
+  ghent:
+     package: OAI
+     options:
+        url: http://biblio.ugent.be
+        set: public
+store:
+  ghentdb:
+     package: MongoDB
+     options:
+        database_name: oai_data
+
+```
+
+When this file is available, an OAI-PMH harvest could be done with the shortened command:
+
+```bash
+$ catmandu convert ghent
+```
+
+To store the _ghent_ OAI-PMH import into the MongoDB database, one could write:
+
+```bash
+$ catmandu import ghent to ghentdb
+```
+
+To extract the data from the database, one can write:
+
+```bash
+$ catmandu export ghentdb
+```
