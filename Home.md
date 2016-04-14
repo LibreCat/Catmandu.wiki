@@ -33,12 +33,3 @@ A full HTML version of this documentation is also available at <http://librecat.
     * [[Cookbook]]
 * [[Related Projects]]
 
-----
-
-*Where to go from here?*
-
-* [Install](installation) the software!
-* Or try the [online demo](http://demo.librecat.org/)
-* Look a [presentation](files/presentation3.pdf)
-* Use the [[cheat sheets]]
-
