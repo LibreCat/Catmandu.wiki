@@ -20,6 +20,13 @@ sudo apt-get update
 sudo apt-get install libcatmandu*-perl
 ```
 
+Alternatively, you can build newest Catmandu and dependencies from source:
+```bash
+sudo apt-get update
+sudo apt-get install cpanminus build-essential libexpat1-dev libssl-dev libxml2-dev libxslt1-dev libgdbm-dev
+cpanm Catmandu Catmandu::MARC
+```
+
 Alternatively, you can build newest Catmandu as unofficial packages, using most possible official packages:
 ```bash
 sudo apt update
@@ -57,13 +64,6 @@ cpan2deb --recursive --vcs '' Task::Catmandu
 sudo apt install 'libcatmandu-*'
 sudo dpkg -i libcatmandu-twitter-perl_*.deb
 sudo dpkg -i ~/.cpan/build/libcatmandu-*-perl_*.deb
-```
-
-Alternatively, you can build newest Catmandu and dependencies from source:
-```bash
-sudo apt-get update
-sudo apt-get install cpanminus build-essential libexpat1-dev libssl-dev libxml2-dev libxslt1-dev libgdbm-dev
-cpanm Catmandu Catmandu::MARC
 ```
 
 ### Ubuntu Server 12.04.4 LTS
