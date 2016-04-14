@@ -125,7 +125,7 @@ my.*.colors.*
 
 The above above can be used when the _my_ field contains a list which contains a _color_ field which contains again a list of data. E.g.
 
-```
+```yaml
 ---
 my:
  - colors:
