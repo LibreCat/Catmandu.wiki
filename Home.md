@@ -23,13 +23,6 @@ A full HTML version of this documentation is also available at <http://librecat.
     * [[Fix packages]]
     * [[Fixes Cheat Sheet]]
     * [[Fix script example|Example Fix Script]]
-* Extended features
-    * [[Validators]]
-    * [[Binds]]
-    * [[Plugins]]
-* Beyond Catmandu
-    * [[Dancer & Catmandu]]
-    * [[Missing modules]]
 * [[Contribution]]
     * [[Development Setup]]
     * [[Coding guidelines]]
