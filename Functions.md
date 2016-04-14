@@ -39,4 +39,4 @@ append(title,"abc")
 replace_all(title,"a","AB")
 ```
 
-In the example above all transformations on the field _title_ will be executed in the order given.
+In the example above all transformations on the field _title_ will be executed in the order give: first upcasing all characters, then appending "abc", then replacing all "a"-s by "AB"-s.
