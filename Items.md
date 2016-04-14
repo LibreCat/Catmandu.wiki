@@ -38,4 +38,4 @@ To see the internal representation of a MARC file in Catmandu, transform it for 
 $ catmandu convert MARC to YAML < data.mrc
 ```
 
-One will see that a MARC record is treated as and array of arrays for each item.
+One will see that a MARC record is treated as an array of arrays for each item.
