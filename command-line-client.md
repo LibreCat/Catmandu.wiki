@@ -117,7 +117,7 @@ Some database support a query syntax to query for records to be exported. For in
 $ catmandu export MongoDB --database_name marc_data --query '{"year": "1971"}'
 ```
 
-#### convert
+#### configuration
 It is often handy to store the configuration options of importers, exporter and stores into a file. This allows you to create shorter easier commands. To do this a file 'catmandu.yml' needs to be created in your working directory with content like:
 
 ```yaml
