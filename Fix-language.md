@@ -1,196 +1,118 @@
 Catmandu comes with a small domain specific language for manipulation of data
-[[items]]. The fix language consists of
+[[items]] called **Fix**. The **Fix** consists of
 
 * *paths* to refer to particular parts of an item
 * *functions* to manipulate (parts of) an item
-* *conditionals* to control when to apply which fix functions
-* *[[binds]]* to manipulate the execution of fix functions
+* *selectors* to manipulate which items end up in the end result
+* *conditionals* to control when to apply which Fix functions
+* *binds* to manipulate the execution of Fix functions
+* *comments* to provide documentation in the Fix script
 
-The formal fix language grammar is defined in module
-[Catmandu::Fix](https://metacpan.org/pod/Catmandu::Fix).
+The formal fix language grammar is defined in module [Catmandu::Fix](https://metacpan.org/pod/Catmandu::Fix).
+The [[Fixes Cheat Sheet]] contains a condense summary of the functionality of fix language.
 
-The [[Fixes Cheat Sheet]] contains a condense summary of the fix language.
+#### Paths
 
-## Path
+Almost any transformation on a Catmandu item contains a path to the part of the item that needs to be changed.
+To upcase the _title_ field in an item the Fix _upcase_ need to be used:
 
-```bash
-# Remove field test in a deeply nested hash
-remove_field('foo.bar.test')
-
-# Remove field test in a deeply nested array 'bar'
-remove_field('foo.bar.3.test')
-
-# Special path elements
-*         - a wildcard 
-$append   - Add a new item at the end of an array
-$prepend  - Add a new item at the start of an array
-$first    - Syntactic sugar for index '0' (the head of the array)
-$last     - Syntactic sugar for index '-1' (the tail of the array)
-
-# E.g.
-remove_field('foo.bar.*') # remove all the elements of 'bar'
-remove_field('foo.bar.$first') # remove the first element of 'bar'
-remove_field('foo.bar.$last') # remove the last element of 'bar'
+```
+upcase(title)
 ```
 
-## Modifying fields
+A field can be nested in **key-value-pairs** (objects). To access the field deep in a key-value-pair, the **dot-notation**
+should be used:
 
-```bash
-# Add a new field
-add_field('name','Smith')  # {name => 'Smith'}
+```
+upcase(my.deep.nested.title)
+``` 
 
-# Change a value
-set_field('name','Doe')  # {name => 'Doe'}
+If a part of an item contains a **list** of fields than an **index-notation** should be used. Use index 0 to point to the first item in a list, index 1 to point to the second item in a list, index 3 to the third, etc, etc.
 
-# Extract a substring from the value
-substring('name',0,3)  # {name => 'Mr.'}   
+```
+upcase(my.data.2.title)  # title is the 3 item in the my.data list
+``` 
 
-
-# {format => 'print'}                    
-# Copy field
-copy_field('format','dc.format')
-
-# Delete field
-remove_field('format')
-
-# Move field
-move_field('format','dc.format')
-
-# Delete every field except named field
-retain_field('dc.format')
-
-
-# {ddc => ['000', '004', '600']}
-# Join elements of a field
-join_field('ddc',',')  # {ddc => '001,004,600'}
-
-# Split string to array
-split_field('ddc', ',')  # {ddc => ['000', '004', '600']}
-
-# Count elements in array
-count('ddc')  # 3
+For example, given this YAML input:
+```yaml
+___
+title: My Little Pony
+my:
+ colors:
+   - red
+   - green
+   - blue
+ nested:
+     a:
+      b:
+       c: Hoi!
 ```
 
-## Strings
+The value 'My Little Pony' can be accessed using the path:
 
-```bash
-# Append to a value
-append('name', ', John')  # {name => 'Doe, John'}
-
-# Prepend to a value
-prepend('name', ', Mr. ')  # {name => 'Mr. Doe, John'}
-
-# {format => 'marc'}
-# Capitalize a value
-capitalize('format')  # {format => 'Marc'}
-
-# Uppercase a value
-upcase('format')  # {format => 'MARC'}
-
-# Downcase a value
-downcase('format')  # {format => 'marc'}   
-
-# {foo => '   abc   '}
-# Trim whitespace
-trim('foo')  # {foo => 'abc'}
-trim('foo', 'whitespace')  # {foo => 'abc'};
-
-# trim non-word characters
-# {foo => '   abc  / : .'}
-trim('foo', 'nonword')  # {foo => 'abc'};
+```
+title
 ```
 
-## Search and replace
+The value 'green' can be accessed using the path:
 
-```bash
-# {format => 'MAB'}
-# Search and replace using regex expressions
-# Replace characters in string
-replace_all('format', 'a', 'x')  # {format => 'MxB'}    
-
-# {id => ['123-4', '567-X']}
-# Search and replace in array
-replace_all('identifier.*', '-[0-9xX]$', '') # {id => ['123', '567']}
+```
+my.colors.1 
 ```
 
-## Lookup
+The value 'Hoi!' can be accessed using the path:
 
-```bash
-# lookup value of 'ddc' in dict.csv and 
-# replace the value or set it to '000'
-lookup('ddc', 'dict.csv', -default=>'000')
-
-# lookup value of 'ddc' in dict.csv and 
-# replace the value or delete nothing found
-lookup('ddc', 'dict.csv', -delete=>'1')   
-
-# lookup value of 'ddc' in MongoDB and
-# replace it with the data found
-lookup_in_store('ddc', 'MongoDB', -database_name => 'lookups') 
-lookup_in_store('ddc', 'MongoDB', -delete => 1)
+```
+my.nested.a.b.c  
 ```
 
-## Conditionals
+#####Wildcards
+Wildcards are used to point to relative positions or many positions in a list. 
 
-```bash
-# set value of field 'ddc' to 'Informatik' 
-# if field 'ddc' has the value '004'
-if any_match('ddc', '004')
-  set_field('ddc', 'Informatik')
-end
+To point to the **first item** in a list (e.g. the value 'red' in the example above) the wildcard _$first_ can be used:
 
-# inverted
-unless any_match('ddc', '000')
-  lookup('ddc', 'dict.csv',  -delete=>'1')
-end
-
-# lookup 'ddc' value in dict.csv
-if exists('ddc')
-  lookup('ddc', 'dict.csv',  -delete=>'1')
-end
-
-# inverted
-unless exists('ddc')
-  add_field('ddc', '000')
-end
+```
+my.colors.$first 
 ```
 
-## Helper fixes
+To point to the **last item** in a list (e.g. the value 'blue' in the example above) the wildcard _$last_ can be used:
 
-```bash
-# Collapse deep nested hash to a flat hash
-collapse()
-
-# Expand flat hash to deep nested hash
-expand()               
-
-# Clone the perl hash and work on the clone
-clone()
-
-# Reject all items from from the output
-reject()
-
-# Reject all items with have an 'igore_me' field
-reject exists(ignore_me)
-
-# Reject all items with have a 'ignore' field with value 'true'
-reject all_match(ignore,true)
-
-# Select all items 
-select()
-
-# Select only those items that have an 'include_me' field
-select exists(include_me)
-
-# Select only those items that have an 'include' field with value 'true'
-select all_match(include,true)
+```
+my.colors.$last 
 ```
 
-## External programs
+In some cases, one needs to point to a position **before the first item** in a list. For instance, add a new field before the color 'red' in our example above, the wildcard '$prepend' should be used:
 
-```bash
-# Use an external program that can read JSON 
-# from stdin and write JSON to stdout
-cmd("java MyClass")
+```
+my.colors.$prepend
+```
 
+This wildcard be used in the functions like **set_field**:
+
+```
+set_field(my.colors.$prepend,'pink')
+```
+
+To add a new field add the end of a list (after the color 'blue'), the wildcard '$append' should be used:
+
+```
+my.colors.$append
+```
+
+As in:
+
+```
+set_field(my.colors.$append,'yellow')
+```
+
+The **star notation** is used to point to **all** the items in a list:
+
+```
+my.colors.*
+```
+
+To upcase all the colors use:
+
+```
+upcase(my.colors.*)
 ```
