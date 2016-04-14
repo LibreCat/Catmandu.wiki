@@ -155,4 +155,4 @@ $ catmandu export ghentdb
 ```
 
 #### Next
-See the [[Command-line-client-Cheat-Sheet]] for more examples of command line commands.
+See the [[Command line client Cheat Sheet]] for more examples of command line commands.
