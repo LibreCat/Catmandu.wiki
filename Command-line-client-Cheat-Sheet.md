@@ -43,10 +43,8 @@ This cheat sheet summarizes the [[command line client]] capabilities.
 
 ### Configuration
 
-See [[Configuration]] for details.
-
 ```bash
- $ cat catmandu.yml
+$ cat catmandu.yml
 ---
 store:
   test1:
@@ -62,16 +60,16 @@ store:
    options:
     url: http://localhost:8983/solr
 
-  $ catmandu import JSON to test1 < records.json # Mongo
-  $ catmandu import MARC to test2 < records.mrc  # ElasticSearch
-  $ catmandu import YAML to test3 < records.yaml # Solr
-  $ catmandu export test1 to JSON                # Mongo
-  $ catmandu export test2 to JSON                # ElasticSearch
-  $ catmandy export test3                        # Solr very lazy JSON is the default exporter and importer
-  $ cat fixes.txt
+$ catmandu import JSON to test1 < records.json # Mongo
+$ catmandu import MARC to test2 < records.mrc  # ElasticSearch
+$ catmandu import YAML to test3 < records.yaml # Solr
+$ catmandu export test1 to JSON                # Mongo
+$ catmandu export test2 to JSON                # ElasticSearch
+$ catmandy export test3                        # Solr
+$ cat fixes.txt
 marc_map("245a","title");
 marc_map("100","author.$append");
 join_field("author",";");
 marc_map("008_/10-13","language");
-  $ catmandu import MARC to test2 --fix fixes.txt
+$ catmandu import MARC to test2 --fix fixes.txt
 ```
