@@ -12,9 +12,3 @@ To better make use of Catmandu is helps to first understand its **core concepts*
 
 **[[Exporters]]** are used to transform items back into JSON, YAML, CSV, Excel or any format you like.
 
-### Extended features
-
-* [[Plugins]]
-* [[Validators]]
-* [[Binds]]
-
