@@ -15,6 +15,10 @@ $ sudo cpanm  Catmandu::Store::MongoDB
 $ sudo cpanm  Catmandu::XLS
 ```
 
+To make full usage of the capabilities of Catmandu, database and search engines such as MongoDB, Elasticsearch, Solr, Postgres, MySQL can be installed on the system with the corresponding Catmandu tools. How to install these database
+on your local system falls outside the scope of this documentation. Please consult the installation guide of the
+database product for more information. For more information on the available Catmandu packages consult our [Distributions](http://librecat.org/distributions.html) list.
+
 Here are some Catmandu installation hints for various platforms.
 
 ### Debian
