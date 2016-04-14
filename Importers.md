@@ -1,4 +1,4 @@
-Importers are Catmandu packages to read data into an application. Catmandu provides importers for MARC, JSON, YAML, CSV, Excel, and many other input formats. One can also import from remote sources for instance via generic protocols such as SPARQL and OAI-PMH. 
+Importers are Catmandu packages to read a specific data format. Catmandu provides importers for MARC, JSON, YAML, CSV, Excel, and many other input formats. One can also import from remote sources for instance via generic protocols such as SPARQL and OAI-PMH. 
 
 The name of a Catmandu importer should be provided as first argument to the **convert** command.
 
