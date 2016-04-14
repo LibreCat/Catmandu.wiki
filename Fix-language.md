@@ -87,7 +87,7 @@ In some cases, one needs to point to a position **before the first item** in a l
 my.colors.$prepend
 ```
 
-This wildcard be used in the functions like **set_field**:
+This wildcard can be used in the functions like **set_field**:
 
 ```
 set_field(my.colors.$prepend,'pink')
