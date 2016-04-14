@@ -1,4 +1,4 @@
-*This page shall explain the basic concepts of Catmandu*
+*This page explains the basic concepts of Catmandu*
 
 To better make use of Catmandu is helps to first understand its **core concepts**: 
 
