@@ -18,7 +18,7 @@ append(title,"-123")
 append(title,'foo bar')
 ```
 
-In case of single quotes all the characters between quotes should be interpreted verbatim. When using double quotes, the values in quotes can be interpreted by some Fix functions.
+In case of single quotes all the characters between quotes will be interpreted verbatim. When using double quotes, the values in quotes can be interpreted by some Fix functions.
 
 ```
 replace_all(title,"My (.*) Pony","Our $1 Fish")   # Replace 'My Little Pony' by 'Our Little Fish'
