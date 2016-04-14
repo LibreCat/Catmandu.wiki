@@ -1,4 +1,4 @@
-Fix function manipulate fields in every item of a Catmandu [[Importer | Importers]]. For instance, using the command below the _title_ field will be upcased for every item in the input list of JSON items.
+Fix functions manipulate fields in every item of a Catmandu [[Importer | Importers]]. For instance, using the command below the _title_ field will be upcased for every item in the input list of JSON items.
 
 ```bash
 $ catmandu convert JSON --fix 'upcase(title)' < data.json
