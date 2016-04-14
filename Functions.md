@@ -60,7 +60,7 @@ authors:
   - DAVE
 ```
 
-The second fix will append "abc" to all others
+The second fix will append "abc" to all authors
 
 ```yaml
 ---
