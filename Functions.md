@@ -1,9 +1,10 @@
-Fix function manipulate fields in every item of a Catmandu [[Importer | Importers]]. For instance with the command below the _title_ field will be upcased for every item in the input JSON array.
+Fix function manipulate fields in every item of a Catmandu [[Importer | Importers]]. For instance, using the command below the _title_ field will be upcased for every item in the input list of JSON items.
 
 ```bash
 $ catmandu convert JSON --fix 'upcase(title)' < data.json
 ```
-Fix functions can have zero or more arguments separated by commas:
+
+Fix functions can have zero or more **arguments** separated by commas:
 
 ```
 vacuum()              # Clean all empty fields in a record
@@ -31,12 +32,12 @@ sort_field(tags, reverse:1)               # Sort the tags field in reverse order
 lookup("title","dict.csv", sep_char:'|',default:'NONE')  # Lookup a title in a CSV file
 ```
 
-Unless specified otherwise (such as in [[Binds]]), Fix function are executed in the order given in the Fix script:
+Unless specified otherwise (such as in [[Binds]]), Fix function are executed in the order given by the Fix script:
 
 ```
-upcase(title)
-append(title,"abc")
-replace_all(title,"a","AB")
+upcase(authors.*)
+append(authors.*,"abc")
+replace_all(authors.*,"a","AB")
 ```
 
-In the example above all transformations on the field _title_ will be executed in the order give: first upcasing all characters, then appending "abc", then replacing all "a"-s by "AB"-s.
+In the example above all transformations on the field _authors_ will be executed in the order give. First all the authors in the item will be upcased. Next, the string "abc" will be appended to all authors in the item. And, at the end all "a"-s in all authors will be replaced by "AB".
