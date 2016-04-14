@@ -17,7 +17,6 @@ A full HTML version of this documentation is also available at <http://librecat.
 * [[Command line client]]
     * [[Configuration]]
     * [[Command line client Cheat Sheet]]
-* [[Iterables]]
 * [[Importers]]
 * [[Exporters]]
 * [[Stores]]
