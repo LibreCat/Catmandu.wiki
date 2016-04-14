@@ -3,7 +3,16 @@ To get Catmandu running on your system you need to download and install at least
 To install Catmandu modules select at least Catmandu (and probably Catmandu::MARC, Catmandu::OAI, Catmandu::RDF, Catmandu::XLS)
 
 ```bash
-$ cpanm Catmandu Catmandu::MARC
+$ sudo cpanm Catmandu Catmandu::MARC
+```
+
+To install extra Catmandu modules at any point in time, the _cpanm_ command needs to be used.
+
+```bash
+$ sudo cpanm  Catmandu::OAI
+$ sudo cpanm  Catmandu::RDF
+$ sudo cpanm  Catmandu::Store::MongoDB
+$ sudo cpanm  Catmandu::XLS
 ```
 
 Here are some Catmandu installation hints for various platforms.
