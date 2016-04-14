@@ -124,7 +124,8 @@ cpanm Catmandu Catmandu::MARC
 Since Raspbian is based on Debian stable, you could follow the [instructions there](#debian). Unfortunately, you will run into timeouts, so it is advisable to install some prerequisites via apt-get first:
 
 ```bash
-sudo apt-get install libboolean-perl libdevel-repl-perl libnet-twitter-perl libxml-easy-perl libxslt1-dev libgdbm-dev
+sudo apt-get install libboolean-perl libdevel-repl-perl libnet-twitter-perl 
+sudo apt-get install libxml-easy-perl libxslt1-dev libgdbm-dev
 ```
 
 ### OpenBSD 53
