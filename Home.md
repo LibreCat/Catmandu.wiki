@@ -20,7 +20,6 @@ A full HTML version of this documentation is also available at <http://librecat.
 * [[Stores]]
 * [[Fixes]]
     * [[Fix language]]
-    * [[Fix packages]]
     * [[Fixes Cheat Sheet]]
     * [[Fix script example|Example Fix Script]]
 * [[Contribution]]
@@ -32,4 +31,5 @@ A full HTML version of this documentation is also available at <http://librecat.
     * [[Fixes Cheat Sheet]]
     * [[Cookbook]]
 * [[Related Projects]]
-
+* [[API]]
+    * [[Fix packages]]
