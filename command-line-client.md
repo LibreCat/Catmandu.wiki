@@ -62,7 +62,7 @@ $ catmandu convert OAI --url http://biblio.ugent.be/oai --set public to YAML --f
 ```
 
 #### import
-The **import** command is used to import data into a database. Catmandu provides support for NOSQL databases such as [[MongoDB | https://metacpan.org/pod/Catmandu::Store::MongoDB]], [[Elasticsearch | https://metacpan.org/pod/Catmandu::Store::ElasticSearch]] and [[CouchDB | https://metacpan.org/pod/Catmandu::Store::CouchDB]] which require no preconfiguration before they can be used. There is also support for relational databases such as Oracle, MySQL and Postgres via [[DBI | https://metacpan.org/pod/Catmandu::Store::DBI]] but they need to be configured first (database tables need to be created first).
+The **import** command is used to import data into a database. Catmandu provides support for NOSQL databases such as [[MongoDB | https://metacpan.org/pod/Catmandu::Store::MongoDB]], [[Elasticsearch | https://metacpan.org/pod/Catmandu::Store::ElasticSearch]] and [[CouchDB | https://metacpan.org/pod/Catmandu::Store::CouchDB]] which require no preconfiguration before they can be used. There is also support for relational databases such as Oracle, MySQL and Postgres via [[DBI | https://metacpan.org/pod/Catmandu::Store::DBI]] or search engines like [[Solr | https://metacpan.org/pod/Catmandu::Store::Solr]] but they need to be configured first (databases, tables, schemas need to be created first).
 
 Importing a JSON document into MongoDB database can be as simple as:
 
@@ -89,3 +89,30 @@ $ catmandu import -v OAI --url http://biblio.ugent.be/oai to MongoDB --database_
 ```
 
 In the example above a copy of the institutional repository of Ghent University was loaded into a MongoDB database. Use the option **-v** to see a progress report.
+
+Before the data is imported a Fix can be applied to extract fields or transform fields before they are stored into the database. For instance, we can extract the publication year from a MARC import and store this as a separate _year_ field:
+
+```bash
+$ catmandu import MARC to MongoDB --database_name marc_data --fix 'marc_map("008/7-10",year)' < data.mrc
+```
+
+#### export
+The **export** command is used to retreive data from a database. See the **import** command above for a list of databases that are supported.
+
+For instance we can export all the MARC records we have imported with this command:
+
+```bash
+$ catmandu export MongoDB --database_name marc_data 
+```
+
+In case we only need the title field from the marc records and want the results in a CSV format we can add some fixes:
+
+```bash
+$ catmandu export MongoDB --database_name marc_data to CSV --fix 'marc_map(245a,title); retain(title)'
+```
+
+Some database support a query syntax to query for records to be exported. For instance, in the example above we extracted the _year_ field form the MARC import. This can be used to only export the records of a particular year:
+
+```bash
+$ catmandu export MongoDB --database_name marc_data --query '{"year": "1971"}'
+```
