@@ -33,7 +33,7 @@ Use the **count** command to show the size of a database.
 $ catmandu count MongoDB --database_name test  
 ```
 
-One important use-case for Catmandu is indexation of data in a search engine such as Solr. To do this, Solr needs to be configured for the fields you want to make searchable. Your data collection can be indexed in the Solr engine by mapping the fields in your data to the fields available in Solr.
+One important use-case for Catmandu is indexation of data in search engines such as Solr. To do this, Solr needs to be configured for the fields you want to make searchable. Your data collection can be indexed in the Solr engine by mapping the fields in your data to the fields available in Solr.
 
 ```bash
 $ catmandu import MARC to Solr --fix marc2solr.fix < data.mrc
