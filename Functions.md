@@ -30,3 +30,13 @@ Some Fix functions accept zero or more **options** which need to be specified as
 sort_field(tags, reverse:1)               # Sort the tags field in reverse order
 lookup("title","dict.csv", sep_char:'|',default:'NONE')  # Lookup a title in a CSV file
 ```
+
+Unless specified otherwise (such as in [[Binds]]), Fix function are executed in the order given in the Fix script:
+
+```
+upcase(title)
+append(title,"abc")
+replace_all(title,"a","AB")
+```
+
+In the example above all transformations on the field _title_ will be executed in the order given.
