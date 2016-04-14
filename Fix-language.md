@@ -7,7 +7,7 @@ Catmandu comes with a small domain specific language for manipulation of data
 * *[[binds]]* to manipulate the execution of fix functions
 
 The formal fix language grammar is defined in module
-[Catmandu::Fix::Parser](https://metacpan.org/pod/Catmandu::Fix).
+[Catmandu::Fix](https://metacpan.org/pod/Catmandu::Fix).
 
 The [[Fixes Cheat Sheet]] contains a condense summary of the fix language.
 
