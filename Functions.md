@@ -32,7 +32,7 @@ sort_field(tags, reverse:1)               # Sort the tags field in reverse order
 lookup("title","dict.csv", sep_char:'|',default:'NONE')  # Lookup a title in a CSV file
 ```
 
-Unless specified otherwise (such as in [[Binds]]), Fix function are executed in the order given by the Fix script:
+Unless specified otherwise (such as in [[Binds]]), Fix function are executed in the **order** given by the Fix script:
 
 ```
 upcase(authors.*)
