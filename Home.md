@@ -11,8 +11,8 @@ A full HTML version of this documentation is also available at <http://librecat.
 ## Table of contents
 
 * [[Introduction]]
-    * [[Installation]]
-    * [[Concepts]]
+* [[Installation]]
+* [[Concepts]]
 * [[Command line client]]
 * [[Items]]
 * [[Importers]]
