@@ -10,5 +10,6 @@
 * [[Exporters]]
 * [[Stores]]
 * [[Fixes]]
+* [[Fix language]]
 * [[Contribution]]
 * [[Cheat Sheets]]
