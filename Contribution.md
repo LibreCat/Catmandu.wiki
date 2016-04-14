@@ -61,6 +61,7 @@ If you find a failing test report or another kind of bug, feel free to report it
 ### Website
 
 The official website is here: <http://librecat.org/>
+A Wordpress blog with hints is available at: <https://librecatproject.wordpress.com/>
 
 ### Mailing Lists
 
