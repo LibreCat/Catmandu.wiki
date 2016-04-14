@@ -40,4 +40,44 @@ append(authors.*,"abc")
 replace_all(authors.*,"a","AB")
 ```
 
-In the example above all transformations on the field _authors_ will be executed in the order give. First all the authors in the item will be upcased. Next, the string "abc" will be appended to all authors in the item. And, at the end all "a"-s in all authors will be replaced by "AB".
+In the example above all transformations on the field _authors_ will be executed in the order given. For example when the field authors contains this list:
+
+```yaml
+---
+authors:
+  - John
+  - Mary
+  - Dave
+```
+
+The first fix will transform this list into:
+
+```yaml
+---
+authors:
+  - JOHN
+  - MARY
+  - DAVE
+```
+
+The second fix will append "abc" to all others
+
+```yaml
+---
+authors:
+  - JOHNabc
+  - MARYabc
+  - DAVEabc
+```
+
+The third fix will replace all "a"-s by "AB"s
+
+```yaml
+---
+authors:
+  - JOHNABbc
+  - MARYABbc
+  - DAVEABbc
+```
+
+In some cases the ordering of transformations of items in a list matters. For instance, you want to first do a sequence of transformation on all first items in a list, then a sequence of transformations on all second items in a list, etc. To change this ordering of Fix functions [[Binds]] need to be used. 
