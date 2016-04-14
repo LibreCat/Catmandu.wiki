@@ -119,15 +119,6 @@ curl -L http://cpanmin.us | perl - App::cpanminus  ## unless you already have cp
 cpanm Catmandu Catmandu::MARC
 ```
 
-### Raspbian GNU/Linux 7 on the Raspberry Pi (armhf)
-
-Since Raspbian is based on Debian stable, you could follow the [instructions there](#debian). Unfortunately, you will run into timeouts, so it is advisable to install some prerequisites via apt-get first:
-
-```bash
-sudo apt-get install libboolean-perl libdevel-repl-perl libnet-twitter-perl 
-sudo apt-get install libxml-easy-perl libxslt1-dev libgdbm-dev
-```
-
 ### OpenBSD 53
 
 ```bash
@@ -170,4 +161,13 @@ Or, in case you want a native install use  **ActivePerl**
 via [ActivePerl](http://www.activestate.com/activeperl/downloads)
 ```bash
 ppm install Catmandu
+```
+
+### Raspbian GNU/Linux 7 on the Raspberry Pi (armhf)
+
+Since Raspbian is based on Debian stable, you could follow the [instructions there](#debian). Unfortunately, you will run into timeouts, so it is advisable to install some prerequisites via apt-get first:
+
+```bash
+sudo apt-get install libboolean-perl libdevel-repl-perl libnet-twitter-perl 
+sudo apt-get install libxml-easy-perl libxslt1-dev libgdbm-dev
 ```
