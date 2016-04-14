@@ -1,4 +1,4 @@
-Fixes can be used for easy data manipulation by non programmers. Using a small [[Fix language]] non-programmers can manipulate data objects. A plain text file of fixes can be created to specify all the data manipulations that need to be executed to 'massage' the data in the desired format.
+**Fixes** can be used for easy data manipulation by non programmers. Using a small [[Fix language]] non-programmers can manipulate data objects. A plain text file of fixes can be created to specify all the data manipulations that need to be executed to 'massage' the data in the desired format.
 
 As an example we will import data from a MARC file and change some metadata fields using Fix functions. 
 
