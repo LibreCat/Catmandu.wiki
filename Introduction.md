@@ -32,14 +32,3 @@ As programmers, we would like to reuse our code and algorithms as easy as possib
 
 In the past it was a nuisance to create database schemas and indexes to store and search your data. Certainly in institutional repositories this can be a ongoing job for a programmer because the metadata schemas are not fixed in time. Any new report will require you to add new data fields and new relations for which you need to change your database schema. With the introduction of schemaless databases the storage of complex records is really easy. With our _ElasticSearch_ Store we even can provide you a CQL style query language for retrieval.
 
-### Before you start
-
-See [[Installation]] for installation and [[Concepts]] for basic terms.
-
-
----
-
-* If you like to learn more about these commands, then proceed to the chapter about the [[command line client]].
-* If you need to cleanup your data, then proceed to the chapter about the [[Fixes]].
-* If you are interested in writing web applications, then please proceed to the chapter about [[Dancer & Catmandu]].
-* Or, follow our [advent calendar](http://librecatproject.wordpress.com)
