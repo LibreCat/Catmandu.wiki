@@ -6,9 +6,13 @@ To better make use of Catmandu is helps to first understand its **core concepts*
 
 **[[Importers]]** are used to read items. There are importers for MARC, JSON, YAML, CSV, Excel, and many other input formats. One can also import from remote sources such as SPARQL, Atom and OAI-PMH endpoints.
 
-**[[Fixes]]** transforms items, transform the data into any format you like. See [[Fix language]] and [[Fix packages]] for details.
+**[[Exporters]]** are used to transform items back into JSON, YAML, CSV, Excel or any format you like.
 
 **[[Stores]]** are database to store your data. With database such MongoDB and ElasticSearch it becomes really, really easy to store quite complicated, deeply nested, items. 
 
-**[[Exporters]]** are used to transform items back into JSON, YAML, CSV, Excel or any format you like.
+**[[Fixes]]** transforms items, transform the data into any format you like. See [[Fix language]] and [[Fix packages]] for details.
+
+
+
+
 
