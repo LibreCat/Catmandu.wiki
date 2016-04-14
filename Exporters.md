@@ -71,7 +71,7 @@ will produce:
 </colors>
 ```
 
-Consult the manual pages of catmandu to see the various output options:
+Consult the manual pages of catmandu to see the output options of the different Exporters:
 
 ```bash
 $ catmandu help export JSON
