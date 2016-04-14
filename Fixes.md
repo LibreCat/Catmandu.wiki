@@ -2,7 +2,7 @@
 
 To introduce the capabilities of Fix, an example will be provided below to extract data from a MARC input.
 
-First, make sure that Catmandu::MARC is installed the system.
+First, make sure that Catmandu::MARC is installed on your system.
 
      $ sudo cpanm Catmandu::MARC
 
