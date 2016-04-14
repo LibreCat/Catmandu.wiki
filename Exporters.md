@@ -36,6 +36,41 @@ $ catmandu convert MARC to JSON --line_delimited 1 < data.mrc
 $ catmandu convert MARC to JSON --pretty 1 < data.mrc
 ```
 
+The [Catmandu::Template](https://metacpan.org/pod/Catmandu::Template) package can be used to generate any type
+of structured output given an input using the [Template Toolkit](http://template-toolkit.org/) language.
+
+For instance, to create a JSON array of colors an _echo_ command can used on Linux:
+
+```bash
+$ echo '{"colors":["red","green","blue"]}'
+```
+
+To transform this JSON into XML, the Template exporter can be used with a template file as a command line argument:
+
+```bash
+$ echo '{"colors":["red","green","blue"]}' | catmandu convert JSON to Template --template `pwd`/xml.tt
+``` 
+
+and _xml.tt_ like:
+
+```bash
+<colors>
+[% FOREACH c IN colors %]
+  <color>[% c %]</color>
+[% END %]
+</colors>
+```
+
+will produce:
+
+```bash
+<colors>
+  <color>red</color>
+  <color>green</color>
+  <color>blue</color>
+</colors>
+```
+
 Consult the manual pages of catmandu to see the various output options:
 
 ```bash
