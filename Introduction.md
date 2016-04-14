@@ -1,4 +1,4 @@
-**Catmandu** is a data processing toolkit developed as part of the [[LibreCat]] project. Catmandu provides a [[command line client]] and a suite of Perl modules to ease the import, storage, retrieval, export and transformation of data.
+**Catmandu** is a data processing toolkit developed as part of the [[LibreCat]] project. Catmandu provides a [[command line client]] and a suite of modules to ease the import, storage, retrieval, export and transformation of data.
 
 With Catmandu we want to make it easier to extract, transform data such as: JSON, YAML, CSV, MARC, MAB, OAI-PMH, Z39.50, SRU, RDF and much more. Using small transformation language called [[Fix language]], we want to ease the communication between domain specialists and programmers how data should be transformed.
 
