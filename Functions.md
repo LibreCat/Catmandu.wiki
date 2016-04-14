@@ -81,3 +81,5 @@ authors:
 ```
 
 In some cases the ordering of transformations of items in a list matters. For instance, you want to first do a sequence of transformation on all first items in a list, then a sequence of transformations on all second items in a list, etc. To change this ordering of Fix functions [[Binds]] need to be used. 
+
+For a nearly complete list of functions currently available in Catmandu, take a look at the [[Fixes Cheat Sheet]].
