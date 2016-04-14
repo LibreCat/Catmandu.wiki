@@ -1,11 +1,12 @@
-**Catmandu** is a data processing toolkit developed as part of the [[LibreCat]] project. Catmandu provides a [[command line client]] and a suite of modules to ease the import, storage, retrieval, export and transformation of data.
+**Catmandu** is a command line tool to access and convert data from your digital library, research services or any other open data sets. The toolkit was originally developed as part of the [[LibreCat]] project and attracts now an international development team with many participating institutions.
 
-With Catmandu we want to make it easier to extract, transform data such as: JSON, YAML, CSV, MARC, MAB, OAI-PMH, Z39.50, SRU, RDF and much more. Using small transformation language called [[Fix language]], we want to ease the communication between domain specialists and programmers how data should be transformed.
+Catmandu has the following features, one can:
 
-Combine Catmandu modules with web application frameworks such as [PSGI/Plack](http://plackperl.org/) document stores such as [MongoDB](http://www.mongodb.org/) and full text indexes as [ElasticSearch](http://www.elasticsearch.com) to create a rapid development environment for digital library services such as institutional repositories and search engines.
-
-In other words, Catmandu facilitates processing of open data, big data, data science, data journalism, and other buzzwords!
-
+* download data via protocols such as OAI-PMH, SRU, SPARQL and Linked Data Fragments. 
+* convert formats library format such as MARC, MODS, Dublin Core and but also others like JSON, YAML, XML, Excel and many more. 
+* generate RDF and speak the Semantic Web. 
+* index data into databases such as Solr, Elasticsearch and MongoDB. 
+* use a simple [[Fix language]] to convert metadata into any format you like.
 
 ## Overview
 
