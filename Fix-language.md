@@ -27,10 +27,10 @@ should be used:
 upcase(my.deep.nested.title)
 ``` 
 
-If a part of an item contains a **list** of fields than an **index-notation** should be used. Use index 0 to point to the first item in a list, index 1 to point to the second item in a list, index 3 to the third, etc, etc.
+If a part of an item contains a **list** of fields than the **index-notation** should be used. Use index 0 to point to the first item in a list, index 1 to point to the second item in a list, index 3 to the third, etc, etc.
 
 ```
-upcase(my.data.2.title)  # title is the 3 item in the my.data list
+upcase(my.data.2.title)  # upcase the title of the 3rd item in the my.data list
 ``` 
 
 For example, given this YAML input:
@@ -116,3 +116,11 @@ To upcase all the colors use:
 ```
 upcase(my.colors.*)
 ```
+
+When list are nested inside lists, then wildcards can also be nested:
+
+```
+my.*.colors.*
+```
+
+In the path above the _my_ field contains a list which contains a _color_ field which contains again a list of data.
