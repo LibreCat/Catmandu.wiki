@@ -1,7 +1,7 @@
 Most of the Catmandu processing doesn't require you to write any code. With our command line tools you can store data files into databases, index your data, export data in various formats and provide basic data cleanup operations.
 
 #### convert
-For example, to extract all titles from a MARC record one can write
+The **convert** command is used to transfrom one format to another, or to download data from the Internet. For example, to extract all titles from a MARC record one can write
 
 ```bash
 $ catmandu convert MARC to CSV --fix 'marc_map(245a,title); retain(title)' < data.mrc
@@ -58,5 +58,34 @@ $ catmandu convert OAI --url http://biblio.ugent.be/oai to CSV --fix 'retain(_id
 Or a YAML file with all titles:
 
 ```bash
-catmandu convert OAI --url http://biblio.ugent.be/oai --set public to YAML --fix 'retain(title)'
+$ catmandu convert OAI --url http://biblio.ugent.be/oai --set public to YAML --fix 'retain(title)'
 ```
+
+#### import
+The **import** command is used to import data into a database. Catmandu provides support for NOSQL databases such as [[MongoDB | https://metacpan.org/pod/Catmandu::Store::MongoDB]], [[Elasticsearch | https://metacpan.org/pod/Catmandu::Store::ElasticSearch]] and [[CouchDB | https://metacpan.org/pod/Catmandu::Store::CouchDB]] which require no preconfiguration before they can be used. There is also support for relational databases such as Oracle, MySQL and Postgres via [[DBI | https://metacpan.org/pod/Catmandu::Store::DBI]] but they need to be configured first (database tables need to be created first).
+
+Importing a JSON document into MongoDB database can be as simple as:
+
+```bash
+$ catmandu import JSON  to MongoDB --database_name bibliography < books.json
+```
+
+Importing into a database can be done for every format that is supported by Catmandu. For instance, MARC can be imported with this command:
+
+```bash
+$ catmandu import MARC to MongoDB --database_name marc_data < data.mrc
+```
+
+Or, XLS
+
+```bash
+$ catmandu import XLS to MongoDB --database_name my_xls_data < data.xls
+```
+
+Even a download from a website can be directly stored into a database.
+
+```bash
+$ catmandu import -v OAI --url http://biblio.ugent.be/oai to MongoDB --database_name oai_data
+```
+
+In the example above a copy of the institutional repository of Ghent University was loaded into a MongoDB database. Use the option **-v** to see a progress report.
