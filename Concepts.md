@@ -2,9 +2,9 @@
 
 To better make use of Catmandu is helps to first understand its **core concepts**: 
 
-**[[Items]]** are the basic unit of data processing in Catmandu. Items may be read, stored, and accessed in many forms. An item can be a MARC record or a RDF triple or one row in an Excel file.
+**[[Items]]** are the basic unit of data processing in Catmandu. Items can be read, stored, and accessed in many formats. An item can be a MARC record or a RDF triple or one row in an Excel file.
 
-**[[Importers]]** are Catmandu packages that can read items. There importers for MARC, JSON, YAML, CSV, Excel, and many other input formats. One can also import from remote sources, for instance, via Atom and OAI-PMH endpoints.
+**[[Importers]]** are used to read items. There are importers for MARC, JSON, YAML, CSV, Excel, and many other input formats. One can also import from remote sources such as SPARQL, Atom and OAI-PMH endpoints.
 
 **[[Fixes]]** transforms items, transform the data into any format you like. See [[Fix language]] and [[Fix packages]] for details.
 
