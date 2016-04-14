@@ -1,34 +1,42 @@
-Importers are Catmandu packages to read data into an application. We provide importers for MARC, JSON, YAML, CSV, Excel, and other input formats. One can also import from remote sources for instance via generic protocols Atom and OAI-PMH endpoints. We also provide importers for different sources as arXiv.org, eurpopmc.org, inspirehet.net or crossref.org. For writing data see [[Exporters]].
+Importers are Catmandu packages to read data into an application. Catmandu provides importers for MARC, JSON, YAML, CSV, Excel, and many other input formats. One can also import from remote sources for instance via generic protocols such as SPARQL and OAI-PMH. 
 
-As an example, lets create a Perl script to read a YAML file containing an array of values. We use the `each` function to loop through all the items
+The name of a Catmandu importer should be provided as first argument to the **convert** command.
 
-```perl
-use Catmandu qw(importer);
-my $importer = importer('YAML', file => "./test.yaml");
+Read JSON input:
 
-my $count = $importer->each(sub {
-    my $obj = shift;
-    # .. your code ..
-});
-
-print "Read: $count YAML items\n";
+```bash
+$ catmandu convert JSON
 ```
 
-Running this script using this [test.yaml](files/test.yaml) file you should see as output
+Read YAML input
 
-    Read: 3 YAML items
+```bash
+$ catmandu convert YAML
+```
 
-Here is an example script to read 10 records from an OAI-PMH endpoint into an application:
+Read MARC input
 
-```perl
-use Catmandu qw(importer);
+```bash
+$ catmandu convert MARC
+```
 
-my $importer = importer('OAI', url => 'http://biblio.ugent.be/oai');
+Importer can accept options to be configured. For instance, the MARC importer can read in USMARC, MicroLIF, MARCMake, MARC-in-JSON, MARCXML and Aleph Sequential if the correct _type_ argument is provided
 
-my $count = $importer->take(10)->each(sub {
-   my $obj = shift;
-   # .. your code ..
-});
+Read MARC-XML input
 
-print "Read sample of $count OAI items\n";
+```bash
+$ catmandu convert MARC --type XML < marc.xml
+```
+
+Read Aleph sequential input
+
+```bash
+$ catmandu convert MARC --type ALEPHEQ < marc.txt
+```
+
+Read more about the configuration options of importers by reading their manual pages:
+
+```bash
+$ catmandu help import JSON
+$ catmandu help import YAML
 ```
