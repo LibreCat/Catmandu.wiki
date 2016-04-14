@@ -7,7 +7,7 @@
 * [[Concepts]]
 * [[Fix language]]
 * [[Cheat Sheets]]
-* [[Contribution]]
 * [[API]]
+* [[Contribution]]
 * [[Related Projects]]
 
