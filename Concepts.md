@@ -1,5 +1,3 @@
-*This page explains the basic concepts of Catmandu*
-
 To better make use of Catmandu is helps to first understand its **core concepts**: 
 
 **[[Items]]** are the basic unit of data processing in Catmandu. Items can be read, stored, and accessed in many formats. An item can be a MARC record or a RDF triple or one row in an Excel file.
