@@ -123,4 +123,15 @@ When list are nested inside lists, then wildcards can also be nested:
 my.*.colors.*
 ```
 
-In the path above the _my_ field contains a list which contains a _color_ field which contains again a list of data.
+The above above can be used when the _my_ field contains a list which contains a _color_ field which contains again a list of data. E.g.
+
+```
+---
+my:
+ - colors:
+     - red
+     - blue
+ - colors:
+     - yellow
+     - green
+```
