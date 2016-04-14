@@ -11,7 +11,7 @@ upcase(title)         # Upcase the title value
 append(title,"-123")  # Add -123 at the end of the title value 
 ```
 
-The arguments to a Fix function can be **Fix paths** or a **literal string**. Literal string can be quoted with double or single quotes.
+The arguments to a Fix function can be a **Fix path** or a **literal string**. Literal string can be quoted with double or single quotes.
 
 ```
 append(title,"-123")
