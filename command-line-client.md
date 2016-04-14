@@ -153,3 +153,6 @@ To extract the data from the database, one can write:
 ```bash
 $ catmandu export ghentdb
 ```
+
+#### Next
+See the [[Command-line-client-Cheat-Sheet]] for more examples of command line commands.
