@@ -12,8 +12,6 @@ To better make use of Catmandu is helps to first understand its **core concepts*
 
 **[[Exporters]]** are used to transform items back into JSON, YAML, CSV, Excel or any format you like.
 
-**[[Iterables]]** are the bread and butter of Catmandu. Every stream of data, if it comes from Iterators, Fixes or Stores is an iterator. Iterators can be connected to other iterators to make processing chains. With Iterators the memory consumption of your program is low: you can process Gigabytes, Terabytes of input data without ever running out of memory.
-
 ### Extended features
 
 * [[Plugins]]
