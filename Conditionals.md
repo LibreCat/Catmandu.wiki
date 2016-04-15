@@ -1,4 +1,4 @@
-A **Conditional* is executed depending on a boolean condition that can be true or false. For instance, to skip a Catmandu item when the field _error_ exists one would write the conditional _exists_:
+A **Conditional** is executed depending on a boolean condition that can be true or false. For instance, to skip a Catmandu item when the field _error_ exists one would write the conditional _exists_:
 
 ```
 if exists(error)
