@@ -1,4 +1,4 @@
-Using a **Condition** Fix functions are executed depending on a boolean condition that is true or false. For instance, to skip a Catmandu item when the field _error_ exists one would write:
+A **Conditional* is executed depending on a boolean condition that can be true or false. For instance, to skip a Catmandu item when the field _error_ exists one would write the conditional _exists_:
 
 ```
 if exists(error)
@@ -6,7 +6,9 @@ if exists(error)
 end
 ```
 
-A condition contain an _if_ or _unless_ statement a **Conditional** (Fix functions which can be true or false), a _body_ of zero or more Fix functions and an optional _else_ clause:
+### Syntax
+
+A condition contains an _if_ or _unless_ statement a **Conditional** (Fix functions which can be true or false), a _body_ of zero or more Fix functions and an optional _else_ clause:
 
 ```
 if exists(error)
@@ -28,7 +30,7 @@ else
 end
 ```
 
-Here follows some basic fix functions that are implemented in Catmandu:
+Below follows some basic fix functions that are implemented in Catmandu. Check the manual pages of the individual Catmandu extensions for more elaborate Conditionals.
 
 ####all_equal(_path_,_value_)
 
