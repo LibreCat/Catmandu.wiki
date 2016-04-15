@@ -97,3 +97,38 @@ end
 if exists(my.list.0)
 end
 ```
+
+####greater_than(_path_,_number_)
+
+True, when the path exists and the value is greater than a number. When the path points to a list, then all the members need to be greater than the number. False otherwise.
+
+####less_than(_path_,_number_)
+
+True, when the path exists and the value is less than a number. When the path points to a list, then all the members need to be less than the number. False otherwise.
+
+
+####in(_path1_,_path2_)
+
+True, when the values of the first path1 are contained in the values at the second path2. False otherwise.
+
+For instance to check if two paths contain the same values type:
+
+```
+if in(my.title,your.title)
+  set_field(same,1)
+end
+```
+
+To check if a value in one path is contained in a list of an other path type:
+
+```
+if in(my.author,your.authors.*)
+   set_field(known_author,1)
+end
+```
+
+###is_true(_path_)
+True, if the value at path can be evaluated to a boolean true. False otherwise
+
+###is_false(_path_)
+True, if the value at path can be evaluated to a boolean false. False otherwise
