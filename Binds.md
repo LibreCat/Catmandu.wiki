@@ -20,7 +20,7 @@ The first Fix _upcase_ will uppercase all the colors, the second _append_ will a
 
 But what should you do when you want the three Fix functions to operate on each color separately? First _upcase_ on the first color, _append_ on the first color, _copy_field_ on the first color, then again _upcase_ on the second color, _append_ on the second color, etc.
 
-For this type of operation a Bind us needed using the *do notation*:
+For this type of operation a Bind is needed using the *do notation*:
 
 ```
 do list(path:colors.*, var:c)
