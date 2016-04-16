@@ -53,7 +53,7 @@ The value 'Hoi!' can be accessed using the path:
 my.nested.a.b.c  
 ```
 
-#####Wildcards
+###Wildcards
 Wildcards are used to point to relative positions or many positions in a list. 
 
 To point to the **first item** in a list (e.g. the value 'red' in the example above) the wildcard _$first_ can be used:
@@ -122,3 +122,21 @@ my:
      - yellow
      - green
 ```
+
+### MARC, MAB, PICA paths
+For some data formats is can be quite difficult to extract data by the exact position of a field. In data formats such as MARC, one is unsually not interested in a field in the 17th position which contains a subfield in position 3. MARC contains tags and subfields, which can be at any position in the MARC record. 
+
+Specialized Fix functions for MARC, MAB and PICA make it easier to access data by changing the Path syntax. For instance, to copy the 245a field in a MARC record to the _title_ field one can write:
+
+```
+marc_map("245a",title)
+```
+
+In the context of a _marc_map_ Fix the "245a" Path is a **MARC Path** that points to a part of the MARC record. These MARC Paths only work in MARC Fixes (_marc_map_, _marc_add_, _marc_set_, _marc_remove_). It is not possible to use these paths in other Catmandu fix functions:
+
+```
+marc_map("245a",title)            # This will work
+copy_field("246a","other_title")  # This will NOT work
+```
+
+Consult the documentation of the different specialised packages for the Path syntax that can be used.
