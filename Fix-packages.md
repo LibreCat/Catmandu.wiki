@@ -1,4 +1,4 @@
-#### Create a simple Fix package
+#### Create a simple Fix 
 
 The easiest way to create a new 'Fix' is by creating a Perl package in the Catmandu::Fix namespace that has a 'fix' instance method. For example:
 
