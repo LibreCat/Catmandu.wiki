@@ -129,8 +129,8 @@ if in(my.author,your.authors.*)
 end
 ```
 
-###is_true(_path_)
+####is_true(_path_)
 True, if the value at path can be evaluated to a boolean true. False otherwise
 
-###is_false(_path_)
+####is_false(_path_)
 True, if the value at path can be evaluated to a boolean false. False otherwise
