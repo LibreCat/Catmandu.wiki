@@ -6,8 +6,6 @@ if exists(error)
 end
 ```
 
-### Syntax
-
 A condition contains an _if_ or _unless_ statement a **Conditional** (Fix functions which can be true or false), a _body_ of zero or more Fix functions and an optional _else_ clause:
 
 ```
