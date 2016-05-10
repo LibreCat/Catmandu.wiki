@@ -13,7 +13,15 @@ $ catmandu convert MARC to JSON < records.mrc
 $ catmandu convert MARC to YAML < records.mrc
 $ catmandu convert MARC to JSON --pretty 1 < records.mrc
 $ catmandu convert MARC to JSON --fix 'marc_map("245","title");remove_field("record")' < records.mrc
-$ catmandu convert MARC to CSV --fix 'marc_map("245","title"); remove_field("record");' < records.mrc
+$ catmandu convert MARC to CSV --fix myfixes.fix < records.mrc
+$ cat myfixes.fix
+marc_map("245","title")
+remove_field("record")
+$ catmandu convert MARC to CSV --fix myfixes2.fix --var source="Springer" < records.mrc
+$ cat myfixes2.fix
+add_field("source","{{source}")
+marc_map("245","title")
+remove_field("record")
 $ catmandu convert OAI --url http://biblio.ugent.be/oai --set allFtxt to JSON
 $ catmandu convert OAI --url http://biblio.ugent.be/oai --set allFtxt to JSON --fix 'retain_field("title")'
 $ catmandu convert SRU --base http://www.unicat.be/sru --query dna	
