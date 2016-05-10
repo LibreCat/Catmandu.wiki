@@ -255,6 +255,31 @@ if is_false(data.*.has_error)
   add_field(error,no)
 end
 
+# only execute the fixes if the path contains an array
+if is_array(data)
+  upcase(data.0)
+end
+
+# only execute the fixes if the path contains an object (an hash, nested field)
+if is_object(data)
+  add_field(data.ok,yes)
+end
+
+# only execute the fixes if the path contains a number
+if is_number(data)
+  append(data," : is a number")
+end
+
+# only execute the fixes if the path contains a string
+if is_string(data)
+  append(data," : is a string")
+end
+
+# only execute the fixes if the path contains 'null' values
+if is_null(data)
+  set_field(data,"I'm empty!")
+end
+
 # Evaludates true when a marc (sub)field matches a regular expression
 if marc_match('245','My funny title')
   add_field('funny.title','yes')
