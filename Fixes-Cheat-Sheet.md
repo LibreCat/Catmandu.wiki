@@ -67,7 +67,7 @@ paste(my.string,a,b,c,d)                 # my.string: eeny meeny miny moe
 paste(my.string,a,b,c,d,join_char:", ")  # my.string: eeny, meeny, miny, moe
  
 # Paste literal strings with a tilde sign
-paste(my.string,~Hi,a,~how are you?)    # my.string: Hi eeny how are you?
+paste(my.string,~Hi,a,~how are you?)     # my.string: Hi eeny how are you?
 
 # date: "2015-03-07"
 parse_text(date, '(?<year>\d\d\d\d)-(?<month>\d\d)-(?<day>\d\d)')
