@@ -7,8 +7,9 @@ $ catmandu help convert
 
 ### Convert
 
+Convert one data format to another optionally provide a Fix script to transform the data
+
 ```bash
-# Use Catmandu Importers to read data into your environment
 $ catmandu convert MARC to JSON < records.mrc
 $ catmandu convert MARC to YAML < records.mrc
 $ catmandu convert MARC to JSON --pretty 1 < records.mrc
@@ -36,8 +37,9 @@ $ catmandu convert MARC to Template --template `pwd`/test.tt < records.mrc
 
 ### Import/Export
 
+Store data in a (noSQL) database and export it out again 
+
 ```bash
-# Use Catmandu Store to store/retrieve data from a database
 $ catmandu import JSON to MongoDB --database_name mydb --bag data < records.json
 $ catmandu import MARC to MongoDB --database_name mydb --bag data < records.mrc
 $ catmandu import MARC to ElasticSearch --index_name mydb --bag data < records.mrc
@@ -47,6 +49,37 @@ $ catmandu export MongoDB --database_name mydb --bag data to JSON
 $ catmandu export MongoDB --database_name mydb --bag data to JSON --fix 'retain_field("_id")'
 $ catmandu export Solr --url http://localhost:8983/solr to JSON
 $ catmandu export ElasticSearch --index_name mydb to JSON
+```
+
+### Copy
+
+Copy data from one database to another
+
+```bash
+$ catmandu copy MongoDB --database_name items --bag book to ElasticSearch --index_name items --bag book
+```
+
+### Count
+
+Count the number of items in a store
+
+```bash
+$ catmandu count ElasticSearch --index-name shop --bag products --query 'brand:Acme'
+```
+
+### Delete
+
+Delete data from a store
+
+```bash
+# delete items with matching _id
+$ catmandu delete ElasticSearch --index-name items --bag book --id 1234 --id 2345
+
+# delete items matching the query
+$ catmandu delete ElasticSearch --index-name items --bag book --query 'title:"My Rabbit"'
+
+# delete all items
+$ catmandu delete ElasticSearch --index-name items --bag book
 ```
 
 ### Configuration
