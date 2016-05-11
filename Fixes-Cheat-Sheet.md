@@ -142,6 +142,10 @@ from_json('my.field')                      # replace the json field with the par
 
 nothing()                                  # do nothing (used in benchmarking)
 
+# '3%A9' => 'café'
+uri_decode(place)
+# 'café' => '3%A9'
+uri_encode(place)
 
 # Delete all the empty fields
 vacuum()
