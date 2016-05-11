@@ -32,6 +32,12 @@ substring("title",0,1)                     # marc -> m
 prepend("title","die ")                    # marc -> die marc
 append("title"," must die")                # marc -> marc must die
 
+# {author => "tom jones"}  -> {author => "senoj mot"}
+reverse(author)
+ 
+# {numbers => [1,14,2]} -> {numbers => [2,14,1]}
+reverse(numbers)
+
 # replace the value with a formatted (sprintf-like) version
 # e.g. numbers: 
 #         - 41
@@ -146,6 +152,9 @@ nothing()                                  # do nothing (used in benchmarking)
 uri_decode(place)
 # 'café' => '3%A9'
 uri_encode(place)
+
+# Add a new field 'foo' with a random value between 0 and 9
+random(foo, 10)
 
 # Delete all the empty fields
 vacuum()
