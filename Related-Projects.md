@@ -16,6 +16,7 @@ Here we provide a list of related projects that also provide library data proces
 * MARCspec - http://cklee.github.io/marc-spec/marc-spec.html (mapping language for MARC)
 * marctools - https://github.com/ubleipzig/marctools (various MARC command line utilities)
 * [MARiMbA](http://mayor2.dia.fi.upm.es/oeg-upm/index.php/en/technologies/228-marimba) -  is a command-line tool, designed with librarians in mind, to transform MARC (MAchine-Readable Cataloging) records to RDF
+* [miller](https://github.com/johnkerl/miller) - is like sed, awk, cut, join, and sort for name-indexed data such as CSV and tabular JSON
 * [pymarc](https://github.com/edsu/pymarc) - pymarc is a python library for working with bibliographic data encoded in MARC21
 * solrmarc - https://code.google.com/p/solrmarc/
 * [TARQL](https://github.com/tarql/tarql/wiki/TARQL-Mapping-Language) - a SPARQL-based data mapping language to convert CSV, XML, JSON to RDF
