@@ -20,7 +20,15 @@ Read MARC input
 $ catmandu convert MARC
 ```
 
-Importer can accept options to be configured. For instance, the MARC importer can read in USMARC, MicroLIF, MARCMake, MARC-in-JSON, MARCXML and Aleph Sequential if the correct _type_ argument is provided
+The Importer accepts configurable options. The following arguments to the MARC importer are currently supported:
+* `USMARC` (use `ISO` as an alias)
+* `MicroLIF`
+* `MARCMaker`
+* `MiJ` (for MARC-in-JSON)
+* `XML` (for MARCXML)
+* `RAW`
+* `Lint`
+* `ALEPHSEQ`(for Aleph Sequential)
 
 Read MARC-XML input
 
@@ -31,7 +39,7 @@ $ catmandu convert MARC --type XML < marc.xml
 Read Aleph sequential input
 
 ```bash
-$ catmandu convert MARC --type ALEPHEQ < marc.txt
+$ catmandu convert MARC --type ALEPHSEQ < marc.txt
 ```
 
 Read more about the configuration options of importers by reading their manual pages:
