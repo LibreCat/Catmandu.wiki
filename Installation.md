@@ -152,7 +152,8 @@ git clone https://github.com/tokuhirom/Perl-Build.git ~/.plenv/plugins/perl-buil
 # Install a modern Perl
 plenv install 5.22.0
 plenv rehash
-cpan App::cpanminus
+
+brew install cpanm
 # Install catmandu
 cpanm Catmandu Catmandu::MARC
 plenv rehash
