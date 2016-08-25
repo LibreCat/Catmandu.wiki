@@ -41,6 +41,7 @@ Here we provide a list of related projects that also provide library data proces
 * [OpenRefine](http://openrefine.org/) - (formerly Google Refine) a toolkit to work with tabular data.
 * [Petl](https://petl.readthedocs.org/en/latest/) - Python ETL library
 * [Pig](http://pig.apache.org/) - Apache Pig is a platform for analyzing large data sets that consists of a high-level language for expressing data analysis programs, coupled with infrastructure for evaluating these programs.
+* [Ratchet](https://github.com/dailyburn/ratchet) - A library for performing data pipeline / ETL tasks in Go.
 * [REPOX](http://repox.ist.utl.pt/) - Data Aggregation and Interoperability Manager
 * [Samza](http://samza.apache.org/) - Apache Samza is a distributed stream processing framework.
 * [Silk](https://www.assembla.com/wiki/show/silk/Silk_Single_Machine) - The Silk framework provides a declarative language for specifying which types of RDF links should be discovered between data sources as well as which conditions data items must fulfil in order to be interlinked.
