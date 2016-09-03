@@ -1,11 +1,11 @@
 Here we provide a list of related projects that also provide library data processing tools.
 
 ## selected formats
-* [App::YAML::Filter](https://metacpan.org/release/App-YAML-Filter)
 * [Cocoon](http://cocoon.apache.org/2.2/1290_1_1.html) - Apache Cocoon XML pipeline
 * [csvkit](https://csvkit.readthedocs.org/en/0.9.1/) - Csvkit is a suite of utilities for converting to and working with CSV, the king of tabular file formats.
 * [DNB-Conv-Tools](http://sourceforge.net/projects/dnb-conv-tools/?source=navbar) - Java conversion tools for MARC, ONIX, MAB, Pica and others
 * easyM2R - https://github.com/cKlee/easyM2R
+* [ETL-Yertl](https://metacpan.org/release/ETL-Yertl)
 * [jq](http://stedolan.github.io/jq/)
 * [Librisxl](https://github.com/libris/librisxl/) - Tools for conversion of libris.kb.se data
 * [MABLE](https://www.kobv.de/entwicklung/software/mable/) - MABLE+ ist ein Java-gestütztes Software-Tool zur automatischen Daten- und Fehleranalyse von Bibliothekskatalogen.
