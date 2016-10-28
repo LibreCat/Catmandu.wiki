@@ -36,7 +36,7 @@ sudo apt-get install libcatmandu*-perl
 Alternatively, you can build newest Catmandu and dependencies from source:
 ```bash
 sudo apt-get update
-sudo apt-get install cpanminus build-essential libexpat1-dev libssl-dev libxml2-dev libxslt1-dev libgdbm-dev
+sudo apt-get install cpanminus build-essential libexpat1-dev libssl-dev libxml2-dev libxslt1-dev libgdbm-dev libmodule-install-perl
 cpanm Catmandu Catmandu::MARC
 ```
 
