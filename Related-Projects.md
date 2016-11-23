@@ -37,6 +37,7 @@ Here we provide a list of related projects that also provide library data proces
 * [Meresco](https://github.com/seecr?query=meresco) - Under the Meresco name Dutch public institutions share quality software components related to metadata management and search.
 * [metafacture](https://github.com/culturegraph/metafacture-core/wiki) - used in [culturegraph](http://culturegraph.github.io)
 * [Metadata Services Toolkit](https://code.google.com/p/xcmetadataservicestoolkit/) - part of the eXtensible Catalog (XC)
+* [Metadata & Object Repository (MoRe)](http://more.dcu.gr/)
 * [MUPD8](https://github.com/walmartlabs/mupd8) - Data stream processing from Wallmartlabs.
 * [OpenRefine](http://openrefine.org/) - (formerly Google Refine) a toolkit to work with tabular data.
 * [Petl](https://petl.readthedocs.org/en/latest/) - Python ETL library
