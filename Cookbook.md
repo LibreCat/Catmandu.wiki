@@ -170,6 +170,8 @@ As example, this is a skeleton for a 'Foo' Catmandu::Store which requires at lea
     package Catmandu::Store::Foo;
     use Moo;
 
+    use Catmandu::Store::Foo::Bag;
+
     with 'Catmandu::Store';
     
     has 'foo' => (is => 'ro' , required => 1);
