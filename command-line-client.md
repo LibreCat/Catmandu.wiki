@@ -128,11 +128,14 @@ importer:
      options:
         url: http://biblio.ugent.be
         set: public
+        handler: marcxml
+        metadataPrefix: marc21
 store:
   ghentdb:
      package: MongoDB
      options:
         database_name: oai_data
+        default_bag: data
 
 ```
 
