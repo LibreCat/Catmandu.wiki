@@ -78,6 +78,15 @@ sudo apt install 'libcatmandu-*'
 sudo dpkg -i libcatmandu-twitter-perl_*.deb
 sudo dpkg -i ~/.cpan/build/libcatmandu-*-perl_*.deb
 ```
+#### Catmandu::OAI
+
+Alternatively, if you want to install as many packages as possible from the Debian repositories but also to have an additional package like `Catmandu::OAI`, you need to install packages and build just that module (with any dependency which would conflict if installed from the repositories):
+
+```
+sudo apt-get install build-essential libcatmandu*-perl libexpat1-dev libssl-dev libxml2-dev libxslt1-dev libgdbm-dev libmodule-install-perl dh-make-perl liblocal-lib-perl apt-file libtest-fatal-perl libmodule-build-tiny-perl libmoo-perl libmodule-pluggable-perl libcapture-tiny-perl libclass-load-perl libgetopt-long-descriptive-perl libio-tiecombine-perl libstring-rewriteprefix-perl libio-handle-util-perl libtest-simple-perl libtest-needsdisplay-perl libtest-lwp-useragent-perl cpanminus
+sudo cpanm Catmandu::OAI
+```
+(Tested in Debian 8 / Jessie. Compared to the advice above, we add `libtest-simple-perl libtest-needsdisplay-perl libtest-lwp-useragent-perl` and avoid `libhttp-oai-perl` which produces `Installed version (3.27) of HTTP::OAI is not in range '4.03'`.)
 
 ### Ubuntu Server 12.04.4 LTS
 
