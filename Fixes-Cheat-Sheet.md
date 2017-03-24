@@ -9,6 +9,8 @@ add_field("my.name2","nicolas")
 move_field("my.name","your.name")
 copy_field("your.name","your.name2")
 remove_field("your.name")
+# Replace in all the field names in 'foo' all dots into underscores
+rename(foo,"\.","_")
 
 set_array("foo")                           # Create an empty array foo => []
 set_array("foo","a","b","c")               # Create an array with three values foo => ['a','b','c']
@@ -94,6 +96,9 @@ lookup_in_store('title', 'MongoDB', database_name:lookups)  # lookup the (id)-va
                                            # replace it with the data found
 lookup_in_store('title', 'MongoDB', default:'default value' , delete:1) 
 
+# Query a Solr index with the query stored in the 'query' field and overwrite it with all the results
+search_in_store('query','Solr',url:"http://localhost:8983/solr",limit:10)
+
 # Replace the data in foo.bar with an external file or url
 import(foo.bar, JSON, file: "http://foo.com/bar.json", data_path: data.*)
 
@@ -146,6 +151,10 @@ select [condition]                         # Select only those records that matc
 to_json('my.field')                        # convert a value of a field to json
 from_json('my.field')                      # replace the json field with the parsed value
 
+export_to_string('my.field',CSV,sep_char:";")   # convert the value of a field into CSV
+import_from_string('my.field',CSV,sep_char:";") # replace a CSV field with the parsed value
+
+error("eek!")                              # abort the processing and say "eek!"
 nothing()                                  # do nothing (used in benchmarking)
 
 # '3%A9' => 'café'
@@ -293,12 +302,17 @@ if is_null(data)
   set_field(data,"I'm empty!")
 end
 
-# Evaludates true when a marc (sub)field matches a regular expression
+# Evaluates true when a marc (sub)field matches a regular expression
 if marc_match('245','My funny title')
   add_field('funny.title','yes')
 end
 if marc_match('LDR/6','c')
   marc_set('LDR/6','p')
+end
+
+# Evaluates true when the JSON fragment is valid against a JSON Schema
+if valid(data,JSONSchema,schema:myschema.json)
+   ...
 end
 
 ## Binds (needs Catmandu 0.92 or better)
