@@ -208,7 +208,12 @@ include('/path/to/myfixes.txt')
 
 # Send debug messages to a logger
 log('test123')
-log('hello world' , level => 'DEBUG')
+log('hello world' , level: 'DEBUG')
+
+# Boolean AND and OR, need a Condition + 'and'/'or' + a Fix 
+exists(foo) and log('foo exists' , level: INFO)
+exists(foo) or log('foo doesn't exist' , level: INFO)
+valid('', JSONSchema, schema: "my/schema.json") or log('this record is wrong', level: ERROR)
 
 # uppercase the value of field 'foo' if all members of 'oogly' have the value 'doogly'
 if all_match('oogly.*', 'doogly')
