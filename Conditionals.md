@@ -6,7 +6,7 @@ if exists(error)
 end
 ```
 
-A condition contains an _if_ or _unless_ statement a **Conditional** (Fix functions which can be true or false), a _body_ of zero or more Fix functions and an optional _else_ clause:
+A condition contains an _if_ or _unless_ statement a **Conditional** (Fix functions which can be true or false), a _body_ of zero or more Fix functions and an optional _elsif_ or _else_ clause:
 
 ```
 if exists(error)
@@ -23,14 +23,23 @@ end
 ```
 if exists(error)
    # If error exists then do this
+elsif exists(warning)
+   # If warning exists then do this
 else
    # otherwise do this
 end
 ```
 
+Catmandu also supports a limited number of boolean operators:
+
+```
+exist(foo)  and add_field(ok,1)     # only execute add_field() when 'foo' exists
+exists(foo) or  add_field(error,1)  # only execute add_field() when 'foo' doesn't exist
+```
+
 Below follows some basic fix functions that are implemented in Catmandu. Check the manual pages of the individual Catmandu extensions for more elaborate Conditionals.
 
-####all_equal(_path_,_value_)
+#### all_equal(_path_,_value_)
 
 True, when the path exists and is exactly equal to a value. When the path points to a list, then all the list members need to be equal to the value. False otherwise.
 
@@ -44,8 +53,8 @@ if all_equal(animals.*,"cat")
 end
 ```
 
-####any_equal(_path_,_value_)
-
+#### any_equal(_path_,_value_)
+ 
 True, when the path exists and is exactly equal to a value. When the path points to a list, then at least one of the list members need to be equal to the value. False otherwise.
 
 ```
@@ -58,7 +67,7 @@ if any_equal(animals.*,"cat")
 end
 ```
 
-####all_match(_path_,_regex_)
+#### all_match(_path_,_regex_)
 
 True, when the path exists and the value matched the _regex_ regular expression. When the path points to a list, then all the values have to match the regular expression. False otherwise.
 
@@ -72,7 +81,7 @@ if all_match(publishers.*,"Elsevier.*")
 end
 ```
 
-####any_match(_path_,_regex_)
+#### any_match(_path_,_regex_)
 
 True, when the path exists and the value matched the _regex_ regular expression. When the path points to a list, then at least one of the values has to match the regular expression. False otherwise.
 
@@ -86,7 +95,7 @@ if any_match(publishers.*,"Elsevier.*")
 end
 ```
 
-####exists(_path_)
+#### exists(_path_)
 
 True, when the path exists in the Catmandu item. False otherwise.
 
@@ -98,16 +107,16 @@ if exists(my.list.0)
 end
 ```
 
-####greater_than(_path_,_number_)
+#### greater_than(_path_,_number_)
 
 True, when the path exists and the value is greater than a number. When the path points to a list, then all the members need to be greater than the number. False otherwise.
 
-####less_than(_path_,_number_)
+#### less_than(_path_,_number_)
 
 True, when the path exists and the value is less than a number. When the path points to a list, then all the members need to be less than the number. False otherwise.
 
 
-####in(_path1_,_path2_)
+#### in(_path1_,_path2_)
 
 True, when the values of the first path1 are contained in the values at the second path2. False otherwise.
 
@@ -127,8 +136,8 @@ if in(my.author,your.authors.*)
 end
 ```
 
-####is_true(_path_)
+#### is_true(_path_)
 True, if the value at path can be evaluated to a boolean true. False otherwise
 
-####is_false(_path_)
+#### is_false(_path_)
 True, if the value at path can be evaluated to a boolean false. False otherwise
