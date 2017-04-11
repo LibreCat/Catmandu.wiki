@@ -149,6 +149,7 @@ cpanm Catmandu Catmandu::MARC
 ```
 
 ### OSX
+Install XCode from the app store first and homebrew from https://brew.sh
 
 ```bash
 brew install libxml++ libxml2 xml2 libxslt
