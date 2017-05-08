@@ -157,6 +157,18 @@ import_from_string('my.field',CSV,sep_char:";") # replace a CSV field with the p
 error("eek!")                              # abort the processing and say "eek!"
 nothing()                                  # do nothing (used in benchmarking)
 
+# Include fixes from another file
+include('/path/to/myfixes.txt')
+
+# Send debug messages to a logger
+log('test123')
+log('hello world' , level: 'DEBUG')
+
+# Boolean AND and OR, need a Condition + 'and'/'or' + a Fix 
+exists(foo) and log('foo exists' , level: INFO)
+exists(foo) or log('foo doesnt exist' , level: INFO)
+valid('', JSONSchema, schema: "my/schema.json") or log('this record is wrong', level: ERROR)
+
 # '3%A9' => 'café'
 uri_decode(place)
 # 'café' => '3%A9'
@@ -202,18 +214,6 @@ marc_set('100[3]a','Farquhar family.')
 # Map all 650 subjects into an array 
 marc_map('650','subject', join:'###') 
 split_field('subject','###')
-
-# Include fixes from another file
-include('/path/to/myfixes.txt')
-
-# Send debug messages to a logger
-log('test123')
-log('hello world' , level: 'DEBUG')
-
-# Boolean AND and OR, need a Condition + 'and'/'or' + a Fix 
-exists(foo) and log('foo exists' , level: INFO)
-exists(foo) or log('foo doesnt exist' , level: INFO)
-valid('', JSONSchema, schema: "my/schema.json") or log('this record is wrong', level: ERROR)
 
 # uppercase the value of field 'foo' if all members of 'oogly' have the value 'doogly'
 if all_match('oogly.*', 'doogly')
