@@ -36,8 +36,4 @@ end
 if all_match(publisher,'xyz')
    reject()
 end
-
-if any_match(years,2005)
-   select()
-end
 ```
