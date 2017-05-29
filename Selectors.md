@@ -26,7 +26,7 @@ reject all_match(publisher,'xyz')
 select any_match(years,2005)
 ```
 
-In the _if/then/else_ syntax the conditional is written explicitly:
+Using the _if/then/else_ syntax the conditional is written explicitly:
 
 ```
 if exists(error.field)
