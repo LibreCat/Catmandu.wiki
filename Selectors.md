@@ -18,7 +18,7 @@ Selectors are of little use when used in isolation. Most of the time they are co
 $ catmandu MARC to YAML --fix "select marc_match(100a,'.*Tsjechov.*') " < data.mrc
 ```
 
-There are two alternative ways to combine selector with a conditional. In the _guard_ syntax, the conditional is written *after* after the selector:
+There are two alternative ways to combine selector with a conditional. Using the _guard_ syntax, the conditional is written *after* the selector:
 
 ```
 reject exits(error.field)
