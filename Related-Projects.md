@@ -50,5 +50,6 @@ Here we provide a list of related projects that also provide library data proces
 * [Silk](https://www.assembla.com/wiki/show/silk/Silk_Single_Machine) - The Silk framework provides a declarative language for specifying which types of RDF links should be discovered between data sources as well as which conditions data items must fulfil in order to be interlinked.
 * [Spark Streaming](http://spark.apache.org/docs/latest/streaming-programming-guide.html) - Spark Streaming is an extension of the core Spark API that enables scalable, high-throughput, fault-tolerant stream processing of live data streams.
 * [Storm](http://storm.apache.org/) - Apache Storm is a distributed stream processing framework.
+* [Strukt](https://www.freerobotcollective.com/) - The most interactive way to work with all kinds of tabular data
 * [Supplejack](http://digitalnz.github.io/supplejack/about.html) - Supplejack was designed to provide assurance to the quality of data management activities when working at scale.
 * [TeePee](https://github.com/polettix/teepee) - Command line tool to extract data from structures
