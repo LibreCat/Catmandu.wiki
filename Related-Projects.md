@@ -1,4 +1,4 @@
-Here we provide a list of related projects that also provide ETL processing tools.
+Here we provide a list of related projects that also provide ETL/data processing tools.
 
 ## selected formats
 * [Cocoon](http://cocoon.apache.org/2.2/1290_1_1.html) - Apache Cocoon XML pipeline
