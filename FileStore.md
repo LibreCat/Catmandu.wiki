@@ -19,6 +19,16 @@ $ catmandu stream File::Simple --root t/data --bag 1234 --id myfile.txt to /tmp/
 
 From the `File::Simple` store a the file `myfile.txt` is extracted from the Bag with identifier `1234`
 
+Every FileStore inherits the functionality of a Store. In this way the `drop` and `delete` commands can be used
+to delete data from a FileStore:
+
+```(bash)
+# Delete a "file"
+$ catmandu delete File::Simple --root t/data --bag 1234 --id myfile.txt
+
+# Delete a "folder"
+$ catmandu drop File::Simple --root t/data --bag 1234
+```
 ### Bag
 
 A FileStore contain one or more **Bag**s. These are containers (or "folders") that contain zero or more files.
