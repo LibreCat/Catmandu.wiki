@@ -32,7 +32,7 @@ $ catmandu drop File::Simple --root t/data --bag 1234
 ### Bag
 
 A FileStore contain one or more **Bag**s. These are containers (or "folders") that contain zero or more files.
-The name of these container is an identifiers. In the case of the `File::Simple` this identifier needs to be a number, or when setting the `uuid` option an UUID identifier. 
+The name of these container is an identifiers. In the case of the `File::Simple` this identifier needs to be a number, or when setting the `uuid` option a UUID identifier. 
 
 The binary data stored in these Bags also needs an identifier, indicated with the `id` option. Usually the file name is a good identifier to use.
 
