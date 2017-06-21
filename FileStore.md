@@ -41,3 +41,30 @@ To retrieve a listing of all files stored in a bag the `bag` option needs to be 
 ```
 $ catmandu export File::Simple --root t/data --bag 1234 to YAML
 ```
+
+### Configuration
+
+Like always, the configuration parameters for FileStore can be written in a `catmandu.yml` configuration file. In this way the commands can be shortened:
+
+```
+$ cat catmandu.yml
+---
+store:
+  files
+    package: File::Simple
+    options:
+        root: t/data
+
+# Get a "directory" listing
+$ catmandu export files to YAML
+
+# Get a "file" listing
+$ catmandu export files --bag 1234 to YAML
+
+# Add a file
+$ catmandu stream /tmp/myfile.txt to files --bag 1234 --id myfile.txt
+
+# Download a file
+$ catmandu stream files --bag 1234 --id myfile.txt to /tmp/myfile.txt
+
+```
