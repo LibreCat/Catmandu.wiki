@@ -18,6 +18,7 @@ A full HTML version of this documentation is also available at <http://librecat.
     * [[Importers]]
     * [[Exporters]]
     * [[Stores]]
+    * [[FileStore]]
     * [[Fixes]]
 * [[Fix language]]
     * [[Paths]]
