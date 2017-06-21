@@ -44,7 +44,7 @@ $ catmandu export File::Simple --root t/data --bag 1234 to YAML
 
 ### Configuration
 
-Like always, the configuration parameters for FileStore can be written in a `catmandu.yml` configuration file. In this way the commands can be shortened:
+As for Stores, the configuration parameters for FileStore can be written in a `catmandu.yml` configuration file. In this way the Catmandu commands can be shortened:
 
 ```
 $ cat catmandu.yml
