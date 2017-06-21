@@ -114,3 +114,14 @@ join_field("author",";");
 marc_map("008_/10-13","language");
 $ catmandu import MARC to test2 --fix fixes.txt
 ```
+
+### Stream
+
+```(bash)
+# Add a file to a FileStore
+$ catmandu stream /tmp/myfile.txt to File::Simple --root t/data --bag 1234 --id myfile.txt
+
+# Download a file from a FileStore
+$ catmandu stream File::Simple --root t/data --bag 1234 --id myfile.txt to /tmp/output.txt
+
+```
