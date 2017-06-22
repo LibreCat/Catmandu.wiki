@@ -125,3 +125,36 @@ $ catmandu stream /tmp/myfile.txt to files --bag 1234 --id myfile.txt
 $ catmandu stream files --bag 1234 --id myfile.txt to /tmp/myfile.txt
 
 ```
+
+# Combining a FileStore and a metadata Store
+
+FileStore usually only contain a limited ammount of technical metadata. Metadata Stores can't be used to store unstructured data. Using the **SideCar** plugin FileStore and metadata Stores can be combined and presented as one endpoint to store and retrieve both structured and unstructured data. As an example, we will create a configuration below where metadata is stored in an `ElasticSearch` engine and files in a `File::Simple` store:
+
+```(bash)
+$ cat catmandu.yml
+---
+store:
+  combined:
+    package: ElasticSearch
+    options:
+        client: '1_0::Direct'
+        index_name: catmandu
+        bags:
+            data:
+                plugins:
+                    - SideCar
+                sidecar:
+                        package: File::Simple
+                        options:
+                            root: /data/test123
+                            uuid: 1
+                sidecar_bag: index
+...
+``` 
+
+In the example above a `SideCar` has been added to the `ElasticSearch` store for dealing with unstructured data. The `uuid` parameter of the `File::Simple` has been set to `1` because ElasticSearch requires UUID identifiers. Given the configuration above structured metadata can be added to the store as usual:
+
+```(bash)
+$ cat test.yml
+
+````
