@@ -58,6 +58,40 @@ To retrieve a listing of all files stored in a bag the `bag` option needs to be 
 $ catmandu export File::Simple --root t/data --bag 1234 to YAML
 ```
 
+### Technical Metadata
+
+Each Bag ("container") in a FileStore contains at least the `_id` as metadata. Some FileStores may contain more metadata. To retrieve a listing of all containers use the `export` command on the FileStore:
+
+```(bash)
+$ catmandu export File::Simple --root t/data 
+[{"_id":"1234"},{"_id":"1235"},{"_id":"1236"}]
+```
+
+Every "file" in a FileStore contains at least the following fields:
+
+* **_id** : the name of the file
+* **_stream**  : a callback function to download the contents of the file (pass it an IO::Handle)
+* **created**  : the creation date time of the file as a UNIX timestamp
+* **modified** : the last modification date time of the file as a UNIX timestamp
+* **content_type** : the content type of the file
+* **size** : the file size in bytes
+* **md5** : an MD5 checksum if the FileStore support is, or an empty string
+
+NOTE: Not every exporter can serialise the code reference in the `stream` field. For instance, when exporting to
+JSON this error message will be show up:
+
+```(bash)
+$ catmandu export File::Simple --root t/data --bag 1234
+Oops! encountered CODE(0x7f99685f4390), but JSON can only represent references to arrays or hashes at /Users/hochsten/.plenv/versions/5.24.0/lib/perl5/site_perl/5.24.0/Catmandu/Exporter/JSON.pm line 36.
+```
+
+This field can be ignored from the output using the `remove_field` fix:
+
+```(bash)
+$ catmandu export File::Simple --root t/data --bag 1234 --fix 'remove_field(_stream)'
+[{"_id":"files.pdf","content_type":"application/pdf","modified":1498122646,"md5":"","size":883202,"created":1498122646}]
+```
+
 ### Configuration
 
 As for Stores, the configuration parameters for FileStore can be written in a `catmandu.yml` configuration file. In this way the Catmandu commands can be shortened:
