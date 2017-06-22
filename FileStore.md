@@ -16,7 +16,7 @@ To extract a file from a FileStore the `stream` command can be used in the oppos
 $ catmandu stream File::Simple --root t/data --bag 1234 --id myfile.txt to /tmp/myfile.txt
 ```
 
-From the `File::Simple` store a the file `myfile.txt` is extracted from the Bag with identifier `1234`
+From the `File::Simple` the file `myfile.txt` is extracted from the container with identifier `1234`.
 
 Every FileStore inherits the functionality of a Store. In this way the `drop` and `delete` commands can be used
 to delete data from a FileStore:
