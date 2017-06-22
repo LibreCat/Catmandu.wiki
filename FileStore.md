@@ -96,7 +96,7 @@ $ catmandu export File::Simple --root t/data --bag 1234 --fix 'remove_field(_str
 Always use the `stream` command in Catmandu to extract files from a FileStore:
 
 ```(bash)
-$ catmandu stream  File::Simple --root t/data --bag 1234 --id 'files.pdf' > output.pdf
+$ catmandu stream File::Simple --root t/data --bag 1234 --id 'files.pdf' > output.pdf
 ```
 
 ### Configuration
