@@ -1,6 +1,5 @@
 [[Stores]] are Catmandu packages to store Catmandu [[Items]] in a database. A **FileStore** is a Store
-where you can store binary content (unstructured data). The plan is to implement different kind of FileStore backends for Catmandu to store files in many type of systems. Out of the box, one FileStore implementation is provided: **File::Simple**
-which stores files in a directory structure on the local file system.
+where you can store binary content (unstructured data). Out of the box, one FileStore implementation is provided: **File::Simple** which stores files in a directory structure on the local file system.
 
 The command below stores the `/tmp/myfile.txt` in the `File::Simple` FileStore:
 
