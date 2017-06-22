@@ -156,5 +156,27 @@ In the example above a `SideCar` has been added to the `ElasticSearch` store for
 
 ```(bash)
 $ cat test.yml
-
+---
+name: Mary
+hobbies:
+  - Coding
+  - Sports
+  - Piano
+...
+$ catmandu import YAML to combined < test.yml
+$ catmandu export combined to YAML
+---
+_id: 78F2BECE-5730-11E7-B547-1F9DBF8A3C05
+hobbies:
+- Coding
+- Sports
+- Piano
+name: Mary
+...
 ````
+
+Files can be added to the record with identifier `78F2BECE-5730-11E7-B547-1F9DBF8A3C05` using the `stream` command:
+
+```(bash)
+$ catmandu stream PHYSICS/0901.0241v1.pdf to combined --bag 78F2BECE-5730-11E7-B547-1F9DBF8A3C05 --id 0901.0241v1.pdf
+```
