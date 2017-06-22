@@ -28,6 +28,7 @@ $ catmandu delete File::Simple --root t/data --bag 1234 --id myfile.txt
 # Delete a "folder"
 $ catmandu drop File::Simple --root t/data --bag 1234
 ```
+
 ### Bag
 
 A FileStore contains one or more **Bag**s. These Bags are containers (or "folders") to store zero or more files.
@@ -90,6 +91,12 @@ This field can be ignored from the output using the `remove_field` fix:
 ```(bash)
 $ catmandu export File::Simple --root t/data --bag 1234 --fix 'remove_field(_stream)'
 [{"_id":"files.pdf","content_type":"application/pdf","modified":1498122646,"md5":"","size":883202,"created":1498122646}]
+```
+
+Always use the `stream` command in Catmandu to extract files from a FileStore:
+
+```(bash)
+$ catmandu stream  File::Simple --root t/data --bag 1234 --id 'files.pdf' > output.pdf
 ```
 
 ### Configuration
