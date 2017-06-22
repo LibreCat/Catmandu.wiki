@@ -30,16 +30,18 @@ $ catmandu drop File::Simple --root t/data --bag 1234
 ```
 ### Bag
 
-A FileStore contain one or more **Bag**s. These are containers (or "folders") that contain zero or more files.
-The name of these container is an identifiers. In the case of the `File::Simple` this identifier needs to be a number, or when setting the `uuid` option a UUID identifier. 
+A FileStore contains one or more **Bag**s. These Bags are containers (or "folders") to store zero or more files.
+The name of these container, indicated with the `bag` option in the Catmandu commands, is an identifier. In the case of the `File::Simple` this identifier needs to be a number, or when setting the `uuid` option a UUID identifier. 
 
-The binary data stored in these Bags also needs an identifier, indicated with the `id` option. Usually the file name is a good identifier to use.
+The binary data (files) stored in these Bags also needs an identifier, indicated with the `id` option. Usually the file name is a good choice to use.
 
-Both the `bag` name option and `id` option are required when uploading or streaming data from a FileStore Bag.
+Both the `bag` name option and `id` options are required when uploading or streaming data from a FileStore.
+
+Within a FileStore Bag there is no deeper hierarchy possible: a Bag contains a flat list of files. To store deeply nested folders and files, mechanisms such as ZIP files need to be created and imported.
 
 ### Index
 
-Every FileStore has a default bag called `index` which contains a list of all available Bags in the store. Using the `export` command a listing of bags can be requested from the FileStore:
+Every FileStore has a default Bag called `index` which contains a list of all available Bags in the store (like the listing of all folders). Using the `export` command a listing of bags can be requested from the FileStore:
 
 ```
 $ catmandu export File::Simple --root t/data to YAML
