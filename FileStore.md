@@ -37,7 +37,7 @@ The binary data (files) stored in these Bags also needs an identifier, indicated
 
 Both the `bag` name option and `id` options are required when uploading or streaming data from a FileStore.
 
-Within a FileStore Bag there is no deeper hierarchy possible: a Bag contains a flat list of files. To store deeply nested folders and files, mechanisms such as ZIP files need to be created and imported.
+Within a FileStore Bag there is no deeper hierarchy possible. A Bag contains a flat list of files. To store deeply nested folders and files, mechanisms such as ZIP files need to be created and imported.
 
 ```(bash)
 $ zip -r /tmp/files.zip /mnt/data/files
