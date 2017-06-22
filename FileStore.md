@@ -39,6 +39,11 @@ Both the `bag` name option and `id` options are required when uploading or strea
 
 Within a FileStore Bag there is no deeper hierarchy possible: a Bag contains a flat list of files. To store deeply nested folders and files, mechanisms such as ZIP files need to be created and imported.
 
+```(bash)
+$ zip -r /tmp/files.zip /mnt/data/files
+$ catmandu stream /tmp/files.zip --root t/data --bag 1234 --id files.zip
+```
+
 ### Index
 
 Every FileStore has a default Bag called `index` which contains a list of all available Bags in the store (like the listing of all folders). Using the `export` command a listing of bags can be requested from the FileStore:
