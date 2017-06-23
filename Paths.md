@@ -105,7 +105,7 @@ To upcase all the colors use:
 upcase(my.colors.*)
 ```
 
-When list are nested inside lists, then wildcards can also be nested:
+When lists are nested inside lists, then wildcards can also be nested:
 
 ```
 my.*.colors.*
