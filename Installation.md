@@ -181,11 +181,10 @@ docker pull librecat/catmandu
 docker run -it librecat/catmandu
 ```
 
-Or, in case you want a native install use  **ActivePerl**
+Or, in case you want a native install use [Strawberry Perl](http://strawberryperl.com/). Catmandu installations have been tested up to version 5.24.1.1. After installation of the EXE, reboot your machine, start the `cmd.exe` command line and execute:
 
-via [ActivePerl](http://www.activestate.com/activeperl/downloads)
 ```bash
-ppm install Catmandu
+cpanm Catmandu Catmandu::MARC 
 ```
 
 ### Raspbian GNU/Linux 7 on the Raspberry Pi (armhf)
