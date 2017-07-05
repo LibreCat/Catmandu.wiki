@@ -1,4 +1,4 @@
-This cheat sheet summarizes the [[fix language]].
+This cheat sheet summarizes the [[fix language]]. For more on the `marc_*` methods, see [MARC mapping rules](https://github.com/LibreCat/Catmandu-MARC/wiki/Mapping-rules).
 
 ```bash
 # Fixes clean your data. As input you get a Perl HASH. Each fix function is a command
