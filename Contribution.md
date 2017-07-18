@@ -106,6 +106,7 @@ at [[patch submission]].
 * **LibreCat/Catmandu-PLoS** - @pietsch, @vpeil
 * **LibreCat/Catmandu-Plack-REST**  - @phochste
 * **LibreCat/Catmandu-PubMed** - @pietsch, @vpeil
+* **LibreCat/Catmandu-Pure** - @snorri
 * **LibreCat/Catmandu-RDF** - @nichtich
 * **LibreCat/Catmandu-SRU** - @pietsch
 * **LibreCat/Catmandu-Serializer-messagepack** - @nicolasfranck
