@@ -42,7 +42,6 @@ else
     #- Title
     marc_map('245ab','title', join:' ')
     replace_all('title','\[(.*)\]','$1')
-    replace_all('title','((\s+\W\s*)+|\.)$','')
     copy_field('title','title_sort')
     replace_all('title_sort','\W+','')
     substring('title_sort',0,50)
