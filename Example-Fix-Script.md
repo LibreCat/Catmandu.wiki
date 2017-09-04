@@ -49,7 +49,6 @@ else
     copy_field('title','json.title')
     marc_map('246','json.title_remainder', join:' ')
     marc_map('245a','title_short')
-    replace_all('title_short','((\s+\W\s*)+|\.)$','')
 
     #- Author
     marc_map('100ab','author.$append', join:' ')
