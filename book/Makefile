@@ -34,7 +34,7 @@ gh-pages: git-clean $(NAME).html
 	rsync -r files/ ../files/
 	cp $(NAME).html ../index.html
 	mv files/layout.css ..
-	git add --all :/
+	git add --all ../files
 	git commit -m "update via Makefile"  || true
 	git checkout master
 
