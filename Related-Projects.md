@@ -20,6 +20,7 @@ Here we provide a list of related projects that also provide ETL/data processing
 * [pymarc](https://github.com/edsu/pymarc) - pymarc is a python library for working with bibliographic data encoded in MARC21
 * solrmarc - https://code.google.com/p/solrmarc/
 * [TARQL](https://github.com/tarql/tarql/wiki/TARQL-Mapping-Language) - a SPARQL-based data mapping language to convert CSV, XML, JSON to RDF
+* [Traject](https://github.com/traject/traject) - an easy to use, high-performance, flexible and extensible MARC to Solr indexer.
 
 ## general frameworks
 * [Akara](http://akara.info/) - Akara is a platform for developing data services available on the Web, using REST architecture. Akara is open source software written in Python and C
