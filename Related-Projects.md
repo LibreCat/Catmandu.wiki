@@ -3,6 +3,7 @@ Here we provide a list of related projects that also provide ETL/data processing
 ## selected formats
 * [Cocoon](http://cocoon.apache.org/2.2/1290_1_1.html) - Apache Cocoon XML pipeline
 * [csvkit](https://csvkit.readthedocs.org/en/0.9.1/) - Csvkit is a suite of utilities for converting to and working with CSV, the king of tabular file formats.
+* [Datamash](https://www.gnu.org/software/datamash/manual/datamash.html) - performs calculation (e.g. sum,, count, min, max, skewness, standard deviation) on input files.
 * [DNB-Conv-Tools](http://sourceforge.net/projects/dnb-conv-tools/?source=navbar) - Java conversion tools for MARC, ONIX, MAB, Pica and others
 * easyM2R - https://github.com/cKlee/easyM2R
 * [ETL-Yertl](https://metacpan.org/release/ETL-Yertl)
