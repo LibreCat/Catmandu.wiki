@@ -307,13 +307,19 @@ if is_null(data)
   set_field(data,"I'm empty!")
 end
 
-# Evaluates true when a marc (sub)field matches a regular expression
-if marc_match('245','My funny title')
+# Evaluates true when one or all marc (sub)fields match a regular expression
+if marc_all_match('245','My funny title')
   add_field('funny.title','yes')
 end
-if marc_match('LDR/6','c')
+if marc_all_match('LDR/6','c')
   marc_set('LDR/6','p')
 end
+
+# Evaluates to true when at least one of the marc (sub)fields match a regular expression
+if marc_any_match('650','catmandu')
+  add_field('important.books','yes')
+end
+
 
 # Evaluates true when the JSON fragment is valid against a JSON Schema
 if valid(data,JSONSchema,schema:myschema.json)
