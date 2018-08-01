@@ -19,6 +19,7 @@ Here we provide a list of related projects that also provide ETL/data processing
 * [MARiMbA](http://mayor2.dia.fi.upm.es/oeg-upm/index.php/en/technologies/228-marimba) -  is a command-line tool, designed with librarians in mind, to transform MARC (MAchine-Readable Cataloging) records to RDF
 * [miller](https://github.com/johnkerl/miller) - is like sed, awk, cut, join, and sort for name-indexed data such as CSV and tabular JSON
 * [pymarc](https://github.com/edsu/pymarc) - pymarc is a python library for working with bibliographic data encoded in MARC21
+* [rml](http://rml.io/) - RML Generic Mapping Language (RDF)
 * solrmarc - https://code.google.com/p/solrmarc/
 * [TARQL](https://github.com/tarql/tarql/wiki/TARQL-Mapping-Language) - a SPARQL-based data mapping language to convert CSV, XML, JSON to RDF
 * [Traject](https://github.com/traject/traject) - an easy to use, high-performance, flexible and extensible MARC to Solr indexer.
@@ -27,6 +28,7 @@ Here we provide a list of related projects that also provide ETL/data processing
 * [Akara](http://akara.info/) - Akara is a platform for developing data services available on the Web, using REST architecture. Akara is open source software written in Python and C
 * [App::RecordStream](https://github.com/benbernard/RecordStream) - App::RecordStream - recs - A system for command-line analysis of data.
 * [ATTX](https://attx-project.github.io/ETL-Artifacts.html) - Putting Linked Data to Work (University of Helsinki)
+* [bibcat](https://github.com/KnowledgeLinks/bibcat) - Engineering toolkit for building semantic web and bibliographic applications
 * [Conduit](https://haskell-lang.org/library/conduit) - Haskell framework for dealing with streaming data
 * [COMSODE](http://www.comsode.eu/) - The project COMSODE is an SME-driven RTD project aimed at progressing the capabilities in the field of Open Data re-use.
 * [DNet](http://www.d-net.research-infrastructures.eu/node/43)
