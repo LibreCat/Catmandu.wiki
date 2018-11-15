@@ -34,6 +34,7 @@ Here we provide a list of related projects that also provide ETL/data processing
 * [DNet](http://www.d-net.research-infrastructures.eu/node/43)
 * [d:swarm](http://www.dswarm.org/) - data management platform for enrichment, normalization and linkage of knowledge data structures.
 * [ETL::Yertl](https://metacpan.org/pod/ETL::Yertl) - ETL with a Shell
+* [Fink](https://flink.apache.org/) - Apache Flink® - Stateful Computations over Data Streams
 * [Heiðrún](https://github.com/dpla/heidrun) - Heiðrún is the DPLA metadata ingestion and QA system, and is an implementation of the Kri-kri Rails engine.
 * [JAQL](https://code.google.com/p/jaql/) - Query Language for JavaScript(r) Object Notation (JSON)
 * [KNIME](https://www.knime.com/knime-analytics-platform) - Open source Analytics Platform
