@@ -14,7 +14,7 @@ should be used:
 upcase(my.deep.nested.title)
 ``` 
 
-If a part of an item contains a **list** of fields than the **index-notation** should be used. Use index 0 to point to the first item in a list, index 1 to point to the second item in a list, index 3 to the third, etc, etc.
+If a part of an item contains a **list** of fields than the **index-notation** should be used. Use index 0 to point to the first item in a list, index 1 to point to the second item in a list, index 2 to the third, etc, etc.
 
 ```
 upcase(my.data.2.title)  # upcase the title of the 3rd item in the my.data list
