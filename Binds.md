@@ -23,7 +23,7 @@ But what should you do when you want the three Fix functions to operate on each 
 For this type of operation a Bind is needed using the *do notation*:
 
 ```
-do list(path:colors.*, var:c)
+do list(path:colors, var:c)
   upcase(c)
   append(c," is a nice color")
   copy_field(c,result.$append)
