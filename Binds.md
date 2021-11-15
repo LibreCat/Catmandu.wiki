@@ -32,6 +32,31 @@ end
 
 In the example above the **list** Bind was introduced. The context of the execution of the Bind body is changed. Instead of operating on one Catmandu item as a whole, the Fix functions are executed for each element in the list.
 
+These Binds can also work on hash (object) inputs. An example is the `each` Bind. Given:
+
+```
+demo:
+ nl: 'Tuin der lusten'
+ en: 'The Garden of Earthly Delights'
+```
+
+When we want to have a `title` field with all the values of `demo` concatinated, we can't use the `list` (because it works on 
+arrays) but need to use the `each` Bind:
+
+```
+do each(path: demo, var: t)
+    copy_field(t.value, titles.$append)
+end
+```
+
+The result will be:
+
+```
+titles:
+   - 'Tuin der lusten'
+   - 'The Garden of Earthly Delights'
+```
+
 Each Bind changes the execution context in some way. For instance Fix functions could execute queries into database, or fetch data from the internet. These operations can fail when the database is down, or the website couldn't be reached. What should happen in that case in a Fix script? Should the execution be stopped? Or, should there errors be ignored. 
 
 ```
