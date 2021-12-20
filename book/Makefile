@@ -12,7 +12,7 @@ $(NAME).md: files ../*.md metadata.yml
 files:
 	rsync -r --include="*.jpg" --include="*.png" --exclude="*" ../files/ files/
 
-PANDOC_OPTIONS=--toc -N -s -S --section-divs --template template.html
+PANDOC_OPTIONS=--toc -N -s --section-divs --template template.html
 PANDOC_OPTIONS+=--css https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css
 PANDOC_OPTIONS+=--css layout.css
 
