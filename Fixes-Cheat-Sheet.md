@@ -130,8 +130,8 @@ replace_all("title","a","x")               # marc -> mxrc
 # Most functions can work also work on arrays. E.g.
 replace_all("author.*","a","x")            # [ 'marc','jan'] => ['mxrc','jxn']
 # Use:
-#   authors.$end (last entry)
-#   authors.$start (first entry)
+#   authors.$last (last entry)
+#   authors.$first (first entry)
 #   authors.$append (last + 1)
 #   authors.$prepend (first - 1)
 #   authors.* (all authors)
