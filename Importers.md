@@ -20,14 +20,16 @@ Read MARC input
 $ catmandu convert MARC
 ```
 
-The Importer accepts configurable options. The following arguments to the MARC importer are currently supported:
+The Importer accepts configurable options. Eg you can use the `--type` arguments to the MARC importer where the following types are currently supported:
+
 * `USMARC` (use `ISO` as an alias)
 * `MicroLIF`
 * `MARCMaker`
+* `Line` 9for line-oriented MARC)
 * `MiJ` (for MARC-in-JSON)
 * `XML` (for MARCXML)
 * `RAW`
-* `Lint`
+* `Lint` (for importing ISO and checking validity)
 * `ALEPHSEQ`(for Aleph Sequential)
 
 Read MARC-XML input
