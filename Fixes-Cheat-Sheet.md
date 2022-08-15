@@ -1,6 +1,9 @@
-This cheat sheet summarizes the [[fix language]]. For more on the `marc_*` methods, see [MARC mapping rules](https://github.com/LibreCat/Catmandu-MARC/wiki/Mapping-rules).
+This cheat sheet summarizes the [[fix language]].
 
-```bash
+* For more on the `marc_*` methods, see [MARC mapping rules](https://github.com/LibreCat/Catmandu-MARC/wiki/Mapping-rules).
+* Also see this [PDF formatted cheat sheet](https://librecat.org/assets/catmandu_cheat_sheet.pdf)
+
+```
 # Fixes clean your data. As input you get a Perl HASH. Each fix function is a command
 # to transform the Perl HASH. Some fixes such as marc_map contain logic to transform
 # complex data structures such as MARC.
