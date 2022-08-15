@@ -70,13 +70,13 @@ $ catmandu export File::Simple --root t/data
 
 Every "file" in a FileStore contains at least the following fields:
 
-* **_id** : the name of the file
-* **_stream**  : a callback function to download the contents of the file (pass it an IO::Handle)
-* **created**  : the creation date time of the file as a UNIX timestamp
-* **modified** : the last modification date time of the file as a UNIX timestamp
-* **content_type** : the content type of the file
-* **size** : the file size in bytes
-* **md5** : an MD5 checksum if the FileStore support is, or an empty string
+* `_id` : the name of the file
+* `_stream`  : a callback function to download the contents of the file (pass it an IO::Handle)
+* `created`  : the creation date time of the file as a UNIX timestamp
+* `modified` : the last modification date time of the file as a UNIX timestamp
+* `content_type` : the content type of the file
+* `size` : the file size in bytes
+* `md5` : an MD5 checksum if the FileStore support is, or an empty string
 
 NOTE: Not every exporter can serialise the code reference in the `stream` field. For instance, when exporting to
 JSON this error message will be show up:
