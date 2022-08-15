@@ -10,4 +10,4 @@ Catmandu has the following features, one can:
 
 Catmandu is used in the [[LibreCat]] project to build institutional repositories and search engines. Catmandu is used on the [[command line | Command line client]] for quick and dirty reports but also as part of larger programming projects processing millions of records per day. For a short overview of use-cases, see our [Homepage](http://librecat.org/use-cases.html).
 
-There are more than 120 Catmandu projects available at [GitHub LibreCat](https://github.com/LibreCat).
+As of 15 Aug 2022, there are [98 Catmandu-related repositories](https://github.com/orgs/LibreCat/repositories?q=catmandu&sort=name&type=all) available at [GitHub LibreCat](https://github.com/LibreCat) and [227 Catmandu-related repostitories](https://github.com/search?q=catmandu) across all of Github.
