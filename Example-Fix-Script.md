@@ -2,7 +2,7 @@ Here is an example Fix script taken from a production system at Ghent University
 can be used for inspiration. This script is used to feed data from a MongoDB store of MARC
 records to a [Black Light](http://projectblacklight.org/) Solr installation.
 
-```bash
+```
 #-
 #- LLUDSS - Data cleaning fixes. Using MARC records as input
 #-
@@ -26,7 +26,7 @@ else
     #- Document Type
     unless exists('type')
         marc_map('920a','type')
-        lookup("type","/opt/lludss-import/etc/material_types.csv", default:"other")
+        lookup("type", "/opt/lludss-import/etc/material_types.csv", default:"other")
     end
 
     #- ISBN/ISSN
