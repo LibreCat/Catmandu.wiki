@@ -62,7 +62,8 @@ $ catmandu convert OAI --url http://biblio.ugent.be/oai --set public to YAML --f
 ```
 
 #### import
-The **import** command is used to import data into a database. Catmandu provides support for NOSQL databases such as [[MongoDB | https://metacpan.org/pod/Catmandu::Store::MongoDB]], [[Elasticsearch | https://metacpan.org/pod/Catmandu::Store::ElasticSearch]] and [[CouchDB | https://metacpan.org/pod/Catmandu::Store::CouchDB]] which require no preconfiguration before they can be used. There is also support for relational databases such as Oracle, MySQL and Postgres via [[DBI | https://metacpan.org/pod/Catmandu::Store::DBI]] or search engines like [[Solr | https://metacpan.org/pod/Catmandu::Store::Solr]] but they need to be configured first (databases, tables, schemas need to be created first).
+[test](https://tset.com)
+The **import** command is used to import data into a database. Catmandu provides support for NOSQL databases such as [MongoDB](https://metacpan.org/pod/Catmandu::Store::MongoDB), [Elasticsearch](https://metacpan.org/pod/Catmandu::Store::ElasticSearch) and [CouchDB](https://metacpan.org/pod/Catmandu::Store::CouchDB) which require no pre-configuration before they can be used. There is also support for relational databases such as Oracle, MySQL and Postgres via [DBI](https://metacpan.org/pod/Catmandu::Store::DBI) or search engines like [Solr](https://metacpan.org/pod/Catmandu::Store::Solr) but they need to be configured first (databases, tables, schemas need to be created first).
 
 Importing a JSON document into MongoDB database can be as simple as:
 
