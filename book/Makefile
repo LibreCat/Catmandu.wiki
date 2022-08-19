@@ -1,11 +1,9 @@
-.SUFFIXES: .md .html .pdf
-.PHONY: git-clean files push
+.SUFFIXES: .md .html
+.PHONY: files publish
 
-NAME=index
+default: index.html
 
-default: $(NAME).html
-
-$(NAME).md: files ../*.md metadata.yml
+index.md: files ../*.md metadata.yml
 	cat metadata.yml > $@
 	perl combine-handbook.pl < ../Home.md >> $@
 
@@ -19,35 +17,21 @@ PANDOC_OPTIONS+=--css layout.css
 .md.html:
 	pandoc $(PANDOC_OPTIONS) -t html5 -o $@ $<
 
-# requires LaTeX 
-.md.pdf:
-	pandoc $(PANDOC_OPTIONS) -o $@ $<
+CATMANDU=../../Catmandu
 
-git-clean:
-	#@if git status --porcelain 2>/dev/null | grep -q .; then echo "Nothing changed"; exit 1; fi 
-	date
-
-gh-pages: git-clean $(NAME).html
+homepage: index.html
 	cp layout.css files
-	git checkout gh-pages
-	git pull homepage gh-pages
-	rsync -r files/ ../files/
-	cp $(NAME).html ../index.html
-	mv files/layout.css ..
-	git add --all ../files
-	git commit -m "update via Makefile"  || true
-	git checkout master
+	git -C $(CATMANDU) pull origin gh-pages
+	rsync -r files/ $(CATMANDU)/files/
+	cp layout.css $(CATMANDU)
+	cp index.html $(CATMANDU)
 
-push:
-	git push homepage gh-pages
-	git push origin master
-
-init:
-	git remote add homepage git@github.com:LibreCat/Catmandu.git
-	git fetch homepage gh-pages
-	git checkout --track homepage/gh-pages
+publish: homepage
+	git -C $(CATMANDU) add --all .
+	git -C $(CATMANDU) commit -m "update via Makefile" || true
+	git -C $(CATMANDU) push origin gh-pages
 
 clean:
-	rm $(NAME).*
+	rm index.*
 	rm -rf files/
 
