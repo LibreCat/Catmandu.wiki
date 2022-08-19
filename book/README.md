@@ -1,13 +1,11 @@
-1. Clone the Catmandu wiki repository
+1. Clone the Catmandu wiki repository as described at <https://github.com/LibreCat/librecat.github.io#readme> or:
 
        git clone git@github.com:LibreCat/Catmandu.wiki.git 
        cd Catmandu.wiki
 
 2. Create the `gh-pages` branch tracking `gh-pages` at Catmandu repository:
 
-       git remote add homepage git@github.com:LibreCat/Catmandu.git
-       git fetch homepage gh-pages
-       git checkout --track homepage/gh-pages
+       make init
 
 3. Install pandoc and related software packages
 

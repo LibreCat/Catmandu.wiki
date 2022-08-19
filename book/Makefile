@@ -42,6 +42,11 @@ push:
 	git push homepage gh-pages
 	git push origin master
 
+init:
+	git remote add homepage git@github.com:LibreCat/Catmandu.git
+	git fetch homepage gh-pages
+	git checkout --track homepage/gh-pages
+
 clean:
 	rm $(NAME).*
 	rm -rf files/
