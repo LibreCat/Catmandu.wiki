@@ -40,18 +40,18 @@ E.g.
 
 #### Extract all identifiers from an OAI repository from the command line
 
-    $ catmandu convert OAI --url https://biblio.ugent.be/oai --fix 'retain_field("_id")'
+    $ catmandu convert OAI --url https://biblio.ugent.be/oai --fix 'retain("_id")'
 
 or if you like an CSV file
 
-    $ catmandu convert OAI --url https://biblio.ugent.be/oai to CSV --fix 'retain_field("_id")'
+    $ catmandu convert OAI --url https://biblio.ugent.be/oai to CSV --fix 'retain("_id")'
 
 #### Extract all identifiers from an OAI repository into CSV in your Perl code
 
     use Catmandu;
 
     my $importer = Catmandu->importer('OAI',url => 'https://biblio.ugent.be/oai');
-    my $fixer    = Catmandu->fixer('retain_field("_id")');
+    my $fixer    = Catmandu->fixer('retain("_id")');
     my $exporter = Catmandu->exporter('CSV');
 
     $exporter->add_many(
@@ -64,7 +64,7 @@ or if you like an CSV file
 
 Hint: use the `-v` option
 
-    $ catmandu convert -v OAI --url https://biblio.ugent.be/oai to CSV --fix 'retain_field("_id")' > /dev/null
+    $ catmandu convert -v OAI --url https://biblio.ugent.be/oai to CSV --fix 'retain("_id")' > /dev/null
 
 Here we send the output to the /dev/null to show the verbose messages.
 
@@ -73,7 +73,7 @@ Here we send the output to the /dev/null to show the verbose messages.
     use Catmandu;
 
     my $importer = Catmandu->importer('OAI',url => 'https://biblio.ugent.be/oai');
-    my $fixer    = Catmandu->fixer('retain_field("_id")');
+    my $fixer    = Catmandu->fixer('retain("_id")');
     my $exporter = Catmandu->exporter('CSV');
 
     $exporter->add_many(

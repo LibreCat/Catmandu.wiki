@@ -75,7 +75,7 @@ and run the command:
     
 You don't need to write fixes into a file to use them. E.g. if we want to have some statistic on the publication year in the camel.usmarc file we can do something like:
 
-    $ catmandu convert MARC --fix "marc_map('008/7-10','year'); retain_field('year')" to CSV < camel.usmarc
+    $ catmandu convert MARC --fix "marc_map('008/7-10','year'); retain('year')" to CSV < camel.usmarc
     year
     2000
     2000
@@ -83,4 +83,4 @@ You don't need to write fixes into a file to use them. E.g. if we want to have s
     .
     .
 
-With marc_map we extracted the year form the 008 field. With retain_field we deleted everything in the output except for the field 'year'. We used the CSV [[Exporter | Exporters]] to present the results in an easy format.
+With marc_map we extracted the year form the 008 field. With retain we deleted everything in the output except for the field 'year'. We used the CSV [[Exporter | Exporters]] to present the results in an easy format.

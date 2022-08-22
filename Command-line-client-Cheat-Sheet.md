@@ -24,7 +24,7 @@ add_field("source","{{source}")
 marc_map("245","title")
 remove_field("record")
 $ catmandu convert OAI --url http://biblio.ugent.be/oai --set allFtxt to JSON
-$ catmandu convert OAI --url http://biblio.ugent.be/oai --set allFtxt to JSON --fix 'retain_field("title")'
+$ catmandu convert OAI --url http://biblio.ugent.be/oai --set allFtxt to JSON --fix 'retain("title")'
 $ catmandu convert SRU --base http://www.unicat.be/sru --query dna	
 $ catmandu convert ArXiv --query 'all:electron'
 $ catmandu convert PubMed --term 'hochstenbach'
@@ -46,7 +46,7 @@ $ catmandu import MARC to ElasticSearch --index_name mydb --bag data < records.m
 $ catmandu import MARC to ElasticSearch --index_name mydb --bag data --fix 'marc_map("245a","title")' < records.mrc
 
 $ catmandu export MongoDB --database_name mydb --bag data to JSON
-$ catmandu export MongoDB --database_name mydb --bag data to JSON --fix 'retain_field("_id")'
+$ catmandu export MongoDB --database_name mydb --bag data to JSON --fix 'retain("_id")'
 $ catmandu export Solr --url http://localhost:8983/solr to JSON
 $ catmandu export ElasticSearch --index_name mydb to JSON
 ```
