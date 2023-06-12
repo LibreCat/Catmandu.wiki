@@ -172,9 +172,9 @@ exists(foo) and log('foo exists' , level: INFO)
 exists(foo) or log('foo doesnt exist' , level: INFO)
 valid('', JSONSchema, schema: "my/schema.json") or log('this record is wrong', level: ERROR)
 
-# '3%A9' => 'café'
+# 'caf%C3%A9' => 'café'
 uri_decode(place)
-# 'café' => '3%A9'
+# 'café' => 'caf%C3%A9'
 uri_encode(place)
 
 # Add a new field 'foo' with a random value between 0 and 9
