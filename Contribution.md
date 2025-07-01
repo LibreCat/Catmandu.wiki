@@ -21,13 +21,6 @@ Also, if you're using and enjoying Catmandu,
 explaining what you like about Catmandu is another very valuable contribution that
 helps other new users find us!
 
-### Mailing list
-
-Subscribing to the mailing list and providing assistance to new users is incredibly valuable.
-
-* Mailing list: `librecat-dev@lists.uni-bielefeld.de`
-* Subscribe or view archives here: <https://lists.uni-bielefeld.de/mailman2/cgi/unibi/listinfo/librecat-dev>
-
 ### Documentation
 
 We value documentation very much, but it's difficult to keep it up-to-date.
