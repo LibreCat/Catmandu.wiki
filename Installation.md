@@ -148,7 +148,7 @@ cpan App::cpanminus
 cpanm Catmandu Catmandu::MARC
 ```
 
-### OSX
+### macOS
 Install XCode from the app store first and homebrew from https://brew.sh
 
 ```bash
@@ -169,7 +169,7 @@ plenv global 5.22.0
 cpanm Catmandu Catmandu::MARC
 plenv rehash
 ```
-### Windows, Mac OSX, Linux 
+### Windows, macOS, Linux 
 
 A [docker image of Catmandu](https://registry.hub.docker.com/u/librecat/catmandu/) is build with each release. After [installation of docker](https://docs.docker.com/installation/#installation) get and use the Catmandu image like this:
 
